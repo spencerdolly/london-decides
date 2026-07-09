@@ -1,0 +1,250 @@
+{
+  "number": 11,
+  "title": "Ward 11",
+  "region": "Central-south London: Old South · Wortley Village · Southcrest · Berkshire Village · Manor Park · The Coves (outgoing footprint; new boundaries amended, unverified)",
+  "seatStatus": "incumbent",
+  "researchedDate": "July 2, 2026 · updated July 7, 2026",
+  "glance": "Ward 11 is a two-candidate race: first-term incumbent Skylar Franke against first-time challenger Harinder Kumar (\"Harry\"), a trained engineer and real-estate salesperson. Franke runs on her record as London Transit Commission chair and mover of tenant-protection and winter-response motions; Kumar's platform emphasizes on-site accountability at supportive-housing facilities and no tents in public places, public safety and policing, and road infrastructure. The ward is one where Old South's heritage rules collide with the city's push for more housing. Council also amended this ward's boundary; what changed couldn't be confirmed, so check the city's ward map.",
+  "issues": [
+    {
+      "jurisdiction": "shared-province",
+      "title": "Protecting tenants when buildings get redeveloped",
+      "situation": "Tenants can lose their homes when a building is torn down, converted or redeveloped, and that has become a council flashpoint: the incumbent moved an April 2026 motion directing staff to develop protections for those tenants, and voted against a 30-unit renovation plan in November 2024 that would have displaced 15 basement-unit tenants (that motion lost).",
+      "ask": "Name one protection for tenants displaced by redevelopment that council itself could pass."
+    },
+    {
+      "jurisdiction": "city",
+      "title": "Old houses vs. new housing in Wortley",
+      "situation": "The Wortley Village–Old South Heritage Conservation District (designated 2015) limits redevelopment to protect the area's 1850–1930-era character, while the city pushes for more housing at the same time. A live example: a January 2026 Planning and Environment Committee staff report recommended flexibility to allow added housing at 10 Marley Place, one of the district's few larger parcels, despite the district's guidelines.",
+      "ask": "When heritage-district guidelines and new housing collide, how should council decide which gives way?"
+    },
+    {
+      "jurisdiction": "city",
+      "title": "Flooding in older neighbourhoods",
+      "situation": "How to handle flooding and stormwater in the ward's older neighbourhoods is contested: the incumbent has publicly opposed requiring homeowners to disconnect weeping tiles, on climate and cost grounds, favouring green-infrastructure alternatives instead.",
+      "ask": "Should the city require weeping-tile disconnections or fund green-infrastructure alternatives, and who pays?"
+    },
+    {
+      "jurisdiction": "shared-province",
+      "title": "Homelessness and winter warming centres",
+      "situation": "How fast emergency warming centres open has been contested at council: a February 2026 co-moved motion set the trigger at -15°C with service-provider discretion at -5°C, after advocacy for faster openings during a -30°C cold snap in January 2025.",
+      "honestNumbers": {
+        "text": "February 2026 motion: warming centres triggered at -15°C, with service-provider discretion to open at -5°C."
+      },
+      "ask": "Is the -15°C warming-centre trigger right, and if not, what number would you set?"
+    },
+    {
+      "jurisdiction": "city",
+      "title": "How much bus service to fund",
+      "situation": "The ward's councillor chairs the London Transit Commission. The 2024 multi-year budget added transit service hours, and further expansion from LTC reserves followed in 2025, but service levels remain a live budget question.",
+      "honestNumbers": {
+        "text": "The 2024 budget added roughly 18,000 transit service hours over four years; a further 2,000 hours were moved in 2025, funded from LTC reserves."
+      },
+      "ask": "How much more bus service should London buy in the next budget, and how would you pay for it?"
+    },
+    {
+      "jurisdiction": "city",
+      "title": "Thames Park and Thames Pool",
+      "situation": "Thames Park revitalization (splash pad, pickleball courts) and advocacy to reopen Thames Pool come up again and again in the ward.",
+      "ask": "What comes next for Thames Park and Thames Pool, and by what date?"
+    }
+  ],
+  "candidates": [
+    {
+      "slug": "skylar-franke",
+      "name": "Skylar Franke",
+      "initials": "SF",
+      "bio": "First-term incumbent Ward 11 councillor (elected 2022), London Transit Commission chair and Federation of Canadian Municipalities board member, who previously led the London Environmental Network as executive director.",
+      "recordChip": {
+        "label": "RECORD · 2022–2026",
+        "href": "/votes/",
+        "member": "franke"
+      },
+      "specificity": {
+        "kind": "counted",
+        "concrete": 1,
+        "aspirational": 3
+      },
+      "platform": [
+        {
+          "text": "Expanded transit service: \"pushing for increased service and new routes, frequency and connections, today and as the city grows\": one of four named second-term priorities.",
+          "kind": "aspirational",
+          "source": {
+            "label": "Campaign site",
+            "url": "https://www.skylarfranke.ca/"
+          },
+          "note": "builds on her role as London Transit Commission chair; no service-hour or dollar targets stated"
+        },
+        {
+          "text": "Supporting affordable housing: \"backing the projects, partners, and zoning changes that bring real, attainable homes to our neighbourhoods.\"",
+          "kind": "aspirational",
+          "source": {
+            "label": "Campaign site",
+            "url": "https://www.skylarfranke.ca/"
+          }
+        },
+        {
+          "text": "Planning winter homelessness support earlier: \"No more last-minute scrambles in November. People deserve a plan, on paper, by summer\": a checkable timing commitment for winter-response planning.",
+          "kind": "concrete",
+          "source": {
+            "label": "Campaign site",
+            "url": "https://www.skylarfranke.ca/"
+          },
+          "note": "the one timed, verifiable commitment on the site; builds on her warming-centre threshold motion and cold-snap advocacy"
+        },
+        {
+          "text": "Advancing infrastructure projects: \"roads, underpasses, parks, and community spaces. We are a growing city and we need infrastructure that meets our current needs.\"",
+          "kind": "aspirational",
+          "source": {
+            "label": "Campaign site",
+            "url": "https://www.skylarfranke.ca/"
+          }
+        }
+      ],
+      "questionnaire": {
+        "kind": "not-sent"
+      },
+      "links": [
+        {
+          "label": "WEBSITE",
+          "url": "https://www.skylarfranke.ca/"
+        },
+        {
+          "label": "FACEBOOK",
+          "url": "https://facebook.com/skylarfrankeward11"
+        },
+        {
+          "label": "COUNCIL PROFILE",
+          "url": "https://london.ca/government/council-civic-administration/city-council/councillor-skylar-franke"
+        }
+      ],
+      "cautions": [
+        "Record claims on her campaign site (traffic-safety improvements, park upgrades, \"historic investments\" in infrastructure, libraries, transit and public safety) are candidate-stated and were not all independently confirmed by a third party in this research pass.",
+        "Her 2026 platform emphasizes track record over forward-looking numeric commitments; no second-term dollar-figure or unit-count targets were found. The clearest timed commitment is winter-homelessness planning \"on paper, by summer.\"",
+        "Tenant protection does not appear among the four priorities on her campaign homepage as fetched July 3, 2026; her tenant-protection record (April 2026 motion) is documented separately in the compare table."
+      ]
+    },
+    {
+      "slug": "harinder-kumar",
+      "name": "Harinder Kumar \"Harry\"",
+      "initials": "HK",
+      "bio": "A trained engineer (B.Eng) and licensed millwright now working as a real-estate salesperson, and a Manor Park resident of about four years. His platform centres on homelessness enforcement, public safety and policing, road infrastructure, and transparent, report-back leadership.",
+      "specificity": {
+        "kind": "counted",
+        "concrete": 0,
+        "aspirational": 5
+      },
+      "platform": [
+        {
+          "text": "Homelessness and encampments: \"strict operational management and 24/7 on-site accountability\" for supportive facilities, and \"zero tolerance\" on tents in public places.",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site",
+            "url": "https://harinderkumar.ca/"
+          },
+          "note": "a stance with a stated mechanism (on-site accountability, tent enforcement) but no cost, staffing level, or bylaw specified"
+        },
+        {
+          "text": "Open drug use: prioritizing community safety and \"protecting our public parks and family neighbourhoods.\"",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site",
+            "url": "https://harinderkumar.ca/"
+          }
+        },
+        {
+          "text": "Roads and infrastructure: \"an engineering approach to fix crumbling streets and optimize traffic flow,\" with public funds \"invested wisely in robust, long-term infrastructure.\"",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site",
+            "url": "https://harinderkumar.ca/about.html"
+          }
+        },
+        {
+          "text": "Policing and safer streets: \"stable funding\" for frontline emergency services, cutting \"the bureaucratic red tape holding back our police service,\" and working to reduce the local property-crime rate.",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site",
+            "url": "https://harinderkumar.ca/"
+          }
+        },
+        {
+          "text": "Transparent leadership: \"listening first, deciding second, and always reporting back honestly.\"",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site",
+            "url": "https://harinderkumar.ca/about.html"
+          }
+        }
+      ],
+      "questionnaire": {
+        "kind": "not-sent"
+      },
+      "links": [
+        {
+          "label": "WEBSITE",
+          "url": "https://harinderkumar.ca/"
+        },
+        {
+          "label": "EMAIL",
+          "url": "mailto:Harry4W11@gmail.com"
+        },
+        {
+          "label": "PHONE",
+          "url": "tel:519-630-6407"
+        },
+        {
+          "label": "FACEBOOK",
+          "url": "https://facebook.com/harinderbhatiacanada"
+        }
+      ],
+      "cautions": [
+        {
+          "text": "He campaigns as \"Harinder Kumar\": his site, HarinderKumar.ca, is the campaign website now listed on the City's candidate list (updated July 6, 2026), which shows him as \"Harinder Kumar (Harry).\" His Facebook page is registered under \"harinderbhatiacanada,\" the only place the Bhatia name appears, and it sits behind a login wall that automated tools cannot read.",
+          "source": {
+            "label": "City of London — List of Candidates",
+            "url": "https://london.ca/government/council-civic-administration/elections/list-candidates"
+          }
+        },
+        "His occupation, residency and the platform above are drawn from his campaign site (rechecked July 7, 2026); no community roles are named, no prior candidacy is stated, and no costed or numeric targets appear.",
+        "No prior candidacy in London municipal, provincial or federal elections was found under either name."
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "label": "PLATFORM",
+      "values": [
+        "Four named priorities: expanded transit service, affordable housing, earlier winter-homelessness planning (\"a plan, on paper, by summer\"), and infrastructure, framed as continuing first-term work",
+        "Five themes: 24/7 on-site accountability at supportive-housing facilities and no tents in public places, public safety and \"stable funding\" for police, an \"engineering approach\" to roads, and transparent, report-back leadership; no costed or numeric targets stated"
+      ]
+    },
+    {
+      "label": "TENANT PROTECTION",
+      "values": [
+        "Moved April 2026 motion for protections for tenants facing demolition/conversion/redevelopment; voted against a Nov 2024 plan displacing 15 basement tenants (lost)",
+        "No position published"
+      ]
+    },
+    {
+      "label": "EXPERIENCE",
+      "values": [
+        "First-term councillor; London Transit Commission chair; FCM national board; former London Environmental Network executive director",
+        "No prior public office and no prior campaign; states a background as an engineer, licensed millwright and real-estate salesperson, and a Manor Park resident of about four years"
+      ]
+    }
+  ],
+  "race": [
+    "This is a two-candidate contest: an incumbent with a substantial, well-documented four-year record (committee chair, a national FCM board seat, and prior professional leadership of a local environmental nonprofit) against a first-time challenger with no prior office-holding record or independent media coverage located.",
+    "Nomination filing remains open until the Clerk's certification deadline (before August 24, 2026), so the two-candidate field could still grow. Ward 11 was one of only four wards council adjusted beyond the base population-balance option, along with Wards 1, 4 and 13. Some voters may be uncertain which ward they will vote in; that wrinkle is specific to these four wards, not citywide."
+  ],
+  "gaps": [
+    "Ward 11's specific boundary amendment is unverified: it was confirmed as one of four wards council amended beyond the base recommendation (Dec 17, 2024), but not what the amendment actually changed. Consult the City's Ward Boundary Review final report or interactive ward map to describe the new footprint accurately.",
+    "The old Ward 11 community list (Old South, Wortley Village, Southcrest, Berkshire Village, Manor Park, The Coves) is sourced only to Franke's own campaign bio describing the current ward; cross-check against the new-boundary map before treating it as the ward going forward.",
+    "A claim from the research brief about a \"vacant-buildings enforcement push with Lehman/Stevenson\" could not be verified and is excluded here; the only related finding was a July 2023 informal walking tour of empty downtown buildings Franke did with councillors Trosow and Ferreira, unrelated to enforcement policy.",
+    "Harinder Kumar's campaign site (HarinderKumar.ca) is now live and is the source for his occupation, residency and platform (rechecked July 7, 2026); the City's List of Candidates now lists that site (updated July 6, 2026). His Facebook page, registered as 'harinderbhatiacanada,' still cannot be read by automated tools, and no community roles or prior candidacy are stated on his site.",
+    "Franke's campaign site was fetched in full on July 3, 2026; her four named priorities are quoted from it. No numeric second-term targets were found on the site.",
+    "Candidate list reflects the City's official List of Candidates (updated July 6, 2026, re-checked July 7): still a two-candidate field; nominations remain open until certification before Aug 24, 2026.",
+    "Some cautions and honest-numbers claims on this page are not yet tied to a linked primary source; they are pending primary-link verification before final publish."
+  ]
+}

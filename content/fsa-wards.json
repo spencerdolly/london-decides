@@ -1,0 +1,23 @@
+{
+  "note": "Approximate. FSAs cross ward boundaries; always confirm on the official map.",
+  "official_map": "https://experience.arcgis.com/experience/81a926b75cb04f5e81892267a5fe79c8",
+  "fsa": {
+    "N5V": [2, 3, 4],
+    "N5W": [1, 2, 4],
+    "N5X": [3, 5],
+    "N5Y": [3, 4],
+    "N5Z": [1, 12, 14],
+    "N6A": [6, 13],
+    "N6B": [1, 13],
+    "N6C": [11, 12, 13],
+    "N6E": [9, 12, 14],
+    "N6G": [5, 6, 7],
+    "N6H": [6, 7, 8, 13],
+    "N6J": [10, 11, 12],
+    "N6K": [8, 9, 10],
+    "N6L": [9, 10, 12, 14],
+    "N6M": [1, 14],
+    "N6N": [12, 14],
+    "N6P": [9]
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "researchedDate": "July 2, 2026",
+  "issues": [
+    {
+      "jurisdiction": "shared-province",
+      "title": "Homelessness and encampments",
+      "situation": "Homelessness was the single most-cited issue in a May 2026 CBC London reader survey (330+ responses, not a scientific poll). The city's plan, the Whole of Community System Response, has opened two 24/7 low-barrier hubs since 2023, out of an original goal of up to 15. More are planned.",
+      "honestNumbers": {
+        "text": "Two hubs open (Atlohsa's Wiigiwaaminaan Lodge and the YOU Community Youth Hub), plus a provincially run HART hub that opened in late October 2025 with 33 beds, building toward 60 plus 60 supportive housing units in its first year, and filled immediately. Most of the money is not on the tax bill: it runs through the ~$37.6M donor-funded Fund for Change, provincial Homelessness Prevention Program dollars, and federal transfers, money that is hard for voters to track through the normal budget. Council controls hub siting, zoning, and encampment protocols; addiction treatment, mental health, and income supports sit with the province and Ottawa.",
+        "source": {
+          "label": "City of London — Whole of Community System Response",
+          "url": "https://london.ca/living-london/community-services/homeless-prevention-housing/whole-community-system-response-1"
+        }
+      },
+      "ask": "How many of the planned hubs will actually be open before the next budget, and what happens when the one-time money runs out?"
+    },
+    {
+      "jurisdiction": "shared-province",
+      "title": "Open drug use and public safety",
+      "situation": "Open drug use and general safety ranked right behind homelessness in the May 2026 CBC survey, especially downtown and in Old East Village. It's tangled up with addiction treatment and health policy, but those sit with the province.",
+      "honestNumbers": {
+        "text": "Council controls the policing budget and priorities, by-law enforcement, lighting and public-space design, and outreach-program funding. It does not control drug scheduling and enforcement law (federal), addiction treatment and supervised consumption policy (provincial), or Crown prosecution decisions.",
+        "source": {
+          "label": "CBC London reader survey, May 2026",
+          "url": "https://www.cbc.ca/news/canada/london/voters-in-london-ont-zero-in-on-homelessness-drugs-roads-as-top-election-issues-survey-9.7188378"
+        }
+      },
+      "ask": "Do you support the current police-budget trajectory, and if not, what would you fund instead?"
+    },
+    {
+      "jurisdiction": "city",
+      "title": "Policing",
+      "situation": "Council approved a $672 million, four-year police budget in February 2024, roughly 30% more than the prior four-year track. It was the single largest driver of the 2024 property tax increase.",
+      "honestNumbers": {
+        "text": "The package includes 189 new positions (97 of them new officers), body cameras, a new digital evidence system, and $42M toward what is now the London Emergency Services Campus, a joint police/fire/city training facility at 3243 Manning Drive (site endorsed by council in July 2025; Phase One runs 2025–2027). The police budget was worth roughly 5 of 2024's 8.7 percentage points of tax increase. Statistics Canada's official measure puts London CMA's Crime Severity Index at 61.2 in 2024, down 6% from 2023 (national index: 77.9, down 4%). The split matters: the decline is driven by non-violent crime, now 29% below 2019, while violent crime severity (76.17 in 2024) is still about 19% above 2019. And the decline can't be pinned entirely on the new spending, since the hires were still ramping up.",
+        "source": {
+          "label": "StatCan — Crime Severity Index by CMA, 2024",
+          "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/250722/t004a-eng.htm"
+        }
+      },
+      "ask": "Based on results so far, was the $672-million police commitment worth it?"
+    },
+    {
+      "jurisdiction": "city",
+      "title": "Downtown's empty offices",
+      "situation": "Downtown London's office vacancy rate hit 31.5% in Q4 2025, per CBRE. That's the highest of any major Canadian downtown, up from 27.3% in 2023. Most of the empty space is in older Class B/C buildings, and WSIB moving out of the core was a big part of it.",
+      "honestNumbers": {
+        "text": "The city's office-to-residential conversion incentive (a forgivable loan of up to $35,000 per unit, stackable to about $50,000 with a separate affordable-housing incentive) has funded conversions including 685 Richmond St (41 units) and the former Rexall building at 166 Dundas. Whether the subsidy model is working is genuinely contested: vacancy kept climbing through 2025 despite it. Council controls zoning, CIP incentive design, and spending on streets and public spaces; it does not control private employers' return-to-office decisions.",
+        "source": {
+          "label": "CBC News on downtown vacancy",
+          "url": "https://www.cbc.ca/news/canada/london/london-s-downtown-office-vacancy-rate-is-still-the-highest-in-canada-here-s-what-could-turn-it-around-9.7038953"
+        }
+      },
+      "ask": "Should the office-conversion subsidy continue, change, or be capped? What vacancy number, by what date, counts as success?"
+    },
+    {
+      "jurisdiction": "city",
+      "title": "Property taxes",
+      "situation": "London's tax increases ran hot, then cooled: 8.7% (2024), 7.3% (2025), a proposed 3.6% for 2026 that a committee amendment trimmed to 3.4%, which stood (no veto; per CTV News, Nov. 26, 2025), and a planned 4.7% (2027), a four-year average of 6.0%. The 2024 spike was driven mainly by the police budget; later numbers came down after the mayor told staff to hold future increases under 5%.",
+      "honestNumbers": {
+        "text": "Per the 2025 BMA Municipal Study, London's average residential tax bill is $5,760 (seventh-lowest of the 33 Ontario cities over 100,000 people) while its levy per $100,000 of assessment ranks high, because London's assessment base is comparatively small (average dwelling value about $242,000 at frozen 2016 values). Both are true at once: a below-average bill at an above-average rate, and BMA publishes no single combined 'cheap or expensive' ranking. A large share of 'social' spending is also provincially mandated and cost-shared (Ontario Works, childcare, public health), not a discretionary local choice.",
+        "source": {
+          "label": "BMA Municipal Study 2025 (PDF)",
+          "url": "https://www.muskoka.on.ca/en/finance-and-administration/resources/Documents/2025-BMA-Municipal-Study---final-acc.pdf"
+        }
+      },
+      "ask": "Name one budget line you would actually cut or grow, not just 'hold the line.'"
+    },
+    {
+      "jurisdiction": "shared-federal",
+      "title": "Housing costs and supply",
+      "situation": "London's rent story runs on two tracks. The city's own Q4 2024 snapshot put the average one-bedroom at $1,765 a month, and CMHC's 2025 report put purpose-built rental vacancy at 4%, the highest since 2010. Asking and occupied rents differ: the average occupied two-bedroom was $1,645 in October 2025 (CMHC), while asking rents for a two-bedroom ran around $2,180 in June 2026 (Zumper). A household earning the census median income (about $79,500 for the London metro area) can qualify for a mortgage that covers a benchmark condo but not a house. Average home prices have been roughly flat through 2026 after several years of high increases.",
+      "honestNumbers": {
+        "text": "The federal Housing Accelerator Fund ($74M as signed, later amended to up to $81.5M for 2,371 additional units between 2024 and 2026) anchors the city's supply push, alongside the office-conversion program. Council controls zoning and approvals speed, development charges, and incentive programs; it does not control mortgage rates and lending rules (federal/Bank of Canada), income growth, or most direct housing subsidy programs.",
+        "source": {
+          "label": "City of London — Q4 2024 rental market snapshot",
+          "url": "https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=115685"
+        }
+      },
+      "ask": "Do you support duplexes and fourplexes in established neighbourhoods, yes or no?"
+    },
+    {
+      "jurisdiction": "shared-province",
+      "title": "Transit and the BRT",
+      "situation": "London's BRT was cut back, then got more expensive. Council cancelled the north ($147M) and west ($72M) legs of the original five-corridor plan in 2019; the Downtown Loop was finished in 2024, and two corridors are still under construction (East London Link and Wellington Gateway). Cost overruns and construction disruption have been steady complaints.",
+      "honestNumbers": {
+        "text": "The network's approved budget is now $454 million, up from the $280.5M council approved in 2019; about $176M of that comes from the province and Ottawa. East London Link construction was largely wrapping up through 2026; Wellington Gateway construction continues into 2027, with full service not expected until late 2027 (East) and late 2028 (Wellington). Council controls route design, funding priority, and disruption management; it does not control the pace of provincial and federal transit funding, which BRT depends on.",
+        "source": {
+          "label": "Rapid Transit (London, Ontario) — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Rapid_Transit_(London,_Ontario)"
+        }
+      },
+      "ask": "Should the cancelled north and west BRT legs be revived, and with whose money?"
+    },
+    {
+      "jurisdiction": "city",
+      "title": "Growth and roads",
+      "situation": "The London metro area counted 543,551 people in the 2021 Census and kept growing fast: up 3.2% from July 2023 to July 2024, ahead of the national 3.0%, before growth slowed sharply to about 1.0% in 2024–25 as the number of non-permanent residents fell. That growth strains roads, water and wastewater systems, and everyday services.",
+      "honestNumbers": {
+        "text": "Road and infrastructure maintenance was cited alongside homelessness and drug use as a top-three concern in the May 2026 CBC survey. Water and wastewater have their own capital plans worth hundreds of millions, paid through water rates rather than property tax. Council controls the capital plan, road reconstruction priorities, and how growth costs are split between existing taxpayers (levy) and new development (development charges); it does not control provincial highway funding or the growth policy driving population increases.",
+        "source": {
+          "label": "CBC London reader survey, May 2026",
+          "url": "https://www.cbc.ca/news/canada/london/voters-in-london-ont-zero-in-on-homelessness-drugs-roads-as-top-election-issues-survey-9.7188378"
+        }
+      },
+      "ask": "Who should pay for the roads and sewers growth requires: new development or existing homeowners?"
+    }
+  ],
+  "taxDollar": {
+    "intro": "London's 2024–2027 budget commits $5.7 billion in operating spending over four years. Property taxes cover 63% of it; the rest comes from government grants, user fees, and other revenue. The two biggest envelopes together take over half the operating budget. Worth knowing: much of the city's homelessness and housing money never touches the tax levy. It runs through the ~$37.6M donor-funded Fund for Change, provincial homelessness dollars, and federal transfers, which makes that spending hard to follow through normal budget lines. And the bill-versus-rate paradox is real: Londoners pay a below-average total bill compared to other big Ontario cities, but at an above-average rate, because home values here are comparatively low. Neither number is wrong.",
+    "breakdown": [
+      {
+        "label": "Housing, Social & Health Services",
+        "share": "33%",
+        "note": "Inflated by provincially mandated, cost-shared programs the city administers but doesn't control (Ontario Works, childcare, public health), not a discretionary local choice on the scale the number suggests."
+      },
+      {
+        "label": "Protective Services (police and fire)",
+        "share": "20%",
+        "note": "The $672M four-year police budget (189 new positions) was the largest single new recurring commitment and the main driver of the steep 2024 tax hike."
+      }
+    ]
+  },
+  "whyVote": {
+    "stat": "25.5%",
+    "text": "In London's 2022 election, only 1 in 4 people voted, a historic low. So about 71,000 people chose the mayor and all 14 councillors for a city of 400,000. That's the real story of low turnout: not that your vote counts for less, but that the small group of neighbours who show up decide for everyone who doesn't. Some ward races here came down to a few dozen ballots. It's the government closest to your life (the roads, the water, the buses, what gets built next door) and the one where showing up matters most.",
+    "source": {
+      "label": "City of London Open Data — Election 2022 Voter Turnout Results",
+      "url": "https://opendata.london.ca/documents/c906dcc5a6f54b0e8f048adb341b1ecc"
+    }
+  }
+}

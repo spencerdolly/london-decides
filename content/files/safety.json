@@ -1,0 +1,1261 @@
+{
+  "slug": "safety",
+  "title": "The Safety & Policing File",
+  "kicker": "Total crime down 18.5% since 2019 · violent crime still ~19% above 2019 · a $672M police budget council can only vote as one number · what every safety promise actually costs",
+  "researchedDate": "July 5, 2026",
+  "intro": [
+    "This page is a menu of options, not a plan. It walks through what cities actually try on safety: more officers, crisis teams, prevention, cameras, two rival drug responses, enforcement, and the police board itself. For each one it gives the strongest evidence for it, the strongest evidence against it, what it cost where it was tried, and the London-scale math, shown in full or honestly marked as not derivable. It recommends nothing. This is the most politically charged file on the site, so the evidence-both-ways rule runs at its strictest here: a reader from either side of the police debate, or the drug-policy debate, should find their own side's best evidence fairly stated, right next to its weaknesses.",
+    "One legal fact shapes everything on this page: council does not run the police. Under provincial law, council sets only the police budget's bottom-line total. It cannot approve or reject line items, it cannot direct where officers go, and the mayor's strong-mayor powers do not reach the police budget. The drug file has the same shape: treatment beds are provincial money, and a supervised consumption site needs a federal exemption the province now gates. Many safety promises are promises about someone else's powers. This page flags them.",
+    "Two rulers for every promise here, carried from the Taxes File: one percentage point of tax increase is roughly $9 million a year in city revenue, or about $38 a year on the average home. And one first-class constable's base salary is $120,445. Research was completed July 5, 2026, and every claim links to a source. The eight questions at the bottom go to every candidate in the race, equally, through the site's questionnaire, and their verbatim answers will appear here as they come in."
+  ],
+  "ruler": "One more constable ≈ $120,445 a year in base salary; ten officers ≈ $1.2M a year.",
+  "bothTrue": [
+    {
+      "afterSection": "The two crime lines",
+      "left": {
+        "fig": "+19%",
+        "text": "violent crime severity still above its 2019 level"
+      },
+      "right": {
+        "fig": "−29%",
+        "text": "non-violent crime severity well below 2019"
+      },
+      "source": {
+        "label": "StatCan table 35-10-0026-01",
+        "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510002601"
+      }
+    }
+  ],
+  "baseline": [
+    {
+      "title": "The two crime lines",
+      "body": [
+        {
+          "text": "The Crime Severity Index (CSI) is Statistics Canada's measure of police-reported crime, weighted so serious crimes count for more. London's total CSI fell from 75.1 in 2019 to 61.2 in 2024, down 18.5%, and has fallen every year since 2021. It sits well below the 2024 national index of 77.9.",
+          "source": {
+            "label": "StatCan table 35-10-0026-01",
+            "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510002601"
+          }
+        },
+        {
+          "text": "The split underneath tells two stories at once. The violent-crime index spiked to 92.2 in 2021, has fallen every year since, and at 76.2 in 2024 is still about 19% above its 2019 level of 64.1. The non-violent index, at 55.8, is 29% below 2019. A candidate saying \"crime is falling\" and a candidate saying \"violent crime is worse than before the pandemic\" are both quoting this table correctly. Both lines are shown below, because both camps will quote their half.",
+          "source": {
+            "label": "StatCan table 35-10-0026-01",
+            "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510002601"
+          }
+        },
+        {
+          "text": "The police service's own numbers point the same general direction: total Criminal Code cases fell to 26,420 in 2024, down 2.3%, and clearance rates (the share of cases solved) improved, with violent-crime clearance at 64.4%. These are the service's self-reported figures, and no 2025 annual report exists yet.",
+          "source": {
+            "label": "LPS 2024 Annual Report",
+            "url": "https://www.lpsannualreport.ca/safety/crime-trends"
+          }
+        },
+        {
+          "text": "There is no public neighbourhood-level crime data for London. The police crime map covers only the last 90 days, deliberately blurs locations, and carries the service's own disclaimer that it \"does not represent our official crime statistics.\" Any candidate claim about a specific neighbourhood's crime rate has no official public source.",
+          "source": {
+            "label": "LPS crime map page",
+            "url": "https://www.londonpolice.ca/en/services/crime-map.aspx"
+          }
+        }
+      ]
+    },
+    {
+      "title": "The police budget in context",
+      "body": [
+        {
+          "subhead": "What's committed",
+          "text": "The commitment: a $672-million police budget for 2024 through 2027, the largest single driver of 2024's 8.7% tax increase, roughly 5 of the 8.7 points, and about 2 points of 2025's 7.3%.",
+          "source": {
+            "label": "Global News",
+            "url": "https://globalnews.ca/news/10332316/london-ont-council-approves-budget-tax-increase-2024/"
+          }
+        },
+        {
+          "text": "What's in it: 189 new positions including 97 officers, $2.6 million for body-worn cameras plus $1.6 million a year to operate them, in-car cameras, Tasers for every officer, a second armoured vehicle, a public-order drone, and a $42-million share of a new training facility.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/lite/story/1.7100175"
+          }
+        },
+        {
+          "text": "That training facility is now the London Emergency Services Campus: council endorsed 3243 Manning Drive as the site in July 2025, a joint police, fire, and city project, with the first phase running 2025 to 2027.",
+          "source": {
+            "label": "city release",
+            "url": "https://london.ca/newsroom/london-city-council-approves-site-emergency-services-campus"
+          }
+        },
+        {
+          "subhead": "Inside the budget",
+          "text": "Year by year, the net tax-levy police figures run $147.0M (2024), $150.5M (2025), $151.7M (2026), $156.4M (2027).",
+          "source": {
+            "label": "budget amendment (eSCRIBE PDF)",
+            "url": "https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=106555"
+          }
+        },
+        {
+          "text": "After efficiency discussions with the mayor and budget chair, the board announced a one-time $1.5-million reduction to its 2026 operating budget in September 2025.",
+          "source": {
+            "label": "London Police Service Board",
+            "url": "https://londonpoliceserviceboard.com/the-london-police-service-board-announces-1-5-million-budget-adjustment-to-its-2026-operating-budget/"
+          }
+        },
+        {
+          "text": "Personnel are 97.09% of the police operating budget (2023 figures, the latest the service publishes). Police budgets move almost entirely with headcount and wages, and police wages are settled by binding provincial arbitration because officers cannot strike.",
+          "source": {
+            "label": "LPS operating budget page",
+            "url": "https://www.londonpolice.ca/about/reports-and-statistics/operating-budget/"
+          }
+        },
+        {
+          "subhead": "How London compares",
+          "text": "London spends below the big-city average on policing per person: $316 net per capita against a $354 average and $363 median for Ontario municipalities over 100,000 (Ottawa $305, Windsor $372, Toronto $429). Per $100,000 of assessment, London is mid-pack. Both facts sit alongside the growth above; any candidate quoting only one is telling half the story.",
+          "source": {
+            "label": "BMA Municipal Study 2025 (PDF)",
+            "url": "https://www.muskoka.on.ca/en/finance-and-administration/resources/Documents/2025-BMA-Municipal-Study---final-acc.pdf"
+          }
+        },
+        {
+          "text": "The hiring surge is real and so is the gap. StatCan counts 594 actual officers in May 2023 and 698 in May 2025, with authorized strength up from 660 to 737. Per 100,000 residents that is 125.7 to 142.8, still about 20% below the Ontario rate of 177.7.",
+          "source": {
+            "label": "StatCan Police Administration Survey",
+            "url": "https://www150.statcan.gc.ca/n1/pub/11-627-m/11-627-m2026024-eng.htm"
+          }
+        },
+        {
+          "text": "One correction to a figure in circulation: 69 officers were hired in 2024, but only 35 were growth positions. The rest replaced departures.",
+          "source": {
+            "label": "LPS 2024 Annual Report",
+            "url": "https://www.lpsannualreport.ca/"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Response times: the claim and the numbers",
+      "body": [
+        {
+          "text": "\"Among the worst response times in the province\" comes from the police service itself, in its own 2024 budget documents, as reported by CBC. There is no independent province-wide response-time comparison; Ontario publishes none. Treat the claim as the service's case for its own budget, not an audited ranking.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/london/drones-tasers-body-worn-cameras-what-s-in-the-london-police-budget-ask-1.7100175"
+          }
+        },
+        {
+          "text": "The 2023 numbers behind the headlines: emergency (Priority 1) calls averaged 10 minutes; Priority 2 calls averaged 9 hours 45 minutes; non-urgent Priority 3 calls averaged 132 hours. The service hired 19 special constables in October 2024 to triage non-emergency calls.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/london/london-police-hires-19-special-constables-in-bid-to-curb-lengthy-call-response-times-1.7365855"
+          }
+        },
+        {
+          "text": "The 2024 annual report says response times fell across all three priority levels for the first time since 2020: Priority 1 at 9 minutes 36 seconds (down 4.3%), Priority 3 down 38.3%. One measurement trap: the 2023 figures were reported as averages and the 2024 figures as 90th percentile, so \"132 hours down to 82\" mixes bases; the percentage declines are the service's own like-for-like comparison. Calls for service ran 89,776 in 2024, with average officer time per call up to 3 hours 21 minutes from 2 hours 46 minutes in 2020.",
+          "source": {
+            "label": "LPS 2024 Annual Report",
+            "url": "https://www.lpsannualreport.ca/wellness/calls-for-service"
+          }
+        },
+        {
+          "text": "What faster response buys is genuinely split in the research. The classic Kansas City study found response time unrelated to the chance of an arrest or finding a witness, because most crime is discovered after the fact.",
+          "source": {
+            "label": "US DOJ archive",
+            "url": "https://www.ojp.gov/ncjrs/virtual-library/abstracts/response-time-analysis-executive-summary"
+          }
+        },
+        {
+          "text": "The modern counterpoint: a UK study of Greater Manchester found a 10% increase in response time cut the odds of solving the crime by 4.6 percentage points. Honest synthesis: marginal minutes matter on in-progress calls, much less for the large after-the-fact share.",
+          "source": {
+            "label": "LSE working paper (PDF)",
+            "url": "https://cep.lse.ac.uk/pubs/download/dp1376.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "title": "What council can and cannot do",
+      "body": [
+        {
+          "subhead": "What council can't do",
+          "text": "Council sets only the bottom-line total of the police budget. Under the provincial Community Safety and Policing Act, the police board prepares the estimates; council \"is not bound to adopt the estimates\" but \"does not have the authority to approve or disapprove specific items.\" There is no line-by-line power, in either direction.",
+          "source": {
+            "label": "Ontario — CSPA, 2019",
+            "url": "https://www.ontario.ca/laws/statute/19c01"
+          }
+        },
+        {
+          "text": "Neither council nor the board can direct deployment. Operational decisions belong to the chief of police; the law bars even the board from directing the chief on operations. A candidate promising \"more foot patrols downtown\" or \"officers moved from traffic to neighbourhoods\" is promising something no elected official can order.",
+          "source": {
+            "label": "Open Council",
+            "url": "https://opencouncil.ca/police-service-boards-ontario/"
+          }
+        },
+        {
+          "text": "Strong-mayor powers do not reach the police budget. In a January 12, 2026 letter to heads of council, two provincial ministers confirmed those powers do not include limiting board budget increases, vetoing board estimates, or touching line items.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/lite/story/9.7093951"
+          }
+        },
+        {
+          "subhead": "What council can do",
+          "text": "If council votes a total the board says is too low, the board can take the dispute to a provincial commission. Short of that, pushback can work: Peterborough's council pushed back in 2025 and the board came back at 7.8% instead of 8.8%, with the chief now presenting bronze, silver, and gold budget options, bronze being the legal minimum.",
+          "source": {
+            "label": "Open Council",
+            "url": "https://opencouncil.ca/police-budgets-ontario/"
+          }
+        },
+        {
+          "text": "The one adjudicated Ontario precedent favoured the board: Guelph, 1999, where the commission ordered council to pay $187,750 of the board's $252,000 ask. So the inoculation runs both ways: a candidate promising to cut the police budget line by line is promising a power council does not have, and a candidate implying the police budget is untouchable is also wrong.",
+          "source": {
+            "label": "Canadian Dimension",
+            "url": "https://canadiandimension.com/articles/view/the-little-known-ontario-tribunal-standing-in-the-way-of-defunding-the-police"
+          }
+        },
+        {
+          "text": "The board has seven members: three council seats (currently Mayor Josh Morgan and Couns. Susan Stevenson and Steve Lehman), one council-appointed community member, and three provincial appointees. Voters electing a council in October are indirectly electing four of the board's seven seats.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/lite/story/9.7046745"
+          }
+        }
+      ]
+    },
+    {
+      "title": "The drug crisis in numbers",
+      "body": [
+        {
+          "subhead": "The death numbers",
+          "text": "The Middlesex-London health unit's 2025 update: the 2024 opioid death rate was 12.1 per 100,000 (more than 70 deaths), the third consecutive yearly decline and 51% below the 2021 peak. Emergency-department visits fell the same way: 491 in 2024, down more than 55% from the peak. London itself averaged 89 opioid deaths a year from 2018 to 2024. The health unit attributes the decline to \"many factors,\" including services, awareness, and changes to the toxic drug supply itself.",
+          "source": {
+            "label": "MLHU Opioid Crisis Update 2025 (PDF)",
+            "url": "https://www.healthunit.com/wp-content/uploads/2025/11/76-25-Opioid-Crisis-Update-2025.pdf"
+          }
+        },
+        {
+          "text": "Ontario-wide, for the attribution fights ahead: 2,231 opioid deaths in 2024, down 15% from 2023; the peak was 2,880 in 2021. Fentanyl appeared in more than 83% of deaths, and one in five of Ontario's opioid deaths was a homeless person.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/lite/story/1.7552875"
+          }
+        },
+        {
+          "text": "Nobody gets to claim the decline. London's Medical Officer of Health said in late 2024 it \"wasn't entirely clear\" why local numbers fell faster than the province's. The decline began while London's supervised consumption site operated, and continued provincially where sites closed. The trend line, by itself, adjudicates neither side's causal story.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/lite/story/1.7388778"
+          }
+        },
+        {
+          "subhead": "The site that closed",
+          "text": "London's supervised consumption service is gone. A supervised consumption site (SCS) is a health service where people use pre-obtained drugs under observation, with staff who reverse overdoses. The province sent 90-day notices in March 2026 ending funding for Carepoint and six other previously exempted sites.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/lite/story/9.7128193"
+          }
+        },
+        {
+          "text": "Carepoint closed as a consumption service June 13, 2026. The 446 York St. building stays open under the operator's Counterpoint program: needle and syringe distribution, supplies, HIV testing, referrals. No supervised consumption service now operates in London, and no post-closure street-impact data existed yet when this file was researched.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/lite/story/9.7231786"
+          }
+        },
+        {
+          "subhead": "The treatment side",
+          "text": "The treatment side has a new anchor: London's HART hub (Homelessness and Addiction Recovery Treatment, the province's recovery-focused model) opened in late October 2025 at the Salvation Army Centre of Hope, led by CMHA Thames Valley, with $6.3 million a year for three years. Its first 33 beds filled immediately.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/lite/story/9.6947076"
+          }
+        },
+        {
+          "text": "The hub's full plan builds to 60 beds, by converting existing recovery beds, plus 60 supportive-housing units in its first year.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/lite/story/1.7449828"
+          }
+        },
+        {
+          "text": "Nobody publishes London treatment or detox wait times. The city's own community-safety plan update lists a \"decrease in wait times for assessment and admission to publicly funded substance use treatment services\" as a goal: an official acknowledgment that waits are a problem, without a published baseline.",
+          "source": {
+            "label": "CSWB 2026 Update (eSCRIBE PDF)",
+            "url": "https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=122866"
+          }
+        }
+      ]
+    },
+    {
+      "title": "What London already runs",
+      "body": [
+        {
+          "subhead": "Teams and patrols",
+          "text": "COAST pairs a police officer with a health worker, a model called co-response, seven days a week. It handles 100 to 150 client calls a month that would otherwise need a patrol response, per Carleton University's early evaluation, which was positive on diversion but found no evidence of broader impact. Its total budget has never been published.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/london/as-a-tool-to-help-those-in-crisis-coast-program-gets-positive-early-review-1.6584569"
+          }
+        },
+        {
+          "text": "London Cares runs two dedicated 24/7 street-outreach teams, out of five in the system, doing crisis de-escalation, naloxone, and referrals. The wider homelessness response runs about $46 million a year, $16 million of it municipal, and the expiry of two federal programs means winding down one of the five outreach teams.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/lite/story/9.6999273"
+          }
+        },
+        {
+          "text": "Project Pathways is the police open-air drug strategy: 27 constables and 3 supervisors, seven days a week, since April 2025. Through February 2026: 5,011 calls for service, 1,851 seizures, 75 charges, and 1,406 referrals to services, of which 18% were accepted. Those ratios appear again in the enforcement option below; both sides will quote them.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/lite/story/9.7099450"
+          }
+        },
+        {
+          "text": "A 22-member community foot patrol unit has walked downtown and Old East Village since March 2023; its annual cost is unpublished. The strongest foot-patrol evidence, a Philadelphia randomized trial across 120 violent-crime hotspots, found a 23% relative drop in reported violent crime while officers were out walking.",
+          "source": {
+            "label": "DOJ CrimeSolutions",
+            "url": "https://crimesolutions.ojp.gov/ratedprograms/police-foot-patrol-philadelphia-2009"
+          }
+        },
+        {
+          "subhead": "Cameras",
+          "text": "The downtown camera program dates to 2001. It ran 17 cameras at about $70,000 a year as of 2018; the post-expansion count and cost are unpublished.",
+          "source": {
+            "label": "Global News",
+            "url": "https://globalnews.ca/news/4118163/how-surveillance-cameras-help-police-respond-to-crime-in-downtown-london/"
+          }
+        },
+        {
+          "text": "The 2024 camera expansion drew a $255,000 provincial grant share, part of a $2-million province-wide CCTV grant round.",
+          "source": {
+            "label": "MPP release",
+            "url": "https://robflackmpp.ca/ontario-investing-to-keep-elgin-middlesex-london-safe/"
+          }
+        },
+        {
+          "subhead": "Prevention and harm reduction",
+          "text": "Every Ontario municipality must keep a Community Safety and Well-Being (CSWB) plan; it is the statutory home for any prevention strategy. London's 2026 update, in the council pipeline at research time, names five priorities: mental health, housing, substance use, crime, and gender-based violence. A candidate's \"prevention strategy\" either uses this plan or ignores it. That is a checkable difference.",
+          "source": {
+            "label": "CSWB 2026 Update (eSCRIBE PDF)",
+            "url": "https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=122866"
+          }
+        },
+        {
+          "text": "The live flashpoint: the health unit distributed 602,983 needles and 224,079 pipes in 2025 through harm-reduction supply programs. A March 2026 council motion sought to bar city-funded agencies from distributing drug-use supplies downtown; the agencies and health unit noted the funding is provincial and federal, not municipal, so a council motion mostly cannot reach it. The Medical Officer of Health opposed the motion.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/lite/story/9.7116326"
+          }
+        }
+      ]
+    }
+  ],
+  "bars": [
+    {
+      "title": "Violent vs non-violent crime severity",
+      "afterSection": "The two crime lines",
+      "note": "Same StatCan table, two directions. Total CSI (61.2 in 2024) is down 18.5% from 2019; the violent index is still above 2019 while the non-violent index is well below it. A candidate quoting only one line is telling half the story.",
+      "rows": [
+        {
+          "label": "Violent 2019",
+          "value": 64.05,
+          "display": "64.1"
+        },
+        {
+          "label": "Violent 2024",
+          "value": 76.17,
+          "display": "76.2 (+19% vs 2019)"
+        },
+        {
+          "label": "Non-viol. 2019",
+          "value": 78.86,
+          "display": "78.9"
+        },
+        {
+          "label": "Non-viol. 2024",
+          "value": 55.76,
+          "display": "55.8 (−29% vs 2019)"
+        }
+      ],
+      "source": {
+        "label": "StatCan table 35-10-0026-01",
+        "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510002601"
+      }
+    },
+    {
+      "title": "Police officers per 100,000 residents",
+      "afterSection": "The police budget in context",
+      "note": "The hiring surge is real: 594 actual officers in May 2023 to 698 in May 2025 (authorized strength 660 to 737). London still sits about 20% below the Ontario rate.",
+      "rows": [
+        {
+          "label": "London 2023",
+          "value": 125.7,
+          "display": "125.7"
+        },
+        {
+          "label": "London 2025",
+          "value": 142.8,
+          "display": "142.8"
+        },
+        {
+          "label": "Ontario 2025",
+          "value": 177.7,
+          "display": "177.7"
+        },
+        {
+          "label": "Canada 2025",
+          "value": 180.3,
+          "display": "180.3"
+        }
+      ],
+      "source": {
+        "label": "StatCan Police Administration Survey",
+        "url": "https://www150.statcan.gc.ca/n1/pub/11-627-m/11-627-m2026024-eng.htm"
+      }
+    },
+    {
+      "title": "Net police cost per person, Ontario cities over 100,000",
+      "afterSection": "The police budget in context",
+      "note": "Net cost per capita excluding amortization; the group average is $354 and the median $363. London spends below the big-city average per person on police, even after the 2024 increase.",
+      "rows": [
+        {
+          "label": "Ottawa",
+          "value": 305,
+          "display": "$305"
+        },
+        {
+          "label": "London",
+          "value": 316,
+          "display": "$316"
+        },
+        {
+          "label": "Waterloo Reg.",
+          "value": 340,
+          "display": "$340"
+        },
+        {
+          "label": "Windsor",
+          "value": 372,
+          "display": "$372"
+        },
+        {
+          "label": "Toronto",
+          "value": 429,
+          "display": "$429"
+        }
+      ],
+      "source": {
+        "label": "BMA Municipal Study 2025 (PDF)",
+        "url": "https://www.muskoka.on.ca/en/finance-and-administration/resources/Documents/2025-BMA-Municipal-Study---final-acc.pdf"
+      }
+    },
+    {
+      "title": "One-year opioid-death change to 2025, by jurisdiction",
+      "afterSection": "The drug crisis in numbers",
+      "note": "Federal series, one-year change to 2025 (compare provinces only through this series). Declines this broad, across jurisdictions with opposite drug policies, cannot cleanly credit or indict either model; the changing illegal supply itself is the confounder.",
+      "rows": [
+        {
+          "label": "Canada",
+          "value": 23,
+          "display": "−23%"
+        },
+        {
+          "label": "BC",
+          "value": 21,
+          "display": "−21%"
+        },
+        {
+          "label": "Ontario",
+          "value": 38,
+          "display": "−38%"
+        },
+        {
+          "label": "Alberta",
+          "value": 4,
+          "display": "−4%"
+        }
+      ],
+      "source": {
+        "label": "federal substance-harms surveillance",
+        "url": "https://health-infobase.canada.ca/substance-related-harms/opioids-stimulants/"
+      }
+    }
+  ],
+  "chart": {
+    "title": "Police officers: authorized vs actual",
+    "afterSection": "The police budget in context",
+    "note": "StatCan Police Administration Survey, May counts. The hiring surge is real and so is the gap between authorized strength and officers actually on the job.",
+    "rows": [
+      {
+        "label": "May 2023",
+        "promised": 660,
+        "delivered": 594,
+        "promisedLabel": "660 authorized",
+        "deliveredLabel": "594 actual"
+      },
+      {
+        "label": "May 2025",
+        "promised": 737,
+        "delivered": 698,
+        "promisedLabel": "737 authorized",
+        "deliveredLabel": "698 actual"
+      }
+    ],
+    "source": {
+      "label": "StatCan Police Administration Survey",
+      "url": "https://www150.statcan.gc.ca/n1/pub/11-627-m/11-627-m2026024-eng.htm"
+    }
+  },
+  "options": [
+    {
+      "name": "More sworn officers",
+      "whatItIs": "Raise the force's authorized strength beyond the 97 growth officers already funded through 2027; or, from the other side, decline to renew that trajectory in the next multi-year budget. London had 698 actual officers in May 2025 against 737 authorized.",
+      "evidenceFor": [
+        {
+          "text": "The best-identified American evidence finds more police reduce serious crime: a measurement-error-corrected study puts the effect at roughly a 5% drop in cost-weighted crime for a 10% force increase, concentrated in violent crime.",
+          "source": {
+            "label": "NBER working paper",
+            "url": "https://www.nber.org/papers/w18815"
+          }
+        },
+        {
+          "text": "A 2022 study across US cities: each additional officer abates approximately 0.1 homicides, about one homicide prevented per ten officers added, with per-capita effects twice as large for Black victims; larger forces also made fewer arrests for serious crimes.",
+          "source": {
+            "label": "AER: Insights",
+            "url": "https://www.aeaweb.org/articles?id=10.1257/aeri.20200792"
+          }
+        },
+        {
+          "text": "A US federal hiring-grant study found each added officer prevented about 4 violent and 15 property crimes, and put the social value of a marginal officer above $300,000.",
+          "source": {
+            "label": "Journal of Public Economics",
+            "url": "https://www.sciencedirect.com/science/article/abs/pii/S0047272718302305"
+          }
+        },
+        {
+          "text": "How officers are used matters as much as how many: hot-spots policing (concentrating patrols on the small map areas where crime clusters) is rated Effective by the US National Institute of Justice's evidence registry, with modest average effects.",
+          "source": {
+            "label": "NIJ CrimeSolutions",
+            "url": "https://crimesolutions.ojp.gov/ratedpractices/8"
+          }
+        }
+      ],
+      "evidenceAgainst": [
+        {
+          "text": "The same 2022 study cuts the other way in the same abstract: larger forces make more arrests for low-level \"quality-of-life\" offences, \"with effects that imply a disproportionate burden for Black Americans.\" Quote the two halves together or not at all.",
+          "source": {
+            "label": "AER: Insights",
+            "url": "https://www.aeaweb.org/articles?id=10.1257/aeri.20200792"
+          }
+        },
+        {
+          "text": "The Canadian record does not show the American relationship. Public Safety Canada's own research synthesis: police resources returned to early-1990s levels while crime fell 46% since 1991, and across provinces and cities police levels and crime rates \"can often be positively correlated.\" London's own tables fit the ambiguity: total crime severity fell from 2022 to 2024 while officers were being added, and the violent index began falling in 2022, before the hires ramped.",
+          "source": {
+            "label": "Public Safety Canada (PDF)",
+            "url": "https://www.publicsafety.gc.ca/lbrr/archives/cnmcs-plcng/cn32237-eng.pdf"
+          }
+        },
+        {
+          "text": "Approved positions are not filled positions. Ontario faces a province-wide police recruiting shortage: services launched a joint recruiting campaign in July 2025 amid staffing shortfalls, and the province expanded police-college intake. There is no published tracker of London's progress toward the 97 growth positions.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/toronto/ontario-police-associations-launch-recruiting-campaign-1.7578157"
+          }
+        },
+        {
+          "text": "The response-time case is genuinely split: the classic Kansas City finding is that response time doesn't affect arrests for the large share of crimes discovered after the fact, while the modern UK evidence says faster response improves clearance of in-progress calls. A candidate selling officers on response times owes voters which call types they mean.",
+          "source": {
+            "label": "LSE working paper (PDF)",
+            "url": "https://cep.lse.ac.uk/pubs/download/dp1376.pdf"
+          }
+        }
+      ],
+      "costElsewhere": [
+        {
+          "text": "The unit price at home: an LPS first-class constable's base salary is $120,445 to $131,285 on the July 2025 grid, before benefits, equipment, and supervision. A fully loaded average across the whole service works out to roughly $151,000 per employee, an average across all ranks and civilians, not a hiring quote.",
+          "source": {
+            "label": "LPS salary grid",
+            "url": "https://www.londonpolice.ca/en/careers/Salary-and-Benefits.aspx"
+          }
+        }
+      ],
+      "londonScale": {
+        "text": "Ten additional officers cost about $1.2 million a year in base salary alone. Closing the gap to the Ontario-average staffing rate would take roughly 170 more officers, $20 million-plus a year in base salary, more than two points of tax levy, before civilian support, vehicles, or facilities. A candidate promising \"average staffing\" owes voters that number.",
+        "derivable": true,
+        "source": {
+          "label": "StatCan Police Administration Survey",
+          "url": "https://www150.statcan.gc.ca/n1/pub/11-627-m/11-627-m2026024-eng.htm"
+        }
+      },
+      "whoDecides": {
+        "jurisdiction": "shared-province",
+        "note": "The board and chief control positions and deployment; council votes only the total; the province holds the arbitration backstop. The next multi-year police budget will be set by the council and board chosen after October 26."
+      }
+    },
+    {
+      "name": "Co-response and civilian crisis teams",
+      "whatItIs": "Pair health workers with police (London's COAST model), or send civilian teams instead of police (the Toronto and Denver model), for mental-health, addiction, and social-disorder calls. Co-response means a health professional attends alongside an officer; civilian dispatch replaces the police response entirely.",
+      "evidenceFor": [
+        {
+          "text": "Denver's randomized rollout of civilian teams cut reports of targeted low-level offences (trespass, public disorder) by 34% in served areas, at a direct cost of $151 per offence reduced versus roughly $646 for criminal-justice processing of a comparable offence.",
+          "source": {
+            "label": "Science Advances",
+            "url": "https://www.science.org/doi/10.1126/sciadv.abm2106"
+          }
+        },
+        {
+          "text": "Toronto's Community Crisis Service at scale: 29,000-plus calls from March 2022 to July 2025, and in 2024 it handled 78% of 911-transferred calls with no police involvement. It expanded citywide in September 2024, three months early.",
+          "source": {
+            "label": "City of Toronto report (PDF)",
+            "url": "https://www.toronto.ca/legdocs/mmis/2025/cc/bgrd/backgroundfile-258946.pdf"
+          }
+        },
+        {
+          "text": "London's own COAST diverts 100 to 150 client calls a month from patrol, with over 80% client satisfaction, per Carleton University's early evaluation.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/london/as-a-tool-to-help-those-in-crisis-coast-program-gets-positive-early-review-1.6584569"
+          }
+        }
+      ],
+      "evidenceAgainst": [
+        {
+          "text": "The model's 36-year flagship collapsed: CAHOOTS in Eugene, Oregon shut down in its home city in April 2025 over funding, with the city contract covering only about 40% of its cost. The economics depend on someone paying, and the payer blinked.",
+          "source": {
+            "label": "OPB",
+            "url": "https://www.opb.org/article/2025/04/08/cahoots-service-ending-in-eugene-effective-immediately/"
+          }
+        },
+        {
+          "text": "The rigorous evidence is still thin: a police-chiefs' association review calls co-responder evidence \"preliminary,\" with few evaluations that assess impact rigorously, and no completed high-grade systematic review exists yet.",
+          "source": {
+            "label": "IACP review (PDF)",
+            "url": "https://www.theiacp.org/sites/default/files/IDD/Review%20of%20Co-Responder%20Team%20Evaluations.pdf"
+          }
+        },
+        {
+          "text": "Scale is the other limit: health-related calls are about 7% of police workload in a Detroit replication study. Diverting them improves those encounters; it does not much shrink police budgets or touch violent crime.",
+          "source": {
+            "label": "Police Practice and Research",
+            "url": "https://www.tandfonline.com/doi/full/10.1080/15614263.2022.2102494"
+          }
+        },
+        {
+          "text": "Denver's own study found no detectable effect on more serious crimes, and its authors flag that part of the 34% drop may be a reporting artifact, since health responders file fewer offence reports.",
+          "source": {
+            "label": "Science Advances",
+            "url": "https://www.science.org/doi/10.1126/sciadv.abm2106"
+          }
+        },
+        {
+          "text": "COAST's evaluation found no evidence of better treatment outcomes downstream; in the evaluators' words, it \"isn't having a broader, more pervasive impact.\"",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/london/as-a-tool-to-help-those-in-crisis-coast-program-gets-positive-early-review-1.6584569"
+          }
+        }
+      ],
+      "costElsewhere": [
+        {
+          "text": "Toronto's service cost a verified $13.7 million in 2023 for a city of about three million; later reported figures ($31.7M in 2025) rest on weaker sourcing.",
+          "source": {
+            "label": "City of Toronto report (PDF)",
+            "url": "https://www.toronto.ca/legdocs/mmis/2025/cc/bgrd/backgroundfile-258946.pdf"
+          }
+        },
+        {
+          "text": "Eugene's CAHOOTS self-reported about $2.1 million a year while handling 17% of police call volume, with police backup needed in under 1% of calls. Operator-reported figures, not audited ones.",
+          "source": {
+            "label": "White Bird Clinic",
+            "url": "https://whitebirdclinic.org/what-is-cahoots/"
+          }
+        }
+      ],
+      "londonScale": {
+        "text": "COAST's budget is unpublished, so a London expansion cost cannot be derived from public sources; that is the first costed question for any candidate proposing one. For scale only: a Toronto-per-capita equivalent would be roughly $2 to 2.5 million a year for London's population, but Toronto's is a civilian-dispatch model, not COAST's police-paired model. The models are not interchangeable, and neither has a published London price.",
+        "derivable": false,
+        "source": {
+          "label": "City of Toronto report (PDF)",
+          "url": "https://www.toronto.ca/legdocs/mmis/2025/cc/bgrd/backgroundfile-258946.pdf"
+        }
+      },
+      "whoDecides": {
+        "jurisdiction": "shared-province",
+        "note": "Shared: the partner agencies (police, hospitals, CMHA) and the police board control staffing; the province holds health funding; council holds city grants. A 911-diversion model like Toronto's would also need dispatch integration the city does not control alone."
+      }
+    },
+    {
+      "name": "Prevention and upstream spending",
+      "whatItIs": "Fund programs that reduce offending before it happens: cognitive-behavioural youth programs, summer jobs, street lighting and design, violence-interrupter models. The evidence belongs to specific program models, not to \"community programs\" in general.",
+      "evidenceFor": [
+        {
+          "text": "Becoming a Man, a Chicago cognitive-behavioural program for teen boys, has two randomized trials behind it: violent-crime arrests fell 45 to 50% during the program, with estimated benefit-cost ratios from 5-to-1 to 30-to-1.",
+          "source": {
+            "label": "Quarterly Journal of Economics",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/29456270/"
+          }
+        },
+        {
+          "text": "Summer jobs: Chicago's program cut violent-crime arrests 43% over 16 months in a randomized trial, with most of the decline arriving after the eight-week job ended.",
+          "source": {
+            "label": "Science",
+            "url": "https://www.science.org/doi/10.1126/science.1257809"
+          }
+        },
+        {
+          "text": "Street lighting: a New York public-housing randomized trial found, at minimum, a 36% reduction in night-time outdoor serious crime; the US evidence registry rates improved lighting Promising.",
+          "source": {
+            "label": "NBER working paper",
+            "url": "https://www.nber.org/papers/w25798"
+          }
+        }
+      ],
+      "evidenceAgainst": [
+        {
+          "text": "The same results look smaller in standardized terms: an independent re-analysis rates the youth program's arrest effects as small, large percentage drops off a low base. Both descriptions are true at once.",
+          "source": {
+            "label": "Evidence for ESSA",
+            "url": "https://www.evidenceforessa.org/program/becoming-a-man-bam/"
+          }
+        },
+        {
+          "text": "Scale-up at the hardest end is unproven: a randomized trial with men at extreme risk of violence in Chicago found no statistically significant change in its primary serious-violence measure.",
+          "source": {
+            "label": "NBER working paper",
+            "url": "https://www.nber.org/papers/w30852"
+          }
+        },
+        {
+          "text": "Violence-interrupter results are genuinely mixed across cities: mostly positive in Chicago evaluations, inconsistent across sites in Baltimore.",
+          "source": {
+            "label": "John Jay research review",
+            "url": "https://johnjayrec.nyc/2020/11/09/av2020/"
+          }
+        },
+        {
+          "text": "The verified effects belong to specific program models measured over one-to-two-year research windows, and prevention pays off on horizons that outrun budget cycles and council terms. That is an analysis point, not a cited finding."
+        }
+      ],
+      "costElsewhere": [],
+      "londonScale": {
+        "text": "No consolidated crime-prevention budget line exists for London, so a costed prevention portfolio cannot be derived from published sources. The statutory hook does exist: the Community Safety and Well-Being Plan's 2026 update, where any prevention promise would have to live. A promise that names a program model, annual dollars, neighbourhoods, and a check-back year is checkable. \"More community programs\" is not.",
+        "derivable": false,
+        "source": {
+          "label": "CSWB 2026 Update (eSCRIBE PDF)",
+          "url": "https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=122866"
+        }
+      },
+      "whoDecides": {
+        "jurisdiction": "city",
+        "note": "Almost entirely council's own jurisdiction: recreation, neighbourhood services, lighting, and grants are ordinary council votes. The province holds the school and health levers; the evidence-based youth models are city-fundable. This is the one option space fully inside council's power."
+      }
+    },
+    {
+      "name": "Surveillance technology",
+      "whatItIs": "Cameras and sensors: expanding the downtown CCTV program, automatic licence-plate readers (ALPR), drones, body-worn cameras, and the facial-recognition question underneath all of them. Much of this list already exists; candidates often propose what is already running.",
+      "evidenceFor": [
+        {
+          "text": "The 40-year evidence on CCTV is specific: a systematic review of 80 evaluations found about a 13% overall crime reduction, strongest in parking areas and property crime, and only for actively monitored systems. Passive camera systems showed no significant effect.",
+          "source": {
+            "label": "systematic review",
+            "url": "https://ericpiza.net/2020/12/02/cctv-review/"
+          }
+        },
+        {
+          "text": "Plate readers are already in use with a clear operational case: London police describe cruiser-mounted scanning for stolen plates and vehicles and suspended drivers, run under a privacy impact assessment and provincial privacy-commissioner guidelines.",
+          "source": {
+            "label": "LPS ALPR page",
+            "url": "https://www.londonpolice.ca/crime-prevention/traffic-and-road-safety/automatic-licence-plate-recognition-system/"
+          }
+        },
+        {
+          "text": "Body-worn cameras began rolling out in January 2025, with a target of all frontline officers around the start of 2026. No completion confirmation had been published as of July 2026.",
+          "source": {
+            "label": "LPS body-worn cameras page",
+            "url": "https://www.londonpolice.ca/community/body-worn-cameras/"
+          }
+        }
+      ],
+      "evidenceAgainst": [
+        {
+          "text": "The same CCTV review found weak effects on violent street crime, the setting where London's safety debate actually lives, and no verified evidence exists that cameras improve the feeling of safety.",
+          "source": {
+            "label": "systematic review",
+            "url": "https://ericpiza.net/2020/12/02/cctv-review/"
+          }
+        },
+        {
+          "text": "Canada's privacy regulators, on police facial recognition, in their own words: the \"current legislative context for police use of FR is insufficient,\" facial data \"speaks to the very core of individual identity,\" and their guidance \"should not be read as justifying, endorsing or approving the use of FR.\"",
+          "source": {
+            "label": "Privacy Commissioner of Canada",
+            "url": "https://www.priv.gc.ca/en/privacy-topics/surveillance/police-and-public-safety/gd_fr_202205/"
+          }
+        },
+        {
+          "text": "London has a facial-recognition history voters may hear about: in 2020 the police service initially denied, then confirmed, that officers had accessed the Clearview AI tool; a review found seven officers had used free trial accounts, one in an investigation. No facial-recognition program currently exists.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/lite/story/1.5485139"
+          }
+        },
+        {
+          "text": "Nobody publishes the current downtown camera count or operating cost; the last public anchors are 2018's 17 cameras at about $70,000 a year. That is an accountability gap in itself.",
+          "source": {
+            "label": "Global News",
+            "url": "https://globalnews.ca/news/4118163/how-surveillance-cameras-help-police-respond-to-crime-in-downtown-london/"
+          }
+        }
+      ],
+      "costElsewhere": [
+        {
+          "text": "The 2024 CCTV expansion drew a $255,000 provincial grant share; the 2018 anchor works out to about $4,000 per camera per year in operating cost.",
+          "source": {
+            "label": "MPP release",
+            "url": "https://robflackmpp.ca/ontario-investing-to-keep-elgin-middlesex-london-safe/"
+          }
+        }
+      ],
+      "londonScale": {
+        "text": "The current system's cost is not derivable: the post-expansion camera count and operating cost are unpublished. A doubling of the 2018-era system would plausibly run low six figures a year in operating money, but the honest label is unknown. A candidate promising \"more cameras\" should also say which system they mean: the city's downtown CCTV is council's money, while police technology sits inside the police budget total that council cannot line-item.",
+        "derivable": false,
+        "source": {
+          "label": "Global News",
+          "url": "https://globalnews.ca/news/4118163/how-surveillance-cameras-help-police-respond-to-crime-in-downtown-london/"
+        }
+      },
+      "whoDecides": {
+        "jurisdiction": "shared-province",
+        "note": "Split three ways: council owns the downtown CCTV budget; the board and chief own police technology inside the budget total; federal and provincial privacy law constrains all of it."
+      }
+    },
+    {
+      "name": "A recovery-first drug response",
+      "whatItIs": "Organize the drug response around treatment: detox and treatment beds, rapid access to opioid-agonist medication, recovery-oriented housing, with harm-reduction services de-emphasized or excluded. Alberta is the reference model; Ontario's HART hubs are the version London actually has. This option and the next are mirror images, held to identical rigor.",
+      "evidenceFor": [
+        {
+          "text": "Treatment demand demonstrably exceeds supply: London's first 33 hub beds filled immediately, and a year into the provincial rollout, reporting found demand far exceeding capacity, with many hubs only partially operational. Whatever else is true, the beds get used.",
+          "source": {
+            "label": "Canadian Affairs",
+            "url": "https://www.canadianaffairs.news/2026/03/01/ontarios-hart-hubs-a-year-in-the-wins-and-failures/"
+          }
+        },
+        {
+          "text": "Rapid access to medication has real published outcomes: Alberta's virtual opioid-dependency program took the median wait for opioid-agonist treatment from six days to zero, with 90% retention at six months among ongoing-care clients, in a chart-review study without a control group. Opioid-agonist treatment (medication such as methadone or buprenorphine that replaces street opioids) carries the strongest mortality evidence in the whole field.",
+          "source": {
+            "label": "Addiction Science & Clinical Practice",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9330968/"
+          }
+        },
+        {
+          "text": "Alberta's 2024 result was real: opioid deaths fell about 37% in 2024 from the 2023 record.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/lite/story/1.7410594"
+          }
+        },
+        {
+          "text": "Alberta also eliminated the former $40-a-day client fee for publicly funded live-in treatment and reports more than 10,000 added treatment spaces. The capacity claims are the province's own accounting of its model.",
+          "source": {
+            "label": "Government of Alberta",
+            "url": "https://www.alberta.ca/alberta-recovery-oriented-system-of-care"
+          }
+        },
+        {
+          "text": "Even operators on the harm-reduction side concede the premise that consumption services without treatment capacity leave people cycling. A Hamilton hub operator's on-record verdict: \"Both programs are needed.\"",
+          "source": {
+            "label": "Canadian Affairs",
+            "url": "https://www.canadianaffairs.news/2026/03/01/ontarios-hart-hubs-a-year-in-the-wins-and-failures/"
+          }
+        }
+      ],
+      "evidenceAgainst": [
+        {
+          "text": "The 2025 data undercut the strong causal claim. National opioid deaths fell 23% in 2025, Ontario's fell 38% and British Columbia's 22% on the federal series, but Alberta's fell only 4%, with Alberta's overdose EMS responses up sharply. Deaths fell across jurisdictions with opposite drug policies, and researchers point to changes in the illegal supply itself as a major confounder.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/lite/story/9.7242807"
+          }
+        },
+        {
+          "text": "Leaving treatment is the highest-risk moment. In a British study of consecutive detox patients, the overdose deaths in the following year occurred among those who successfully completed detox, having lost tolerance; none among non-completers.",
+          "source": {
+            "label": "BMJ",
+            "url": "https://www.bmj.com/content/326/7396/959"
+          }
+        },
+        {
+          "text": "A meta-analysis of more than 138,000 patients found all-cause death rates roughly three times higher out of methadone treatment than in it, with risk spiking immediately after leaving. Any recovery-first design is accountable for what happens at discharge.",
+          "source": {
+            "label": "BMJ meta-analysis",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/28446428/"
+          }
+        },
+        {
+          "text": "The involuntary-treatment extension has weak-to-negative evidence: the systematic review of compulsory treatment found the evidence \"does not, on the whole, suggest improved outcomes,\" with some studies suggesting potential harms. A candidate pointing at Alberta's coming involuntary layer owes voters this literature.",
+          "source": {
+            "label": "Int. Journal of Drug Policy",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/26790691/"
+          }
+        },
+        {
+          "text": "No outcome accountability exists yet on either front: Alberta has published no facility-level completion or relapse outcomes, and Ontario has published no intake or outcome numbers for London's hub. The hub design also bans consumption services and needle exchange on site, and, per reporting, drug checking. London's March 2026 mass-overdose event (roughly 39 to 40 calls in 24 hours) was identified through the now-closed consumption site's drug-checking capability. Pairing those two facts is this page's analysis, not a cited finding.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/lite/story/9.7126514"
+          }
+        }
+      ],
+      "costElsewhere": [
+        {
+          "text": "Alberta's Lethbridge recovery community: $19 million capital for 50 beds ($380,000 a bed) and $3.4 million a year operating, about $68,000 per bed per year.",
+          "source": {
+            "label": "Global News",
+            "url": "https://globalnews.ca/news/9977925/lethbridge-addictions-recovery-community-opens/"
+          }
+        },
+        {
+          "text": "London's hub: $6.3 million a year across roughly 59 funded beds works out near $107,000 per bed per year, overstated as a bed cost because the money also buys wraparound services.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/lite/story/9.6947076"
+          }
+        }
+      ],
+      "londonScale": {
+        "text": "The size of London's treatment shortfall cannot be stated, because neither local bed counts nor wait times are published; that absence is itself the first question for candidates. Scale anchor: 100 treatment beds at the Alberta operating rate is about $6.8 million a year plus roughly $38 million capital, and none of it is council money. Health care is provincial. Council can vote land, zoning, siting support, and advocacy; a recovery-first council candidate is mostly promising to ask the province, and the costed question is what they do while waiting.",
+        "derivable": true,
+        "source": {
+          "label": "Global News",
+          "url": "https://globalnews.ca/news/9977925/lethbridge-addictions-recovery-community-opens/"
+        }
+      },
+      "whoDecides": {
+        "jurisdiction": "province",
+        "note": "The province, overwhelmingly: treatment beds, hub funding, and withdrawal management are Ministry of Health money, and Ottawa sets the federal funding streams. Council's levers are siting, land, small grants, and advocacy."
+      }
+    },
+    {
+      "name": "A harm-reduction drug response",
+      "whatItIs": "Organize the drug response around keeping people alive and connected while they use: supervised consumption, naloxone distribution, needle and syringe programs, drug checking, and, at the contested outer edge, prescribed safer supply, with treatment offered but not required. Since June 13, 2026, no supervised consumption service operates in London. This option and the previous one are mirror images, held to identical rigor.",
+      "evidenceFor": [
+        {
+          "text": "The strongest specific outcome in the whole drug section: across Canada's federally exempted consumption sites, zero fatal overdoses have ever occurred on-site, against 41,538 overdoses managed by staff. Even the critique literature does not dispute on-site reversals.",
+          "source": {
+            "label": "Health Canada surveillance",
+            "url": "https://health-infobase.canada.ca/supervised-consumption-sites/"
+          }
+        },
+        {
+          "text": "Near-site mortality studies point the same way: fatal overdoses within 500 metres of Vancouver's Insite fell 35% after it opened, versus 9% citywide.",
+          "source": {
+            "label": "The Lancet",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/21497898/"
+          }
+        },
+        {
+          "text": "Toronto neighbourhoods with sites saw overdose mortality fall from 8.10 to 2.70 per 100,000 after 2017, with no decline elsewhere, in an ecological study design that cannot prove causation.",
+          "source": {
+            "label": "The Lancet Public Health",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/38307685/"
+          }
+        },
+        {
+          "text": "The uncontested baseline layer: take-home naloxone reduces overdose deaths among participants and communities, and needle and syringe programs cut HIV transmission by roughly a third to a half, per systematic reviews. A US systematic review of consumption sites found they may reduce overdose deaths and improve access to care \"while not increasing crime or public nuisance.\"",
+          "source": {
+            "label": "Addiction (systematic review)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/27028542/"
+          }
+        },
+        {
+          "text": "London's own safer-supply program, Canada's first, has a peer-reviewed cohort study: after entry, clients' emergency visits fell (rate ratio 0.69), hospital admissions fell (0.46), and health-care costs dropped from $15,635 to $7,310 per person-year, with no change in the comparison group. The authors call it preliminary evidence.",
+          "source": {
+            "label": "CMAJ cohort study",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9484622/"
+          }
+        }
+      ],
+      "evidenceAgainst": [
+        {
+          "text": "Said straight: the population-level mortality evidence is weaker than advocates imply. A 2025 federal systematic review of Canadian studies found province-wide analyses generally showed no significant association between consumption sites and population-level overdose deaths; smaller-area protection appeared in some studies but not consistently. The strong claim is lives saved on-site and near-site, not city-wide death curves.",
+          "source": {
+            "label": "PHAC systematic review",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12652267/"
+          }
+        },
+        {
+          "text": "Coverage is one reason: in British Columbia's 2025 data, 48% of deaths were in private residences and 20% outdoors, places sites do not reach.",
+          "source": {
+            "label": "BC Coroners Service release",
+            "url": "https://news.gov.bc.ca/releases/2026PSSG0011-000138"
+          }
+        },
+        {
+          "text": "The disorder critique has real data behind it, and the block-level literature is genuinely mixed: the best recent study, on Toronto police data, found break-and-enters within 400 metres jumped 49.9% when sites were implemented and then declined on trend, alongside declining robberies and vehicle thefts. Read it beside the US review's no-increase finding; both are in print.",
+          "source": {
+            "label": "interrupted time-series study",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/41288977/"
+          }
+        },
+        {
+          "text": "Ontario's own commissioned review of a Toronto site is more nuanced than either camp quotes it: it found the site \"suitable to maintain funding\" while documenting real operational failures, including untrained security and weak community responsiveness. The province proceeded with closures anyway. Both halves belong in print.",
+          "source": {
+            "label": "Ontario ministry review (PDF)",
+            "url": "https://www.ontario.ca/files/2024-08/moh-consumption-treatment-service-review-unity-health-en-2024-08-19.pdf"
+          }
+        },
+        {
+          "text": "Safer-supply diversion is a live, documented dispute with a London face on each side: a London physician's on-record clinical observations describe a collapsed street price for hydromorphone and harms concentrated in Old East Village, while the peer-reviewed London cohort study measures different outcomes (health use and costs). Both can be true at once; a candidate quoting one owes voters the other.",
+          "source": {
+            "label": "Canadian Affairs",
+            "url": "https://www.canadianaffairs.news/2024/07/08/leading-addiction-doctor-warns-of-canadas-safer-supply-disaster/"
+          }
+        },
+        {
+          "text": "The federal funding stream for prescribed alternatives ended in March 2025, and Health Canada says it has no plans to resume it. The operational status of London's safer-supply program as of July 2026 could not be confirmed.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/lite/story/1.7595544"
+          }
+        }
+      ],
+      "costElsewhere": [
+        {
+          "text": "Ontario's best public per-site anchor: $1.35 million a year for Peterborough's consumption and treatment site. The province's own comparison is that HART hubs get up to four times more funding than sites did.",
+          "source": {
+            "label": "Global News",
+            "url": "https://globalnews.ca/news/8645659/ontario-funding-peterborough-safe-consumption-treatment-site/"
+          }
+        },
+        {
+          "text": "The bare-bones precedent: Toronto's Kensington Market overdose-prevention site runs donor-funded on about $30,000 a month, roughly $360,000 a year, with no provincial money.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/lite/story/1.7496602"
+          }
+        }
+      ],
+      "londonScale": {
+        "text": "The money is small: a bare-bones overdose-prevention site would run on the order of $0.4 to 1.4 million a year, a rounding error against the $151.7-million police net budget. The law is the constraint. Under Ontario's 2024 Act: no site within 200 metres of schools or child care; municipalities cannot apply for federal drug-decriminalization exemptions; and without the provincial minister's approval, a municipality cannot apply for or renew a federal consumption-site exemption, or even support anyone else's application by by-law or resolution. What the Act might still leave a council free to fund is a legal question this page does not answer (see the appendix below). A Charter challenge is pending with no final ruling as of research; the injunction in that case never obliged funding, which is what actually closed Carepoint.",
+        "derivable": true,
+        "source": {
+          "label": "Community Care and Recovery Act, 2024",
+          "url": "https://www.ontario.ca/laws/statute/24c27a"
+        }
+      },
+      "whoDecides": {
+        "jurisdiction": "shared-federal",
+        "note": "Ottawa grants consumption-site exemptions and sets federal funding; the province gates municipal action under its 2024 Act and controls health funding; council can plainly fund outreach and advocacy. If the pending court ruling lands before October 26, this box may need rewriting."
+      }
+    },
+    {
+      "name": "Enforcement-led public order",
+      "whatItIs": "Use police enforcement, provincial offences, and by-law tools against open drug use, encampments, and street disorder: the restore-order-first option. The legal architecture matters more here than anywhere, because the sharpest tools belong to other governments.",
+      "evidenceFor": [
+        {
+          "text": "Disorder policing can reduce crime, done a specific way: a 30-test meta-analysis, rated Effective by the US evidence registry, found modest but significant overall effects, including on violent and drug offences.",
+          "source": {
+            "label": "NIJ CrimeSolutions",
+            "url": "https://crimesolutions.ojp.gov/ratedpractices/disorder-policing"
+          }
+        },
+        {
+          "text": "The province has built the tool candidates will invoke: the Safer Municipalities Act, 2025 creates a provincial offence for public consumption of illegal substances, with powers to direct a person to stop or leave.",
+          "source": {
+            "label": "Legislative Assembly of Ontario",
+            "url": "https://www.ola.org/en/legislative-business/bills/parliament-44/session-1/bill-6"
+          }
+        },
+        {
+          "text": "Local appetite is on the record: London's mayor applauded the planned provincial crackdown legislation and urged Londoners to \"be very open to this,\" though he did not join the 13 mayors who urged use of the notwithstanding clause; three London councillors opposed invoking it.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/lite/story/1.7402769"
+          }
+        }
+      ],
+      "evidenceAgainst": [
+        {
+          "text": "The same meta-analysis, same page: community- and problem-oriented approaches \"are more effective for reducing crime than order-maintenance approaches that rely primarily on aggressive enforcement of minor offenses,\" which on their own show no significant crime reduction. One source; both sides must quote it whole.",
+          "source": {
+            "label": "NIJ CrimeSolutions",
+            "url": "https://crimesolutions.ojp.gov/ratedpractices/disorder-policing"
+          }
+        },
+        {
+          "text": "Simple drug possession is federal law, and federal prosecution policy diverts it: prosecutors are directed to reserve prosecution \"for the most serious manifestations of the offence.\" That is why London's open-drug unit produced 1,851 seizures and only 75 charges in ten months. No council vote can touch this.",
+          "source": {
+            "label": "PPSC Deskbook",
+            "url": "https://www.ppsc-sppc.gc.ca/eng/pub/fpsd-sfpg/fps-sfp/tpd/p5/ch13.html"
+          }
+        },
+        {
+          "text": "Displacement has a modeled body count: a 23-city simulation estimated that continual involuntary displacement of homeless people who inject drugs would produce 974 to 2,175 additional overdose deaths per 10,000 people over ten years, plus thousands fewer treatment starts. A modeling study, not a trial; projections depend on assumptions.",
+          "source": {
+            "label": "JAMA study",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/37036716/"
+          }
+        },
+        {
+          "text": "The Charter sets a floor: an Ontario court held that evicting an encampment when a region lacks enough accessible shelter space violates section 7. The new provincial law does not repeal the Charter.",
+          "source": {
+            "label": "legal clinic summary",
+            "url": "https://www.wrcls.ca/region-of-waterloo-v-persons-unknown-january-27-2023/"
+          }
+        },
+        {
+          "text": "London's bed arithmetic makes that floor bind: the city has 396 emergency shelter beds and they run consistently full, so large-scale clearance runs into the same wall regardless of the new offence.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/london/how-london-s-homeless-are-surviving-the-snow-as-shelters-at-capacity-1.7426247"
+          }
+        },
+        {
+          "text": "Civil-liberties critics document warrantless removal powers from encampments on suspicion of substance use, and fines up to $10,000 or up to six months, in the new Act.",
+          "source": {
+            "label": "CCLA",
+            "url": "https://ccla.org/equality/ccla-reacts-to-ontario-passing-the-safer-municipalities-act/"
+          }
+        },
+        {
+          "text": "London's own enforcement experiment is producing referral, not treatment: 18% of the open-drug unit's 1,406 referrals to services were accepted. Enforcement advocates read that as proof outreach alone fails; critics read it as proof enforcement does not create treatment demand. The number is printed; candidates can explain it.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/lite/story/9.7099450"
+          }
+        }
+      ],
+      "costElsewhere": [
+        {
+          "text": "London's open-air drug unit runs about 30 officers; at the base-salary floor that is roughly $3.6 million a year of officer time. A redeployment cost rather than new money, since council cannot direct deployment anyway.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/lite/story/9.7099450"
+          }
+        }
+      ],
+      "londonScale": {
+        "text": "Encampment-clearance costs are not derivable: no London figure is published, and the binding constraint is shelter beds, not dollars. The narrowest levers here belong to the governments whose candidates talk about them most: the province wrote the public-consumption offence, the chief sets enforcement priorities, and the federal Crown controls possession prosecution. Council holds the encampment protocol and the official community-safety strategy.",
+        "derivable": false,
+        "source": {
+          "label": "CBC",
+          "url": "https://www.cbc.ca/news/canada/london/how-london-s-homeless-are-surviving-the-snow-as-shelters-at-capacity-1.7426247"
+        }
+      },
+      "whoDecides": {
+        "jurisdiction": "shared-province",
+        "note": "The province wrote the new public-order offence; the chief decides enforcement priorities; the federal Crown controls possession prosecution; council holds the encampment protocol, by-law standards, and the community-safety plan."
+      }
+    },
+    {
+      "name": "Who runs the police: the board question",
+      "whatItIs": "Not an intervention; the machinery underneath all of them. The police board, not council, sets police policy and budget estimates and hires the chief. Voters electing a council on October 26 are indirectly electing four of the board's seven seats: the three council seats, all held by members up for re-election, plus the council-appointed community seat.",
+      "evidenceFor": [
+        {
+          "text": "Every police option above runs through board-and-chief discretion, not council votes. The appointment power is council's most concrete police decision of the term, and CBC notes the board may have new vacancies to fill after the October election. The next multi-year police budget (2028 to 2031) will be negotiated by the board and council chosen October 26.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/lite/story/9.7046745"
+          }
+        },
+        {
+          "text": "A board can be pushed: Peterborough's 2025 negotiation produced a 7.8% increase instead of 8.8%, with the chief now presenting bronze, silver, and gold budget options, bronze being the legal minimum.",
+          "source": {
+            "label": "Open Council",
+            "url": "https://opencouncil.ca/police-budgets-ontario/"
+          }
+        }
+      ],
+      "evidenceAgainst": [
+        {
+          "text": "The board itself cannot direct operations; the chief runs deployment by statute. And provincial appointees hold three of the seven seats regardless of how London votes.",
+          "source": {
+            "label": "Open Council",
+            "url": "https://opencouncil.ca/police-service-boards-ontario/"
+          }
+        },
+        {
+          "text": "The current board has on-the-record friction: the provincial civilian police commission issued a formal caution to board member Coun. Susan Stevenson in July 2024, citing \"denigrating use of language\" in social-media posts about homeless Londoners and noting that the code of conduct \"requires a higher standard for members of a police services board,\" while declining a full investigation.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/lite/story/1.7259789"
+          }
+        },
+        {
+          "text": "Board composition is a live, sourced critique: all seven current members are white; Black community leaders have asked for outreach on vacancies, and a 2022 request that the province appoint an Indigenous member went unmet. No published evaluation links Ontario board composition to policing outcomes; the governance option's evidence base is thin by construction.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/lite/story/9.7046745"
+          }
+        }
+      ],
+      "costElsewhere": [],
+      "londonScale": {
+        "text": "The arithmetic here is seats, not dollars: four of seven board seats trace to the council elected October 26 (three sitting members, currently the mayor and two councillors, plus one council-appointed community member); the province appoints the other three no matter how London votes. One structural wrinkle carried from the Taxes File: council members who sit on the board also vote on the police budget total at council.",
+        "derivable": true,
+        "source": {
+          "label": "CBC",
+          "url": "https://www.cbc.ca/lite/story/9.7046745"
+        }
+      },
+      "whoDecides": {
+        "jurisdiction": "shared-province",
+        "note": "Council: its four seats, the budget total, advocacy. The province: three seats, the statute, and the arbitration commission. The board: the chief and policy. The chief: operations."
+      }
+    }
+  ],
+  "interfaceNote": {
+    "title": "The drug-death numbers, before you quote either camp",
+    "body": [
+      {
+        "text": "The latest official surveillance: Canada's apparent opioid-toxicity deaths fell to 5,608 in 2025, down 23%. British Columbia fell 21%, its first year under 2,000 deaths since 2020. Ontario fell 38% on the federal series. Alberta, the recovery-model province, fell 4%. Definitions differ across provinces (BC counts all unregulated-drug deaths), so compare provinces only through the federal series.",
+        "source": {
+          "label": "federal substance-harms surveillance",
+          "url": "https://health-infobase.canada.ca/substance-related-harms/opioids-stimulants/"
+        }
+      },
+      {
+        "text": "Declines this broad, across jurisdictions with opposite drug policies, are why careful researchers on both sides say the death curves cannot cleanly credit or indict either model. The changing illegal supply itself is the confounder.",
+        "source": {
+          "label": "CBC",
+          "url": "https://www.cbc.ca/lite/story/9.7242807"
+        }
+      },
+      {
+        "text": "Where the evidence is genuinely stronger, by outcome: on-site overdose reversal, harm reduction, decisively. Population-level mortality: neither model has consistent evidence. Speed of treatment access: recovery-first's best-documented outcome. And the single strongest mortality intervention in the literature, opioid-agonist treatment, belongs to neither camp exclusively; both models claim to feed it. The costed question for any candidate is how their preferred front door, a hub bed or a consumption site, connects a specific number of Londoners to that treatment, and at what cost.",
+        "source": {
+          "label": "BMJ meta-analysis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28446428/"
+        }
+      }
+    ]
+  },
+  "askYourCandidates": [
+    "By law, only the police chief decides where officers actually go, not council and not the board. If you promise more officers on a certain street, how would you make that happen when no one you elect can order it?",
+    "The city can only vote the police budget up or down as one lump total; it can't pick apart the line items. Will you vote that total up, down, or flat next term, and if the board says your number is too low, do you hold your ground or back off?",
+    "London's downtown drug unit makes plenty of seizures but very few charges stick, because prosecuting simple possession is a federal call. If you're running on cracking down on open drug use, what can council actually deliver here?",
+    "The supervised drug-use site downtown has closed, so no one is watching when people use now. What's your plan for who responds when someone overdoses on the street, and can a council even reopen a site, or does the province hold that key?",
+    "London's crime numbers point both ways: total crime is down over recent years, but violent crime is up. Which is the yardstick you want to be judged on, and what would you promise to reach, by when?",
+    "London's new treatment hub is funded for just a few years. What one result would tell you it's worth paying to keep going, and who pays when the provincial money ends?"
+  ],
+  "notSourced": [
+    "Any independent province-wide police response-time comparison: none exists; \"among the worst in Ontario\" is the police service's own budget-document claim, known only through CBC's paraphrase.",
+    "Any methodology behind the police chief's 2023 \"third most dangerous city in Ontario\" statement: none was published, and StatCan's severity index does not support that reading.",
+    "COAST's total annual budget: still unpublished after four research passes.",
+    "London Cares' specific city contract amount: only \"fully supported by the City of London\" and the $46M system-wide total are public.",
+    "The Salvation Army withdrawal-management centre's bed count: not published anywhere; this page prints no number.",
+    "Current London-specific treatment and detox wait times: nothing is published per city; the city's own plan update names shrinking them as a goal without a baseline.",
+    "Carepoint's annual operating funding: only a $1.795M capital figure circulates, one verification step short.",
+    "Any post-closure street-impact data after June 13, 2026: none existed at research time; the first wave will be operator- or advocacy-sourced and should be read with that label.",
+    "The operational status of London InterCommunity Health Centre's safer-supply program as of July 2026: unreported anywhere fetchable.",
+    "London HART hub intake and outcome numbers, and whether the announced second 60-bed London location opened in spring 2026.",
+    "The \"+3,000% hydromorphone seizures\" figure: it exists only through a newspaper opinion column's account of police data; no primary release was located.",
+    "Calgary's widely quoted \"+276% drug calls near the consumption site\" figure: corroborated only through search excerpts, one verification step short of this page's standard.",
+    "The circulating \"50 ALPR-equipped cruisers\" figure: no fetchable source.",
+    "The current downtown CCTV camera count and operating cost after the 2024 expansion: 2018's 17 cameras at about $70,000 remain the last public anchors.",
+    "Confirmation that the police body-worn-camera rollout finished by its early-2026 target.",
+    "Hamilton's police cost per person on a basis comparable to the BMA study: Hamilton did not participate; only a non-comparable gross derivation exists.",
+    "A per-participant cost for the Chicago youth program, and any published study showing its effects faded at scale: the fade-out claim circulates in commentary only.",
+    "What Ontario's 2024 consumption-site law does NOT prohibit a municipality from funding: this project drafted a reading of the statute, but it is an unreviewed legal interpretation, so this page does not print it.",
+    "Council's December 2023 reprimand of a police-board member: reported by CTV but corroborated here only through search excerpts; the provincial commission's 2024 caution, which is fully sourced, appears above instead.",
+    "Several numbers on this page will move before October 26: StatCan's 2025 crime data (expected late July 2026), the LPS 2025 annual report, the final court ruling on Ontario's consumption-site law, quarterly opioid surveillance, the HART rollout, and the police open-drug unit's quarterly stats. This page will be updated as they land; check the researched date below."
+  ]
+}

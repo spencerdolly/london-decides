@@ -1,0 +1,89 @@
+{
+  "researchedDate": "July 2, 2026",
+  "sections": [
+    {
+      "title": "Who can vote",
+      "body": [
+        "You can vote in London's election if you are a Canadian citizen, you are 18 or older on election day (October 26, 2026), and you have a connection to London. Under Ontario's Municipal Elections Act, that connection can come three ways: you live here, you own or rent property here even though you live somewhere else, or your spouse owns or rents property here.",
+        "The non-resident case, plainly: if you own a cottage, rental property, or business property in London but live in another city, you can vote in London's election on top of voting where you live. You (or your spouse) must personally own or rent the property. Owning through a corporation alone doesn't qualify you.",
+        "Permanent residents and other non-citizens aren't eligible, even if they live and pay taxes in London."
+      ],
+      "checklist": [
+        "Canadian citizen",
+        "18 or older by October 26, 2026",
+        "You live in London (own, rent, shared accommodation, or no fixed address but consider London home), OR you or your spouse own or rent property in London"
+      ]
+    },
+    {
+      "title": "Get on the voters' list",
+      "body": [
+        "Ontario changed how this works: the old VoterLookup.ca tool is gone, and Elections Ontario now maintains the voters' list. Checking takes a couple of minutes and saves time at the voting location.",
+        "Students, renters, and anyone who has moved recently are the most likely to be missing from the list or stuck at an old address. Check even if you've voted in London before.",
+        "Not on the list at all? You can still be added, including at your voting location on election day itself. Just bring ID that proves your name and address."
+      ],
+      "checklist": [
+        "Before September 1, 2026: check or update your info at RegisterToVoteON.ca (https://www.registertovoteon.ca/) or call 1-866-242-3025",
+        "On or after September 1, 2026: contact London's Elections Office instead, elections@london.ca or 519-661-4535",
+        "Not on the list on voting day: you can be added on the spot with acceptable ID"
+      ]
+    },
+    {
+      "title": "When to vote",
+      "body": [
+        "Election day is Monday, October 26, 2026, from 10 a.m. to 8 p.m. If that day doesn't work, there are eight advance voting days in early October with the same hours.",
+        "Advance voting locations weren't published as of this writing. The city typically posts them a few weeks before advance voting starts. Check https://london.ca/government/council-civic-administration/elections closer to October."
+      ],
+      "checklist": [
+        "Thursday, October 1: advance vote, 10 a.m.–8 p.m.",
+        "Saturday, October 3: advance vote, 10 a.m.–8 p.m.",
+        "Monday, October 5 to Saturday, October 10: advance vote daily, 10 a.m.–8 p.m.",
+        "Monday, October 26: election day, 10 a.m.–8 p.m."
+      ]
+    },
+    {
+      "title": "Where to vote and what to bring",
+      "body": [
+        "Your specific voting location will be confirmed closer to the election. Watch https://london.ca/government/council-civic-administration/elections, and always confirm dates and locations there before heading out. Some 2026 details are still being finalized.",
+        "Bring one document that shows your current name and address. Photo ID is not required. A utility bill with your name and address is enough on its own. A Canadian passport does not count, because the address inside it is self-reported.",
+        "If your ID shows an old address, update it at RegisterToVoteON.ca beforehand, or bring a second, current document (like a recent utility bill or bank statement) that shows your new address. No acceptable document at all? If you're already on the voters' list, you can sign a Declaration of Identity at the voting location instead."
+      ],
+      "checklist": [
+        "Ontario driver's licence or Ontario Photo Card",
+        "Ontario health card",
+        "Utility bill (hydro, water, gas, phone, or cable)",
+        "Bank, credit card, RRSP, or T5 statement",
+        "Mortgage statement, lease, or rental agreement",
+        "Property tax assessment or bill",
+        "Income tax assessment or child tax benefit statement",
+        "Pay stub or T4 statement",
+        "Ontario Works or ODSP statement",
+        "Band Council document (under the Indian Act)",
+        "Campus residence document from a post-secondary institution",
+        "Long-term care home record"
+      ]
+    },
+    {
+      "title": "Students: you may have two votes",
+      "body": [
+        "This is the most commonly misunderstood rule in Ontario municipal voting. In the province's own words: \"If you are a student and consider your 'home' to be the place where you live when you are not attending school (that is, you plan on returning there), then you are eligible to vote in both your 'home' municipality and in the municipality where you live while attending school.\"",
+        "In plain terms: if you're a Fanshawe or Western student from another city who still considers that other city home, you can vote in London's election AND in your home municipality's election. You don't have to pick one.",
+        "This applies whether you rent, live in residence, or live with roommates in London. If you need proof of your London address, a campus residence document from your school counts as acceptable ID."
+      ]
+    },
+    {
+      "title": "New to Canada? Voting for the first time",
+      "body": [
+        "You must be a Canadian citizen to vote. If you've recently become one, you're eligible as soon as you meet the age and residency rules above.",
+        "How the ward system works, briefly: London is divided into 14 geographic wards, and each elects one councillor to sit alongside a citywide mayor. So you cast three votes: one for mayor (citywide), one for your ward's councillor, and one for a school board trustee for whichever board is tied to your address. Several ward boundaries changed for 2026, so even past London voters should double-check which ward they're in now.",
+        "At the voting location it typically takes a few minutes. Staff verify your identity against the list and hand you your ballot(s); you mark them in a private voting screen, then feed them into a tabulator. You're allowed to bring notes, a list of names or anything else to help you remember your choices. There's no rule against it.",
+        "If you want help understanding the process, London's Elections Office can walk you through it: elections@london.ca or 519-661-4535. Elections Ontario also publishes voter-registration guidance in multiple languages."
+      ]
+    }
+  ],
+  "dates": [
+    { "label": "Advance vote", "date": "Thursday, October 1, 2026 · 10 a.m.–8 p.m." },
+    { "label": "Advance vote", "date": "Saturday, October 3, 2026 · 10 a.m.–8 p.m." },
+    { "label": "Advance vote (daily)", "date": "Monday, October 5 – Saturday, October 10, 2026 · 10 a.m.–8 p.m." },
+    { "label": "Election day", "date": "Monday, October 26, 2026 · 10 a.m.–8 p.m." }
+  ]
+}

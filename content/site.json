@@ -1,0 +1,12 @@
+{
+  "postElection": false,
+  "researchedDate": "July 2, 2026",
+  "correctionsEmail": "corrections@londondecides.ca",
+  "electionDate": "Monday, October 26, 2026",
+  "advanceDates": [
+    { "label": "ADVANCE", "date": "Oct 1" },
+    { "label": "ADVANCE", "date": "Oct 3" },
+    { "label": "ADVANCE", "date": "Oct 5–10" },
+    { "label": "ELECTION DAY", "date": "Oct 26 · 10 am – 8 pm" }
+  ]
+}

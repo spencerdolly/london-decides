@@ -1,0 +1,130 @@
+{
+  "researchedDate": "July 6, 2026",
+  "kicker": "THE MOST OVERLOOKED RACE ON YOUR BALLOT",
+  "title": "Your school board vote",
+  "glance": "On October 26 you also elect a school board trustee, not just a mayor and a councillor. It's the most overlooked race on the ballot, largely because no one explains it. Here's the explanation, and why it's worth marking even if you don't have kids in school: the board spends one of the biggest public budgets in the region, it's on your property tax bill, and its decisions close schools and reshape whole neighbourhoods.",
+  "ballot": {
+    "heading": "What you're voting for",
+    "intro": "You elect one or two trustees, depending on your board. Which race is on your ballot depends on your school-support designation, the box on your property assessment that says which system your education taxes fund. There are four, and most Londoners are in the first by default: Ontario sets your designation to English-public unless you actively choose Catholic or French.",
+    "boards": [
+      {
+        "name": "Thames Valley DSB",
+        "system": "English public",
+        "marks": "You mark two.",
+        "note": "the biggest: six London trustees, elected in three two-seat zones",
+        "isDefault": true
+      },
+      {
+        "name": "London District Catholic SB",
+        "system": "Catholic",
+        "marks": "You mark one.",
+        "note": "five trustees, one per area"
+      },
+      {
+        "name": "Conseil scolaire Viamonde",
+        "system": "French public",
+        "marks": "You mark one.",
+        "note": "one trustee"
+      },
+      {
+        "name": "Conseil scolaire catholique Providence",
+        "system": "French Catholic",
+        "marks": "You mark one.",
+        "note": "one trustee"
+      }
+    ],
+    "findYours": {
+      "text": "Not sure which is yours? Your property assessment notice, or MPAC's online lookup, tells you.",
+      "source": {
+        "label": "MPAC",
+        "url": "https://www.mpac.ca/en/MakingChangesUpdates/SchoolSupportDesignation"
+      }
+    }
+  },
+  "whoDecides": {
+    "heading": "Who decides what",
+    "board": "The board sets its budget, decides where schools open and close, hires the person who runs it (the Director of Education), and makes local policy: busing, the calendar, codes of conduct.",
+    "province": "The province sets curriculum, the funding formula, teacher contracts, and testing. A trustee can lobby on those, but can't change them.",
+    "takeaway": "So a candidate promising new curriculum or smaller classes is promising what isn't theirs to give.",
+    "source": {
+      "label": "Ontario education",
+      "url": "https://www.ontario.ca/page/responsibility-publicly-funded-elementary-and-secondary-education"
+    }
+  },
+  "supervision": {
+    "heading": "The catch: the province is running Thames Valley right now",
+    "body": [
+      "This is the part that's not on a lawn sign. After the board went from a $3.5M surplus to a $17.3M deficit, the province put Thames Valley under supervision on April 23, 2025. A ministry-appointed supervisor now makes the decisions trustees normally would, and has already cut 42 administrative jobs.",
+      "The province's own investigation called it a structural deficit with no single cause. The board over-projected its enrolment (a $15M hit that also left it over-staffed on teachers it couldn't unwind), drained its reserves from $45.9M to $3.1M to plug the gap, and absorbed unfunded costs like staff absenteeism (around $27M) the province wouldn't cover. Despite the headlines, it wasn't mainly about executive pay or a staff retreat: those were the trigger for the investigation, not the cause.",
+      "Two recent provincial laws then widened that control over every board. Bill 33 (royal assent November 2025) expanded the province's power to investigate and take over any school board. Bill 101, the Putting Student Achievement First Act, 2026 (royal assent 2026), went further on governance: it caps boards at 5 to 12 trustees, shifts teacher-contract bargaining from the trustee associations to a staff-led provincial body (the Council of Ontario Directors of Education), and makes the board's director a CEO whose decisions trustees can no longer overrule by vote. So this race is really about two things: who can fix the finances, and who can win back local control. The trustees you elect in October may hold reduced power until supervision lifts, and there's no set end date."
+    ],
+    "sources": [
+      {
+        "label": "PwC investigation",
+        "url": "https://www.ontario.ca/files/2025-05/edu-tvdsb-investigation-report-april-2025-en-2025-05-16.pdf"
+      },
+      {
+        "label": "Ontario supervision",
+        "url": "https://www.ontario.ca/page/thames-valley-district-school-board-financial-investigation"
+      },
+      {
+        "label": "Bill 33",
+        "url": "https://www.ola.org/en/legislative-business/bills/parliament-44/session-1/bill-33"
+      },
+      {
+        "label": "Bill 101",
+        "url": "https://www.ola.org/en/legislative-business/bills/parliament-44/session-1/bill-101"
+      }
+    ],
+    "othersNote": {
+      "text": "Only Thames Valley is under supervision. The Catholic and French boards are running normally.",
+      "source": {
+        "label": "Ontario oversight",
+        "url": "https://www.ontario.ca/page/thames-valley-district-school-board-financial-investigation"
+      }
+    }
+  },
+  "beHeard": {
+    "heading": "How to be heard (you don't have to wait four years)",
+    "intro": "A vote every four years isn't the only lever. Most people don't know they can:",
+    "items": [
+      {
+        "text": "Email or call their trustee. Every board lists contact information."
+      },
+      {
+        "text": "Speak to the board. At the Catholic and French boards, you can register as a delegation and address a meeting in person. At Thames Valley, public meetings are suspended under supervision, so input goes in writing to the provincial supervisor through Board Services; the in-person process returns when supervision ends.",
+        "source": {
+          "label": "TVDSB public input",
+          "url": "https://www.tvdsb.ca/en/our-board/public-input.aspx?_mid_=81"
+        }
+      },
+      {
+        "text": "Read the record. Thames Valley posts every motion the board has voted on, back to 1998.",
+        "source": {
+          "label": "Board Motions Index",
+          "url": "https://www.tvdsb.ca/en/our-board/board-motions.aspx"
+        }
+      }
+    ],
+    "outro": "The tools exist. Most people just never learned they do."
+  },
+  "whosRunning": {
+    "heading": "Who's running",
+    "body": "Candidates have until August 21, 2026 to file, and the City certifies the official list on August 24. Once the roster is set, every trustee candidate will appear here with the same treatment as the council races: a profile, and the identical questionnaire, published word for word. Check back after nominations close."
+  },
+  "askCandidates": {
+    "heading": "What to ask the candidates",
+    "questions": [
+      "With a provincial supervisor in charge, what exactly would you push for in year one, and how?",
+      "Name one budget line you'd protect and one you'd cut.",
+      "What's your concrete plan to end supervision and restore elected control?",
+      "If a school near you were slated to close, what would you actually do?",
+      "On the issues that sit with the province, not the board, how specifically would you advocate?",
+      "How do people reach you, and how often will you report back?"
+    ]
+  },
+  "checkIt": {
+    "heading": "Check it yourself",
+    "body": "Every source on this page links out: the Board Motions Index, the provincial supervision and financial-investigation reports, Bill 33 and Bill 101, and the City's official candidate list. Don't take our word for it, read the primary documents."
+  }
+}

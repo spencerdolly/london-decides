@@ -1,0 +1,634 @@
+{
+  "researchedDate": "July 4, 2026",
+  "intro": [
+    "Every candidate in an Ontario municipal election must file a Form 4 financial statement with the city clerk, a public accounting of every dollar raised, every dollar spent, and the name of every donor who gave more than $100. This page covers every 2026 candidate who filed one for London's 2022 election: 18 of 18 located, from the mayor's $198,860 campaign down to a nil report.",
+    "Everything here is public record that candidates were legally required to file, presented without spin. Donations within the rules are legal and normal, and nothing on this page implies wrongdoing by any candidate or donor. The rules box below exists to prevent the single biggest misreading of this data. Start there.",
+    "Every candidate gets the same treatment: the same columns, the same sourcing standard, and a link to their actual filing on london.ca. A small campaign is information, not a verdict, and so is a large one."
+  ],
+  "rules": {
+    "title": "Read this before the numbers",
+    "body": [
+      "Corporate and union donations are banned. Since 2018, only individuals may contribute to Ontario municipal campaigns. Every itemized donor in every filing below is a person, not a company. When a donor is described as \"president of X company,\" that describes the person's public role. The company did not and could not donate.",
+      "The cap is $1,200 per contributor per candidate. A $1,200 donation is the legal maximum, not an anomaly. (One person may also give at most $5,000 combined to all candidates in the same jurisdiction.)",
+      "Contributors must live in Ontario. The system enforces this: one campaign below refunded a $1,200 donation from a Winnipeg address, exactly as the Act requires.",
+      "The City Clerk certifies a spending limit for each race. In 2022: $243,898.60 for mayor, and roughly $18,300–$26,600 for ward races depending on the ward. Only \"expenses subject to the general limit\" count against the limit, not total expenses. Nobody on this page exceeded their limit.",
+      "Surpluses are paid to the city, in trust. After refunding their own money, candidates hand any remaining surplus to the clerk. Most campaigns legally zero out by refunding the candidate's own contribution first. A \"$0 surplus\" is the normal outcome, not a red flag.",
+      "Donations over $100 are listed publicly, by law: name and address. Donations of $100 or less appear only as a lump sum, so \"number of donors over $100\" always undercounts a campaign's total supporters.",
+      "Candidates may fund themselves, up to a clerk-certified cap ($25,000 for mayor in 2022; roughly $8,100–$10,100 for ward races). Self-funding is legal and common."
+    ]
+  },
+  "aggregate": [
+    {
+      "text": "The 18 candidates covered here reported combined contributions of about $391,465 and combined spending of about $381,458 in their 2022 campaigns.",
+      "source": {
+        "label": "city filings index",
+        "url": "https://london.ca/government/council-civic-administration/elections/elections-resources"
+      }
+    },
+    {
+      "text": "Josh Morgan's mayoral campaign raised $198,860 (about half of everything on this page combined) across 227 itemized donor rows, 106 of them at the $1,200 maximum. Three $1,200 contributions were returned as ineligible; the form does not state the reason.",
+      "source": {
+        "label": "Morgan Form 4 (PDF)",
+        "url": "https://london.ca/sites/default/files/2023-03/J%20Morgan%20Form%204.pdf"
+      }
+    },
+    {
+      "text": "Steve Lehman's Ward 8 campaign was 100% donor-funded: $0 of his own money and $0 in under-$100 donations. Every dollar came from itemized donors over $100. He also paid the largest surplus to the city in trust: $1,401.71.",
+      "source": {
+        "label": "S. Lehman Form 4 (PDF)",
+        "url": "https://london.ca/sites/default/files/2023-03/S%20Lehman%20form%204.pdf"
+      }
+    },
+    {
+      "text": "Skylar Franke's Ward 11 campaign had the largest small-donor base of any ward candidate on this page: $6,154 in donations of $100 or less, supporters the law does not require to be named.",
+      "source": {
+        "label": "Franke Form 4 (PDF)",
+        "url": "https://london.ca/sites/default/files/2023-03/S%20Franke%20Form%204.pdf"
+      }
+    },
+    {
+      "text": "Peter Cuddy ran the tightest margin against a spending limit: $19,891.62 of general-limit spending against a $19,911.55 limit, within $19.93.",
+      "source": {
+        "label": "Cuddy Form 4 (PDF)",
+        "url": "https://london.ca/sites/default/files/2023-03/P%20Cuddy%20Form%204_0.pdf"
+      }
+    },
+    {
+      "text": "Shawn Lewis paid the other surplus to the city: $6.78, the smallest possible kind.",
+      "source": {
+        "label": "Lewis Form 4 (PDF)",
+        "url": "https://london.ca/sites/default/files/2023-03/S%20Lewis%20Form%204_0.pdf"
+      }
+    },
+    {
+      "text": "Stephen Orser ran the smallest active campaign: $1,650 raised, $1,664 spent, and a $14 deficit, filed four and a half months before the deadline, the earliest filer on this page.",
+      "source": {
+        "label": "Orser Form 4 (PDF)",
+        "url": "https://london.ca/sites/default/files/2022-11/Orser%20Form%204.pdf"
+      }
+    },
+    {
+      "text": "Donor public-role identifications on this page (developers, elected officials, and others) come solely from CBC News' March 31, 2023 report on these same filings. The Form 4 itself lists only names and addresses.",
+      "source": {
+        "label": "CBC (Mar. 31, 2023)",
+        "url": "https://www.cbc.ca/amp/1.6797284"
+      }
+    }
+  ],
+  "candidates": [
+    {
+      "name": "Peter Cuddy",
+      "race2022": "Ward 3",
+      "race2026": "Ward 3",
+      "raised": "$23,450.00",
+      "spent": "$21,647.23",
+      "limit": "$19,911.55",
+      "selfFunded": "$8,500 (36%)",
+      "donorsOver100": "26",
+      "surplus": "$0 (refunded $1,802.77 to self)",
+      "notes": [
+        {
+          "text": "Closest call against a spending limit among 2026-returning candidates: $19,891.62 of general-limit spending against the $19,911.55 limit, within $19.93. His $8,500 self-contribution was also within $8.60 of the Ward 3 self-funding cap.",
+          "source": {
+            "label": "Cuddy Form 4 (PDF)",
+            "url": "https://london.ca/sites/default/files/2023-03/P%20Cuddy%20Form%204_0.pdf"
+          }
+        },
+        {
+          "text": "Two $1,200 donations from Soufan-family members are dated November 8, 2022, after voting day. Post-election fundraising to retire campaign costs is permitted within the campaign period. Donor public roles per CBC: Ali Soufan (York Developments president), Robert Siskind $500 (Decade Group principal), Adam and Joseph Carapella $300 each (Tricar).",
+          "source": {
+            "label": "CBC (Mar. 31, 2023)",
+            "url": "https://www.cbc.ca/amp/1.6797284"
+          }
+        }
+      ],
+      "source": {
+        "label": "Cuddy Form 4 (PDF)",
+        "url": "https://london.ca/sites/default/files/2023-03/P%20Cuddy%20Form%204_0.pdf"
+      }
+    },
+    {
+      "name": "David Ferreira",
+      "race2022": "Ward 13",
+      "race2026": "Ward 13",
+      "raised": "$9,662.01",
+      "spent": "$9,606.35",
+      "limit": "$20,936.65",
+      "selfFunded": "$1,860 (19%)",
+      "donorsOver100": "11",
+      "surplus": "$0 (refunded $55.66 to self)",
+      "notes": [
+        {
+          "text": "No donors at the $1,200 cap, and no development-linked names identified in the cited coverage. Largest donor: Tom Hodder of Waterloo, $1,000. The filing itemizes borrowed sign-installation equipment as a goods contribution down to the zip ties.",
+          "source": {
+            "label": "Ferreira Form 4 (PDF)",
+            "url": "https://london.ca/sites/default/files/2023-03/D%20Ferriera%20Form%204.pdf"
+          }
+        }
+      ],
+      "source": {
+        "label": "Ferreira Form 4 (PDF)",
+        "url": "https://london.ca/sites/default/files/2023-03/D%20Ferriera%20Form%204.pdf"
+      }
+    },
+    {
+      "name": "Skylar Franke",
+      "race2022": "Ward 11",
+      "race2026": "Ward 11",
+      "raised": "$23,812.00",
+      "spent": "$23,779.02",
+      "limit": "$23,779.05",
+      "selfFunded": "$302 (1%)",
+      "donorsOver100": "54",
+      "surplus": "$0 (refunded $36.24 to self)",
+      "notes": [
+        {
+          "text": "The largest small-donor total of any ward candidate on this page: $6,154 in donations of $100 or less. Only one donor at the cap (Tarek Loubani, $1,200). The filing records $120 in ineligible contributions returned; the donor is not itemized on the form.",
+          "source": {
+            "label": "Franke Form 4 (PDF)",
+            "url": "https://london.ca/sites/default/files/2023-03/S%20Franke%20Form%204.pdf"
+          }
+        },
+        {
+          "text": "One donor is now a 2026 candidate: Tom Cull, running in Ward 4, gave $350. The one goods donation ($990 of rebar for signs) came from Stephen Turner, the previous Ward 11 councillor.",
+          "source": {
+            "label": "Franke Form 4 (PDF)",
+            "url": "https://london.ca/sites/default/files/2023-03/S%20Franke%20Form%204.pdf"
+          }
+        }
+      ],
+      "source": {
+        "label": "Franke Form 4 (PDF)",
+        "url": "https://london.ca/sites/default/files/2023-03/S%20Franke%20Form%204.pdf"
+      }
+    },
+    {
+      "name": "Anna Hopkins",
+      "race2022": "Ward 9",
+      "race2026": "Ward 9",
+      "raised": "$8,573.80",
+      "spent": "$8,522.18",
+      "limit": "$25,121.20",
+      "selfFunded": "$2,118.80 in goods (25%)",
+      "donorsOver100": "17",
+      "surplus": "$0 (refunded $102.55 to self)",
+      "notes": [
+        {
+          "text": "Filed on a handwritten form with a typed donor attachment, transcribed visually for this page. Her self-contribution is sign inventory dating to 2014. Largest donor: James (Ted) Barber, $1,200.",
+          "source": {
+            "label": "Hopkins Form 4 (PDF)",
+            "url": "https://london.ca/sites/default/files/2023-01/Anna%20Hopkins%20Form%204.pdf"
+          }
+        }
+      ],
+      "source": {
+        "label": "Hopkins Form 4 (PDF)",
+        "url": "https://london.ca/sites/default/files/2023-01/Anna%20Hopkins%20Form%204.pdf"
+      }
+    },
+    {
+      "name": "Mario Jozic",
+      "race2022": "Ward 9",
+      "race2026": "Ward 4",
+      "raised": "$7,650.00",
+      "spent": "~$6,161 (reconstructed)",
+      "limit": "$25,121.20",
+      "selfFunded": "$6,000 (78%)",
+      "donorsOver100": "4",
+      "surplus": "$0 as filed",
+      "notes": [
+        {
+          "text": "The expense total is reconstructed from component lines (signs $5,969.79 plus bank charges $191.40) because the C2–C5 total boxes were left blank on the handwritten form as filed. The Box D figures do not reconcile arithmetically on the face of the form; they are reported here exactly as filed, with no interpretation.",
+          "source": {
+            "label": "Jozic Form 4 (PDF)",
+            "url": "https://london.ca/sites/default/files/2023-03/M%20Jozic%20Form%204.pdf"
+          }
+        },
+        {
+          "text": "Highest self-funding share of any 2026-returning council candidate: 78%. His four itemized donors include Adam and Joseph Carapella ($500 each) and Craig Linton ($500), names CBC identified with Tricar and Norquay Property Management on other candidates' filings; exact-name matches only, identity in this filing not separately confirmed.",
+          "source": {
+            "label": "CBC (Mar. 31, 2023)",
+            "url": "https://www.cbc.ca/amp/1.6797284"
+          }
+        }
+      ],
+      "source": {
+        "label": "Jozic Form 4 (PDF)",
+        "url": "https://london.ca/sites/default/files/2023-03/M%20Jozic%20Form%204.pdf"
+      }
+    },
+    {
+      "name": "Sarah Lehman",
+      "race2022": "Ward 14",
+      "race2026": "Ward 14",
+      "raised": "$3,750.00",
+      "spent": "$3,550.47 (reconstructed)",
+      "limit": "$20,419.00",
+      "selfFunded": "$1,250 (33%)",
+      "donorsOver100": "4",
+      "surplus": "$0 (refunded $199.53 to self)",
+      "notes": [
+        {
+          "text": "The expense figure is the best available from a handwritten form: the C5 total line is blank and C4 duplicates C2. One itemized donor, Mike Lehman ($1,200), shares the candidate's surname; the relationship is not stated on the form.",
+          "source": {
+            "label": "S. Lehman (W14) Form 4 (PDF)",
+            "url": "https://london.ca/sites/default/files/2022-12/S%20Lehman%20form%204.pdf"
+          }
+        },
+        {
+          "text": "Her Table 3 also itemizes several under-$100 gifts it didn't need to, including $25 from Skylar Franke (now the Ward 11 incumbent) and $100 from a donor recorded as \"Lindsay Mathyysen\" [as filed].",
+          "source": {
+            "label": "S. Lehman (W14) Form 4 (PDF)",
+            "url": "https://london.ca/sites/default/files/2022-12/S%20Lehman%20form%204.pdf"
+          }
+        }
+      ],
+      "source": {
+        "label": "S. Lehman (W14) Form 4 (PDF)",
+        "url": "https://london.ca/sites/default/files/2022-12/S%20Lehman%20form%204.pdf"
+      }
+    },
+    {
+      "name": "Steve Lehman",
+      "race2022": "Ward 8",
+      "race2026": "Ward 8",
+      "raised": "$23,400.00",
+      "spent": "$22,004.73",
+      "limit": "$20,579.65",
+      "selfFunded": "$0 (0%)",
+      "donorsOver100": "24 rows (1 refunded)",
+      "surplus": "$1,401.71 paid to the city",
+      "notes": [
+        {
+          "text": "100% donor-funded: $0 of his own money and $0 in under-$100 donations. Every contribution came from itemized donors over $100, netting 23 donors averaging about $1,017. He paid the largest surplus on this page, $1,401.71, to the city in trust.",
+          "source": {
+            "label": "S. Lehman Form 4 (PDF)",
+            "url": "https://london.ca/sites/default/files/2023-03/S%20Lehman%20form%204.pdf"
+          }
+        },
+        {
+          "text": "One $1,200 donation from a Winnipeg address was refunded in full. Out-of-province contributions are not permitted, and the refund is the Act working as designed.",
+          "source": {
+            "label": "S. Lehman Form 4 (PDF)",
+            "url": "https://london.ca/sites/default/files/2023-03/S%20Lehman%20form%204.pdf"
+          }
+        },
+        {
+          "text": "Thirteen donors gave the $1,200 maximum. Public roles per CBC's coverage of these filings: Ali Soufan (York Developments president), Voula Zervakos (York leasing director), Joseph Meddoui (Westdel), Shmuel Farhi (Farhi Holdings; recorded on the form as \"Shmual Fahri\"), Jamie Crich (Auburn Developments president), and Steve Stapleton $1,000 (Auburn VP).",
+          "source": {
+            "label": "CBC (Mar. 31, 2023)",
+            "url": "https://www.cbc.ca/amp/1.6797284"
+          }
+        }
+      ],
+      "source": {
+        "label": "S. Lehman Form 4 (PDF)",
+        "url": "https://london.ca/sites/default/files/2023-03/S%20Lehman%20form%204.pdf"
+      }
+    },
+    {
+      "name": "Shawn Lewis",
+      "race2022": "Ward 2",
+      "race2026": "Ward 2",
+      "raised": "$23,235.69",
+      "spent": "$23,228.91",
+      "limit": "$20,169.10",
+      "selfFunded": "$1,729.04 in goods (7%)",
+      "donorsOver100": "31 rows (3 refunds)",
+      "surplus": "$6.78 paid to the city",
+      "notes": [
+        {
+          "text": "Three refunds are annotated on the filing itself: two cheques returned in full because they were issued from corporate accounts ($200 and $1,000, corporate money is banned), and a $36.15 over-payment refunded to Shmuel Farhi, bringing him to exactly the $1,200 cap.",
+          "source": {
+            "label": "Lewis Form 4 (PDF)",
+            "url": "https://london.ca/sites/default/files/2023-03/S%20Lewis%20Form%204_0.pdf"
+          }
+        },
+        {
+          "text": "Donor public roles per CBC: Ali Soufan (York Developments president) $1,200, Voula Zervakos (York leasing director) $1,200, Allan Drewlo (Drewlo Holdings president) $1,000, Shmuel Farhi (Farhi Holdings) $1,200 net, and MP Lindsay Mathyssen $200. CBC's roundup printed slightly different totals for this campaign; the Form 4 figures govern here.",
+          "source": {
+            "label": "CBC (Mar. 31, 2023)",
+            "url": "https://www.cbc.ca/amp/1.6797284"
+          }
+        }
+      ],
+      "source": {
+        "label": "Lewis Form 4 (PDF)",
+        "url": "https://london.ca/sites/default/files/2023-03/S%20Lewis%20Form%204_0.pdf"
+      }
+    },
+    {
+      "name": "Hadleigh McAlister",
+      "race2022": "Ward 1",
+      "race2026": "Ward 1",
+      "raised": "$3,733.58",
+      "spent": "$3,465.84",
+      "limit": "$20,622.15",
+      "selfFunded": "$1,483.58 (40%)",
+      "donorsOver100": "7 (1 paid to clerk)",
+      "surplus": "$0 (refunded $417.74 to self)",
+      "notes": [
+        {
+          "text": "One $150 contribution was paid to the clerk because the address could not be verified, the Act working as designed: unverifiable contributions go to the city. Largest donor: $750 from Lindsay Mathyssen, identified by CBC as the NDP MP for London–Fanshawe. Handwritten filing, transcribed visually.",
+          "source": {
+            "label": "McAlister Form 4 (PDF)",
+            "url": "https://london.ca/sites/default/files/2023-03/H%20McAlister%20Form%204.pdf"
+          }
+        }
+      ],
+      "source": {
+        "label": "McAlister Form 4 (PDF)",
+        "url": "https://london.ca/sites/default/files/2023-03/H%20McAlister%20Form%204.pdf"
+      }
+    },
+    {
+      "name": "Josh Morgan",
+      "race2022": "Mayor",
+      "race2026": "Mayor",
+      "raised": "$198,860.00",
+      "spent": "$195,330.61",
+      "limit": "$243,898.60",
+      "selfFunded": "$10,000 (5%)",
+      "donorsOver100": "227 rows (~200+ people)",
+      "surplus": "$0 (refunded $3,529.39 to self)",
+      "notes": [
+        {
+          "text": "Three $1,200 contributions (all received June 17, 2022) were returned as ineligible; the Form 4 does not state the reason. 106 of the 227 itemized rows were at the $1,200 maximum. The largest expense lines: advertising $76,497.87, signs $63,194.59, salaries and fees $29,937.18.",
+          "source": {
+            "label": "Morgan Form 4 (PDF)",
+            "url": "https://london.ca/sites/default/files/2023-03/J%20Morgan%20Form%204.pdf"
+          }
+        },
+        {
+          "text": "Donors CBC publicly identified with development and real-estate firms include Shmuel Farhi (Farhi Holdings), Richard Sifton (Sifton Properties), Adam Carapella (Tricar), five members of the Meddoui family including Iyman Meddoui (Westdel Developments), and multiple Soufan-family members (Ali Soufan is York Developments' president, per CBC), all at the $1,200 maximum, all legal. Additional $1,200 rows match names identified with development firms elsewhere in CBC's coverage; those are exact-name matches only, not separately confirmed.",
+          "source": {
+            "label": "CBC (Mar. 31, 2023)",
+            "url": "https://www.cbc.ca/amp/1.6797284"
+          }
+        },
+        {
+          "text": "Public-figure donors per CBC: then-MP Peter Fragiskatos ($1,200), former councillors Mariam Hamou ($1,200) and Cheryl Miller ($250), former mayor Gord Hume ($300), former city clerk Cathy Saunders ($1,200), former city manager Martin Hayward ($500), and Coun. Shawn Lewis ($150).",
+          "source": {
+            "label": "CBC (Mar. 31, 2023)",
+            "url": "https://www.cbc.ca/amp/1.6797284"
+          }
+        }
+      ],
+      "source": {
+        "label": "Morgan Form 4 (PDF)",
+        "url": "https://london.ca/sites/default/files/2023-03/J%20Morgan%20Form%204.pdf"
+      }
+    },
+    {
+      "name": "Stephen Orser",
+      "race2022": "Ward 4",
+      "race2026": "Ward 4",
+      "raised": "$1,650.00",
+      "spent": "$1,664.00",
+      "limit": "$20,315.30",
+      "selfFunded": "$0",
+      "donorsOver100": "4",
+      "surplus": "−$14.00 (deficit)",
+      "notes": [
+        {
+          "text": "Earliest filer on this page (November 17, 2022, four and a half months before the deadline) and the smallest active campaign: expenses itemized down to door-to-door canvassing labour ($950) and a pizza thank-you ($100), ending $14 in deficit.",
+          "source": {
+            "label": "Orser Form 4 (PDF)",
+            "url": "https://london.ca/sites/default/files/2022-11/Orser%20Form%204.pdf"
+          }
+        },
+        {
+          "text": "Three of his four donors gave GTA-area addresses, legal (Ontario residency is the only geographic requirement), stated as fact. The fourth, recorded as \"N. Soufan\" ($600), gave a London address that matches the York-family Soufan donors on other filings; the form gives an initial only and does not state an identity. Handwritten filing with clerk-corrected boxes, transcribed visually.",
+          "source": {
+            "label": "Orser Form 4 (PDF)",
+            "url": "https://london.ca/sites/default/files/2022-11/Orser%20Form%204.pdf"
+          }
+        }
+      ],
+      "source": {
+        "label": "Orser Form 4 (PDF)",
+        "url": "https://london.ca/sites/default/files/2022-11/Orser%20Form%204.pdf"
+      }
+    },
+    {
+      "name": "Leroy Osbourne",
+      "race2022": "TVDSB trustee",
+      "race2026": "Ward 3",
+      "raised": "$8,005.00",
+      "spent": "$8,305.00",
+      "limit": "not fully legible on scan",
+      "selfFunded": "$6,405 (80%)",
+      "donorsOver100": "2",
+      "surplus": "$0 as filed",
+      "notes": [
+        {
+          "text": "His 2022 race was for Thames Valley District School Board trustee (Wards 2–6), not council. The trustee spending-limit box and a loan amount (the loan line names Simplii Financial) are not legible on the handwritten scan and are reported as such rather than guessed. One of his two itemized donors, \"L. Osbourne Sr.\" ($700), shares the candidate's surname as filed.",
+          "source": {
+            "label": "Osbourne Form 4 (PDF)",
+            "url": "https://london.ca/sites/default/files/2023-03/L%20Osbourne%20Form%204.pdf"
+          }
+        }
+      ],
+      "source": {
+        "label": "Osbourne Form 4 (PDF)",
+        "url": "https://london.ca/sites/default/files/2023-03/L%20Osbourne%20Form%204.pdf"
+      }
+    },
+    {
+      "name": "Elizabeth Peloza",
+      "race2022": "Ward 12",
+      "race2026": "Ward 12",
+      "raised": "$18,224.05",
+      "spent": "$18,227.42",
+      "limit": "$21,687.20",
+      "selfFunded": "$4,810 (26%)",
+      "donorsOver100": "26",
+      "surplus": "$0 as filed (income equals expenses)",
+      "notes": [
+        {
+          "text": "Two donors at the cap: one recorded as \"lynaan Meddoui\" [as filed. CBC identifies Iyman Meddoui as Westdel Development Corp. president] and Ali Soufan (York Developments president, per CBC), $1,200 each. Her self-contribution is mostly sign inventory, itemized down to 353 small signs and 110 t-bars.",
+          "source": {
+            "label": "CBC (Mar. 31, 2023)",
+            "url": "https://www.cbc.ca/amp/1.6797284"
+          }
+        },
+        {
+          "text": "One donor is now a 2026 candidate: Tom Cull, running in Ward 4, gave $200. Sitting MPs and MPPs also appear: Lindsay Mathyssen $500, Peter Fragiskatos $250, Terence Kernaghan $200 (roles per CBC). One $500 row is dated November 15, 2022, after voting day, within the campaign period, which is permitted.",
+          "source": {
+            "label": "Peloza Form 4 (PDF)",
+            "url": "https://london.ca/sites/default/files/2023-03/E%20Peloza%20Form%204.pdf"
+          }
+        }
+      ],
+      "source": {
+        "label": "Peloza Form 4 (PDF)",
+        "url": "https://london.ca/sites/default/files/2023-03/E%20Peloza%20Form%204.pdf"
+      }
+    },
+    {
+      "name": "Corrine Rahman",
+      "race2022": "Ward 7",
+      "race2026": "Ward 5",
+      "raised": "$14,211.41",
+      "spent": "$14,611.41",
+      "limit": "$26,619.75",
+      "selfFunded": "$1,956.41 (14%)",
+      "donorsOver100": "19",
+      "surplus": "$0 as filed (income equals expenses)",
+      "notes": [
+        {
+          "text": "Spending exceeds contributions because the campaign also recorded $400 of bank-promotion income; the surplus/deficit line is blank as filed, with income exactly equal to expenses. She runs in the redrawn Ward 5 in 2026.",
+          "source": {
+            "label": "Rahman Form 4 (PDF)",
+            "url": "https://london.ca/sites/default/files/2023-03/C%20Rahman%20Form%204.pdf"
+          }
+        },
+        {
+          "text": "$1,200 donors include then-MP Peter Fragiskatos and three Soufan-family members, the Soufan rows dated October 24, 2022, voting day (per CBC, Ali Soufan is York Developments' president; contributions on voting day are within the campaign period and permitted).",
+          "source": {
+            "label": "CBC (Mar. 31, 2023)",
+            "url": "https://www.cbc.ca/amp/1.6797284"
+          }
+        }
+      ],
+      "source": {
+        "label": "Rahman Form 4 (PDF)",
+        "url": "https://london.ca/sites/default/files/2023-03/C%20Rahman%20Form%204.pdf"
+      }
+    },
+    {
+      "name": "Zack Ramsey",
+      "race2022": "Ward 1 (withdrew, nil report)",
+      "race2026": "Ward 2",
+      "raised": "$0",
+      "spent": "$0",
+      "limit": "$20,622.15",
+      "donorsOver100": "0",
+      "surplus": "—",
+      "notes": [
+        {
+          "text": "Registered in Ward 1 in July 2022 and withdrew before voting day. His filing ticks \"I did not accept any contributions or incur any expenses\", a nil report, with every schedule blank, which is fully consistent. The city's index spells the surname \"Ramsay\"; the filed form reads \"Ramsey, Zack,\" matching the 2026 candidate's spelling.",
+          "source": {
+            "label": "Ramsey Form 4 (PDF)",
+            "url": "https://london.ca/sites/default/files/2023-03/Z%20Ramsay%20Form%204.pdf"
+          }
+        }
+      ],
+      "source": {
+        "label": "Ramsey Form 4 (PDF)",
+        "url": "https://london.ca/sites/default/files/2023-03/Z%20Ramsay%20Form%204.pdf"
+      }
+    },
+    {
+      "name": "Susan Stevenson",
+      "race2022": "Ward 4",
+      "race2026": "Mayor",
+      "raised": "$6,389.03",
+      "spent": "$6,389.56",
+      "limit": "$20,315.30",
+      "selfFunded": "$1,264.03 in goods (20%)",
+      "donorsOver100": "10",
+      "surplus": "$0",
+      "notes": [
+        {
+          "text": "Largest donor: Asif Sheikh, $1,200 (a realtor, per CBC). Others CBC identified by role: Adam Carapella $500 and Joseph Carapella $500 (Tricar VP-operations and Tricar owner), Craig Linton $500 (Norquay Property Management president), Paul Paolatto $150 (2018 mayoral candidate), and Salim Mansur $250 (Western professor emeritus).",
+          "source": {
+            "label": "CBC (Mar. 31, 2023)",
+            "url": "https://www.cbc.ca/amp/1.6797284"
+          }
+        },
+        {
+          "text": "Her goods table lists Nathan Caranci ($500: sign posts and ancillary support). The surname matches 2026 Ward 1 candidate Roger Caranci; no relationship is stated anywhere on the record.",
+          "source": {
+            "label": "Stevenson Form 4 (PDF)",
+            "url": "https://london.ca/sites/default/files/2023-02/S%20Stevenson%20Form%204.pdf"
+          }
+        }
+      ],
+      "source": {
+        "label": "Stevenson Form 4 (PDF)",
+        "url": "https://london.ca/sites/default/files/2023-02/S%20Stevenson%20Form%204.pdf"
+      }
+    },
+    {
+      "name": "Sam Trosow",
+      "race2022": "Ward 6",
+      "race2026": "Ward 6",
+      "raised": "$8,408.33",
+      "spent": "$8,410.50",
+      "limit": "$18,285.50",
+      "selfFunded": "$138.33 (2%)",
+      "donorsOver100": "12 rows",
+      "surplus": "$0 (after Form 6 extension)",
+      "notes": [
+        {
+          "text": "The only 2026-returning candidate who filed a Form 6 Notice of Extension of Campaign Period (for a deficit) and a supplementary Form 4, a routine statutory process that lets a campaign fundraise a deficit away, and the reason two Trosow filings appear on the city's index. The supplementary statement reports the same totals.",
+          "source": {
+            "label": "Trosow Form 6 + supplementary Form 4 (PDF)",
+            "url": "https://london.ca/sites/default/files/2023-09/Notice%20and%20Form%204%20%20of%20Extension%20of%20Campaign%20Period%20-%20S.%20Trosow.pdf"
+          }
+        },
+        {
+          "text": "On the face of the form, Part I reports $5,575 in itemized contributions while the Table 3 rows total $5,500, a $75 gap not itemized on any legible table, reported here exactly as filed. Donors include Terence Kernaghan, $500 (NDP MPP for London North Centre, per CBC).",
+          "source": {
+            "label": "Trosow Form 4 (PDF)",
+            "url": "https://london.ca/sites/default/files/2023-01/S%20Trosow%20Form%204.pdf"
+          }
+        }
+      ],
+      "source": {
+        "label": "Trosow Form 4 (PDF)",
+        "url": "https://london.ca/sites/default/files/2023-01/S%20Trosow%20Form%204.pdf"
+      }
+    },
+    {
+      "name": "Bob Wright",
+      "race2022": "Ward 3",
+      "race2026": "Ward 4",
+      "raised": "$8,450.00",
+      "spent": "$6,553.88",
+      "limit": "$19,911.55",
+      "selfFunded": "$5,650 (67%)",
+      "donorsOver100": "4",
+      "surplus": "$0 (refunded $1,896.12 to self)",
+      "notes": [
+        {
+          "text": "Ran in Ward 3 in 2022: the ward box on the form shows \"4\" corrected to \"3\" with the candidate's initials, and the spending limit matches Ward 3's $19,911.55. Handwritten filing, transcribed visually; expenses include $1,100 of mileage logged as \"20 km × 110 days × $0.50.\"",
+          "source": {
+            "label": "Wright Form 4 (PDF)",
+            "url": "https://london.ca/sites/default/files/2023-03/B%20Wright%20Form%204.pdf"
+          }
+        },
+        {
+          "text": "Two of his four donors gave the $1,200 maximum: Betty J. Wright (who shares the candidate's surname) and William Acres, listed at the same street address as Betty J. Wright, as filed. No relationships are stated on the form.",
+          "source": {
+            "label": "Wright Form 4 (PDF)",
+            "url": "https://london.ca/sites/default/files/2023-03/B%20Wright%20Form%204.pdf"
+          }
+        }
+      ],
+      "source": {
+        "label": "Wright Form 4 (PDF)",
+        "url": "https://london.ca/sites/default/files/2023-03/B%20Wright%20Form%204.pdf"
+      }
+    }
+  ],
+  "noFiling": [
+    {
+      "name": "Roger Caranci",
+      "note": "Did not run in 2022. No 2022 London filing exists, so there is nothing to report."
+    },
+    {
+      "name": "Tom Cull",
+      "note": "Did not run in 2022. No 2022 London filing exists. He does appear in the 2022 record as a donor: $350 to Skylar Franke and $200 to Elizabeth Peloza, per those candidates' Form 4 filings on london.ca."
+    }
+  ],
+  "methodology": [
+    "Every figure on this page comes from the Form 4 financial statements published on the City of London's elections-resources page, all downloaded and verified to load on July 4, 2026. Typed filings (Morgan, Cuddy, Ferreira, Franke, Lewis, Steve Lehman, Peloza, Rahman, Trosow, Stevenson, Osbourne) were machine-extracted from the PDF text layer and checked against each schedule's own math.",
+    "Seven filings are handwritten scans (Hopkins, McAlister, Orser, Jozic, Sarah Lehman, Wright, Ramsey). These were rendered to images and transcribed visually; every uncertain digit, blank total box, or reconstruction is flagged in that candidate's notes rather than silently resolved. Where a total line was blank (Jozic, Sarah Lehman), the figure shown is reconstructed from component lines and labelled as such; where numbers don't reconcile on the face of a form (Jozic's Box D, Trosow's $75 gap), they are reported exactly as filed, with no interpretation.",
+    "Morgan's 227-row donor attachment was transcribed visually page by page; the transcription sums exactly to the filed totals ($187,400.00 itemized, $3,600.00 returned).",
+    "Development and real-estate identifications rely solely on CBC News' March 31, 2023 coverage of these same filings. A donor is described with such a role only where CBC identified that person by name and role, or where the name and address exactly match a row CBC identified on another candidate's filing, and those are labelled \"exact-name match; identity not separately confirmed.\" No totals are computed from guessed identities, and no corporate-registry or land-tribunal matching was used.",
+    "Donor names are reproduced as they appear in the filings, including misspellings (\"Shmual Fahri,\" \"lynaan Meddoui\"), flagged [as filed] where the same person is identifiable in other records. Spending limits are the clerk-certified figures printed, or corrected by the clerk, in Box A of each filing.",
+    "No compliance-audit application, penalty, or default involving any candidate on this page was found in searches of news coverage and public committee records (searched July 2026). That is stated as \"none found,\" not \"none exists.\" The city posts compliance materials on its elections pages, and this will be re-verified before election day."
+  ]
+}

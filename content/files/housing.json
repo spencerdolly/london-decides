@@ -1,0 +1,1127 @@
+{
+  "slug": "housing",
+  "title": "The Housing & Growth File",
+  "kicker": "47,000 homes pledged by 2031 · best verified year: 3,723 starts · vacancy 4%, highest since 2010 · two-bedroom: $1,645 occupied, $2,180 asking · who actually decides what",
+  "researchedDate": "July 5, 2026",
+  "ruler": "London's pledge, 47,000 homes by 2031, works out to about 5,200 housing starts a year; the best verified year so far is 3,723.",
+  "intro": [
+    "This page is a menu of options, not a plan. It walks through the levers on market housing that a London council can actually pull: zoning, city land, approval speed, inclusionary zoning, development-charge discounts, the growth boundary, and tenant-bylaw enforcement, plus the one big thing council cannot touch, rent control. For each one it gives the strongest evidence for it, the strongest evidence against it, what it cost where it was tried, and the London-scale math, shown in full or honestly marked as not derivable. It recommends nothing. Supportive and homeless-serving housing belongs to the Homelessness File and is only cross-referenced here.",
+    "Two rulers shape everything on this page. First, the pledge math: London promised the province 47,000 new homes by 2031, which works out to about 5,200 housing starts a year. A start is a shovel in the ground, counted by CMHC, Canada's federal housing agency. The best verified year on the province's pledge scoring is 3,723. Second, the rent split: an asking rent is what a landlord advertises to a new tenant; an occupied rent is what sitting tenants actually pay. They are different numbers that move differently, and this page never blends them.",
+    "Research was completed July 5, 2026, and every claim links to a source. Several big facts were still in motion at that date, the biggest being whether London applied to the new development-charge reduction program at all. The moving pieces are listed near the bottom, and the eight questions at the end go to every candidate in the race, equally, through the site's questionnaire, and their verbatim answers will appear here as they come in."
+  ],
+  "baseline": [
+    {
+      "title": "Rents and vacancy: two different rent numbers",
+      "body": [
+        {
+          "text": "The vacancy story has flipped. CMHC's 2025 Rental Market Report puts London's apartment vacancy at 4%, the highest since 2010, and above CMHC's own forecast. In the agency's words: \"Although we expected market conditions to ease, weaker-than-expected demand pushed the vacancy rate above our forecast.\" More than 2,500 rental units were completed January through September 2025, beating the record set in 2024, with \"many more units ready to come online in 2026 and 2027.\" CMHC names declining international migration as the demand story behind the swing.",
+          "source": {
+            "label": "blogTO, quoting CMHC's 2025 Rental Market Report",
+            "url": "https://www.blogto.com/real-estate-toronto/2025/12/ontario-major-rental-markets-2025/"
+          }
+        },
+        {
+          "text": "More vacancy has not settled the affordability question. The December 2025 coverage carried both halves in its headline: more rental vacancies, and tenant advocates saying affordability is still an issue at London incomes.",
+          "source": {
+            "label": "CTV News (Dec. 12, 2025)",
+            "url": "https://www.ctvnews.ca/london/article/new-report-shows-more-rental-vacancies-but-tenant-advocates-say-affordability-still-an-issue/"
+          }
+        },
+        {
+          "text": "What rent costs depends on which rent you mean. Occupied rents are what sitting tenants actually pay, and CMHC's own survey tables now carry them: the average occupied two-bedroom is $1,645, up 4.3% in a year, and the average across all unit types is $1,551. The same tables put vacancy at 3.8% across the purpose-built stock and 4.0% for apartments alone. The apartment figure is the one behind \"highest since 2010.\"",
+          "source": {
+            "label": "CMHC Rental Market Survey data tables (2025) — primary",
+            "url": "https://www03.cmhc-schl.gc.ca/hmip-pimh/en/TableMapChart/Table?TableId=2.1.31.2&GeographyId=35&GeographyTypeId=2&DisplayAs=Table&GeograghyName=Ontario"
+          }
+        },
+        {
+          "text": "Asking rents are the advertised price for a new tenant, and they run far higher. Zumper, a listings platform (an aggregator, carried here with that label) put London's advertised two-bedroom at $2,180 in June 2026, and the one-bedroom at $1,675. Set $2,180 next to the occupied $1,645 and the gap is the whole story. When a candidate quotes a rent, ask which kind: rising vacancy softens asking rents at the top of the market first, sitting tenants feel it last, and this page never blends the two.",
+          "source": {
+            "label": "Zumper rent research, June 2026 (listings platform)",
+            "url": "https://www.zumper.com/rent-research/london-on"
+          }
+        },
+        {
+          "text": "The pain splits along a structural line. Sitting tenants' rents move by the provincial guideline, or without limit in newer units (see the rent-control entry at the bottom of the options list). Ownership costs move with mortgage rates, which are federal territory. On resale prices: LSTAR's board statistics, published through CREA, put May 2026 at an average price of $662,292 across 776 sales. That is an average, not the quality-adjusted benchmark, and averages move with the mix of what sold. For scale, the census median household income for the London area is about $79,500. By this page's own arithmetic, the occupied two-bedroom takes roughly a quarter of that income before tax, and the asking two-bedroom roughly a third.",
+          "source": {
+            "label": "LSTAR via CREA board statistics, May 2026",
+            "url": "https://creastats.crea.ca/board/lond/"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Building: the 47,000 pledge and what actually got built",
+      "body": [
+        {
+          "subhead": "The pledge & starts",
+          "text": "Council adopted the province's housing pledge, 47,000 units by 2031, on February 14, 2023. The province's follow-up letter set annual targets: 3,447 for 2023, 3,917 for 2024, 4,700 for 2025. The province's own October 2023 scoreboard for London read: 1,260 starts to that point in 2023, 37% of target, \"Not met.\" The same city staff report counts about 69,000 units in the land-supply pipeline and names the structural gap plainly: approved units \"are significantly outpacing the number of units constructed.\"",
+          "source": {
+            "label": "Housing Pledge staff report (Oct. 31, 2023)",
+            "url": "https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=104348"
+          }
+        },
+        {
+          "text": "2024 delivered 3,723 starts on CMHC's count. Under the province's payment rules that was enough to earn London nearly $12 million from the $1.2-billion Building Faster Fund, even though it sits below the 3,917 in the original target letter.",
+          "source": {
+            "label": "CBC (Aug. 25, 2025)",
+            "url": "https://www.cbc.ca/news/canada/london/london-gets-nearly-12m-from-province-for-surpassing-target-for-new-home-builds-1.7617088"
+          }
+        },
+        {
+          "text": "The full starts series exists, with a geography caution stated plainly. Statistics Canada's starts table for the London area reads: 5,592 in 2021, 3,361 in 2022, 2,188 in 2023, 4,171 in 2024, 3,106 in 2025. The province's pledge scoring counted the City of London at 3,723 starts for 2024. Those are two different counts of two different geographies, and they must never be blended in one sentence. What both series agree on: 2021 is the recent peak, so a candidate calling 2024 or 2025 \"record starts\" is wrong on either count. 2025's real record was building permits, the 5,462 figure below, and permits are not starts.",
+          "source": {
+            "label": "Statistics Canada, table 34-10-0154 (CMHC housing starts)",
+            "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3410015401"
+          }
+        },
+        {
+          "text": "2025 set a record: 5,462 units in building permits, the highest annual total of all time, and the city says council has approved 51,434 units since 2022, \"exceeding the Province of Ontario's Housing Pledge of 47,000 units.\" Read that claim carefully. The pledge is scored on CMHC starts, shovels in the ground. Permits and approvals run years ahead of shovels, as the city's own 2023 report says. A candidate citing 51,434 as delivery is quoting a pipeline.",
+          "source": {
+            "label": "city release (Feb. 2026)",
+            "url": "https://london.ca/newsroom/london-set-new-records-housing-growth-development-approvals-2025"
+          }
+        },
+        {
+          "text": "The pledge arithmetic, shown in full: 47,000 over 2023 to 2031 is about 5,200 starts a year. The best verified year on the pledge's own count is 3,723. At that pace London lands near 34,000 by 2031. Both halves of the record are sourced: London leads peers on approvals and collects provincial bonus money on the lower interim targets, and it is not on track on starts. Candidates will quote whichever half flatters."
+        },
+        {
+          "subhead": "The federal HAF deal",
+          "text": "The Housing Accelerator Fund (HAF) is federal money for cities that change their building rules. London signed Canada's first HAF deal on September 13, 2023, worth $74 million. The famous four-units vote came first: council voted unanimously on August 29, 2023 to allow four units per lot, responding to an August 18 letter from the federal housing minister while London's application was pending. The vote was the price of the deal, not a term executed under it.",
+          "source": {
+            "label": "CTV News",
+            "url": "https://www.ctvnews.ca/london/article/london-ont-lands-74m-from-feds-to-accelerate-new-housing-construction/"
+          }
+        },
+        {
+          "text": "The deal was later amended to up to $81.5 million against 2,371 additional units between 2024 and 2026. The $74-million and $81.5-million figures are different things and should not be swapped in campaign talk.",
+          "source": {
+            "label": "london.ca — More Homes",
+            "url": "https://london.ca/business-development/more-homes"
+          }
+        },
+        {
+          "text": "Where the HAF money visibly went, per city documents: $10 million to the office-to-residential conversion stream downtown, $10 million to servicing improvements for multi-unit housing, with a spend-by date of September 2027. What is not published anywhere: a reconciliation of units delivered against the 2,371-unit commitment, or the instalment status of the federal money. The commitment window closes in 2026, during the campaign.",
+          "source": {
+            "label": "2026 GMIS Update (June 23, 2025)",
+            "url": "https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=118763"
+          }
+        },
+        {
+          "subhead": "The affordable-housing roadmap",
+          "text": "A separate ledger, market-adjacent and distinct from supportive housing: the 2021 Roadmap to 3,000 Affordable Units, accelerated from ten years to five. The city's own costing was approximately $350,000 to $400,000 per unit, roughly $1 billion for all 3,000, and the report says plainly \"the City cannot do it on its own.\"",
+          "source": {
+            "label": "Roadmap to 3,000 Affordable Units (2021 staff report)",
+            "url": "https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=87631"
+          }
+        },
+        {
+          "text": "Roadmap delivery as of January 2025: 498 units completed and occupied, 598 in progress, 1,825 in planning, 1,175 still to approve. The city's February 2026 release says 2,576 city-funded affordable units \"tracked\" since 2021, but tracked is not built. The only verified completed-and-occupied count is 498. A candidate quoting 2,576 as homes people live in is overstating the sourced record.",
+          "source": {
+            "label": "CBC (Jan. 2025)",
+            "url": "https://www.cbc.ca/news/canada/london/london-progressing-toward-goal-of-3-000-new-affordable-housing-units-1.7421889"
+          }
+        }
+      ]
+    },
+    {
+      "title": "What is already legal",
+      "body": [
+        {
+          "text": "Four units per lot are legal as-of-right, citywide, on lots zoned for single-detached, semi-detached, street townhouse, duplex, triplex or converted dwellings, with no bedroom cap. As-of-right means no rezoning application, no council vote, no public hearing: if the rules are met, the permit issues. Council passed this unanimously in August 2023. A candidate promising to \"legalize fourplexes\" is promising something that happened three years ago.",
+          "source": {
+            "label": "london.ca — More Homes",
+            "url": "https://london.ca/business-development/more-homes"
+          }
+        },
+        {
+          "text": "Tall buildings near transit are already approved too. The September 2024 station-area zoning review allows up to 45 storeys downtown (up from 35), 35 in transit villages, and 25 on rapid-transit corridors.",
+          "source": {
+            "label": "PMTSA Zoning Review (city PDF)",
+            "url": "https://london.ca/sites/default/files/2024-09/FINAL%20OZ-9749%20PMTSA%20Zoning%20Review%20(KK).pdf"
+          }
+        },
+        {
+          "text": "The province approved the enabling official plan amendment effective July 2025, framing the new heights around \"47,000 new homes by 2031.\"",
+          "source": {
+            "label": "city release (July 2025)",
+            "url": "https://london.ca/newsroom/province-approves-official-plan-amendment-supporting-more-homes-london"
+          }
+        },
+        {
+          "text": "Approvals are already fast by national standards. The Canadian Home Builders' Association's 2024 benchmarking ranked London third overall nationally, the only Ontario municipality in the top half, with \"the fastest site plan and development permit approval timelines in Canada\" and \"the lowest low-rise and high-rise development fees in Ontario.\" Average approval time improved from 10.1 months in the 2022 study to 4.6 months in 2024. The study is industry-funded; the ranking is theirs.",
+          "source": {
+            "label": "city summary of CHBA benchmarking",
+            "url": "https://london.ca/newsroom/london-ranks-third-national-benchmarking-study"
+          }
+        },
+        {
+          "text": "London has no vacant-home tax, on advice. A consultant's July 2024 study recommended against one: a 3% tax would be \"cost prohibitive\" to inspect and administer, roughly $2.6 million just to set up, against about 400-plus empty homes identified through water-use data.",
+          "source": {
+            "label": "CTV News (2024)",
+            "url": "https://www.ctvnews.ca/london/article/over-400-empty-homes-in-london-unlikely-to-face-a-vacancy-tax-despite-local-housing-crisis/"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Where growth goes: infill, the boundary, and the land bill",
+      "body": [
+        {
+          "subhead": "The infill share",
+          "text": "The London Plan targets 45% of new residential units inside the Built-Area Boundary, the already-built city. Achieved in 2022: 20.8%, meaning almost 80% of new units went in around the periphery, with the rate averaging just under 40% since 2017. No achieved rate for 2023, 2024 or 2025 is published anywhere findable, which is itself a fair accountability question: the city reports its permit records in detail but not this number.",
+          "source": {
+            "label": "CTV News (Feb. 2023), citing a municipal report",
+            "url": "https://www.ctvnews.ca/london/article/london-plan-preaches-housing-intensification-but-city-hall-missed-2022-target-by-half"
+          }
+        },
+        {
+          "subhead": "The growth boundary",
+          "text": "The urban growth boundary (UGB) is the line around the city beyond which urban development is not allowed. The marquee land decision of this term moves it, and it is not done yet. Council voted in December 2024 to bring 1,476 hectares inside the boundary. The actual legal instrument, Official Plan Amendment 166, adopted December 16, 2025, adds approximately 1,582 hectares for community growth and approximately 88 hectares for industrial. It is not in force: it sits before the Minister of Municipal Affairs and Housing for a decision. Anyone describing the expansion as a done thing is ahead of the record.",
+          "source": {
+            "label": "Environmental Registry of Ontario, OPA 166 notice",
+            "url": "https://ero.ontario.ca/notice/025-1455"
+          }
+        },
+        {
+          "text": "The pressure and the pushback are both on the record: 96 property owners asked to have land brought inside the line, lands south of Highway 401 were excluded for \"a lack of wastewater servicing,\" and Coun. Franke opposed the expansion over servicing costs.",
+          "source": {
+            "label": "CBC (June 23, 2025)",
+            "url": "https://www.cbc.ca/news/canada/london/as-london-moves-to-open-land-for-development-landowners-want-in-1.7566877"
+          }
+        },
+        {
+          "subhead": "The servicing bill",
+          "text": "What serving growth costs, in the city's own documents: the 2026 growth-management update assigns $245 million to growth-infrastructure projects to 2033, and reports that as of January 1, 2025 greenfield external servicing (water, sewer, storm) could accommodate 6,860 new single-detached units.",
+          "source": {
+            "label": "2026 GMIS Update (June 23, 2025)",
+            "url": "https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=118763"
+          }
+        },
+        {
+          "text": "Development charges (DCs) are the fees on new construction that fund growth infrastructure, and they price the growth pattern: roads alone are $25,150 of the $50,564 charge on a new single-detached house in 2026.",
+          "source": {
+            "label": "2026 DC brochure (PDF)",
+            "url": "https://london.ca/sites/default/files/2025-11/2026%20Development%20Charges%20-%20Final%20for%20website%2011-20-2025.pdf"
+          }
+        },
+        {
+          "subhead": "Legacy Village",
+          "text": "The marquee infill is Legacy Village: 8,400 units in 10 towers on the 57-hectare former psychiatric hospital lands at 850 Highbury Ave., the largest residential development in London's history, approved October 2024 with four heritage buildings retained.",
+          "source": {
+            "label": "city release (Oct. 2024)",
+            "url": "https://london.ca/newsroom/city-council-approves-plans-largest-residential-development-londons-history"
+          }
+        },
+        {
+          "text": "Legacy Village construction began November 2025. The first tower is 386 units and \"will take four or five years to complete,\" per developer CEO Robert Bierbaum. Scale check, arithmetic shown: 8,400 units over roughly two decades is 400-plus a year, meaningful against a roughly 5,200-a-year target, but no single project closes the gap.",
+          "source": {
+            "label": "CBC (Nov. 2025)",
+            "url": "https://www.cbc.ca/news/canada/london/legacy-village-groundbreaking-9.6968107"
+          }
+        },
+        {
+          "subhead": "The DC shortfall",
+          "text": "Under all of it, the development-charge money is short. CTV's May 30, 2026 report: \"London faces $40M development charge shortfall… as groundbreaking on new builds plummets.\" 2025 DC revenue came in far under budget.",
+          "source": {
+            "label": "CTV News (May 30, 2026)",
+            "url": "https://www.ctvnews.ca/london/article/london-faces-budget-bind-as-2025-development-charges-fell-well-short-of-expectation/"
+          }
+        },
+        {
+          "text": "And a new federal-provincial program would cut DCs by up to half in exchange for a share of an $8.8-billion fund. Council debated London's application at a mayor-summoned special meeting on June 17, 2026, with councillors calling the program \"still vague\" and the process rushed. Whether London applied by the program deadline, and on what terms, could not be verified as of July 5, 2026. It is the single biggest unresolved fact in this file.",
+          "source": {
+            "label": "CTV News (June 2026)",
+            "url": "https://www.ctvnews.ca/london/article/london-might-slash-development-charges-by-50-but-application-to-88b-program-still-vague/"
+          }
+        }
+      ]
+    },
+    {
+      "title": "The tenant file: renovictions and enforcement",
+      "body": [
+        {
+          "text": "A renoviction is an eviction for renovations, served with a provincial N-13 notice. London's answer is the Rental Unit Repair Licence (RURL), passed 14 to 0 (one member absent) on September 24, 2024. The mechanics: within 7 days of serving an N-13, the landlord must apply for a $600-per-unit licence valid 180 days, hold a building permit, file a professional's certified report that vacant possession is genuinely required, and give tenants an information package.",
+          "source": {
+            "label": "council minutes, Sept. 24, 2024",
+            "url": "https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=112076"
+          }
+        },
+        {
+          "text": "The penalty schedule, from the same minutes: fail to apply for a licence, $2,000 a month, doubling to $4,000 a month after three months; fail to comply, $1,000; advertise or occupy a unit that is supposed to be re-occupied by the tenant, $5,000. Fines run $1,000 to $5,000 per unit. The same motion ordered staff to report back after 12 months of operation with an effectiveness evaluation. That report comes due in roughly the election window, and no enforcement numbers, licences issued or charges laid, have been published anywhere findable.",
+          "source": {
+            "label": "council minutes, Sept. 24, 2024",
+            "url": "https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=112076"
+          }
+        },
+        {
+          "text": "The bylaw came into force at the beginning of March 2025. What council declined matters too: a referral to add temporary-accommodation requirements failed at the same 2024 meeting. Hamilton's and Toronto's bylaws require temporary comparable housing or rent-gap payments; London's does not, which is exactly the gap tenant advocates flag. The city's bylaw chief, for the other side: \"London's bylaw has higher fines compared to other cities.\"",
+          "source": {
+            "label": "CBC (Mar. 2025)",
+            "url": "https://www.cbc.ca/news/canada/london/tenants-and-advocates-cautiously-optimistic-that-new-city-bylaw-will-curb-renovictions-1.7473423"
+          }
+        },
+        {
+          "text": "The demoviction loophole is live, on the record. The licence requirement does not apply to renovations that demolish apartments or convert them to commercial space. A Nelson Street landlord filed a demolition-based notice after an N-13, and Coun. Ferreira, seconded by Coun. Trosow, moved in November 2025 to direct staff to report on closing the gap. No verified outcome of that report as of July 2026. In the same coverage, the London Property Management Association calls the bylaw \"a balanced approach\" and warns \"further tightening may create unnecessary barriers for responsible landlords,\" while London ACORN supports closing the loophole. Both are interested parties, labelled as such.",
+          "source": {
+            "label": "CBC (Nov. 29, 2025)",
+            "url": "https://www.cbc.ca/news/canada/london/renoviction-demoviction-tenants-ferreira-9.6995691"
+          }
+        },
+        {
+          "text": "ACORN's background statistic, an advocacy figure carried here with that label: London had 153 renoviction filings at the provincial Landlord and Tenant Board from 2017 to 2021, fifth-highest in Ontario.",
+          "source": {
+            "label": "OpenRoom, reproducing ACORN's figure",
+            "url": "https://openroom.ca/learn/post/london-renovictions-bylaw-rental-unit-repair-license"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Who decides what",
+      "body": [
+        {
+          "text": "Council controls: zoning and the official plan (major amendments need provincial approval), the DC by-law inside the provincial ceiling, adopting (not finalizing) growth-boundary changes, selling or contributing city land, incentive programs and their dollars, licensing bylaws like the RURL and the staff to enforce them, approval-process speed, and whether to apply to programs like HAF. Since 2021, housing has sat directly inside city hall: council resolved in January 2021 to dissolve the arms-length Housing Development Corporation and absorb its portfolio.",
+          "source": {
+            "label": "HDC dissolution staff report (Jan. 2021)",
+            "url": "https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=78179"
+          }
+        },
+        {
+          "text": "The province controls: the Residential Tenancies Act, the Landlord and Tenant Board, rent control and its exemptions, eviction law, the development-charge rules it has rewritten repeatedly, station-area and inclusionary-zoning caps, the housing targets and the Building Faster Fund, the ministerial sign-off OPA 166 is waiting on, and strong-mayor powers."
+        },
+        {
+          "text": "Ottawa controls: the HAF's terms and instalments, the federal half of the DC-reduction deal, mortgage rules, and immigration levels, the demand-side force CMHC itself names behind London's vacancy jumping to a 15-year high in two years. That is the single largest demand lever in the market, and nobody on the October ballot controls it.",
+          "source": {
+            "label": "blogTO, quoting CMHC's 2025 Rental Market Report",
+            "url": "https://www.blogto.com/real-estate-toronto/2025/12/ontario-major-rental-markets-2025/"
+          }
+        }
+      ]
+    }
+  ],
+  "bothTrue": [
+    {
+      "afterSection": "Rents and vacancy: two different rent numbers",
+      "left": { "fig": "$1,645", "text": "occupied two-bedroom, what a sitting tenant actually pays (CMHC survey tables)" },
+      "right": { "fig": "$2,180", "text": "asking two-bedroom, what a new tenant is quoted (Zumper, a listings platform)" }
+    }
+  ],
+  "chart": {
+    "title": "The pledge: targets vs starts",
+    "note": "Targets are from the province's October 2023 letter. The 2023 bar is the province's own scoreboard count to October 2023, a partial year it scored \"Not met.\" No full-year 2025 figure appears here: the city's record 5,462 for 2025 counts building permits, not starts, and StatCan's 3,106 starts for 2025 counts a different geography than the province's scoreboard, so neither can go on this chart.",
+    "afterSection": "Building: the 47,000 pledge and what actually got built",
+    "rows": [
+      {
+        "label": "2023",
+        "promised": 3447,
+        "delivered": 1260,
+        "promisedLabel": "3,447 target",
+        "deliveredLabel": "1,260 by Oct. 2023, \"Not met\""
+      },
+      {
+        "label": "2024",
+        "promised": 3917,
+        "delivered": 3723,
+        "promisedLabel": "3,917 target",
+        "deliveredLabel": "3,723 starts, earned ~$12M bonus"
+      }
+    ],
+    "source": {
+      "label": "Housing Pledge staff report (Oct. 31, 2023)",
+      "url": "https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=104348"
+    }
+  },
+  "bars": [
+    {
+      "title": "The Roadmap to 3,000 affordable units, as of January 2025",
+      "note": "\"Completed and occupied\" is the only count that means homes people live in. The city's February 2026 figure of 2,576 units \"tracked\" is a pipeline number, not a delivery number.",
+      "afterSection": "Building: the 47,000 pledge and what actually got built",
+      "rows": [
+        {
+          "label": "Goal (by 2026)",
+          "value": 3000,
+          "display": "3,000"
+        },
+        {
+          "label": "In planning",
+          "value": 1825,
+          "display": "1,825"
+        },
+        {
+          "label": "Still to approve",
+          "value": 1175,
+          "display": "1,175"
+        },
+        {
+          "label": "In progress",
+          "value": 598,
+          "display": "598"
+        },
+        {
+          "label": "Completed and occupied",
+          "value": 498,
+          "display": "498"
+        }
+      ],
+      "source": {
+        "label": "CBC (Jan. 2025)",
+        "url": "https://www.cbc.ca/news/canada/london/london-progressing-toward-goal-of-3-000-new-affordable-housing-units-1.7421889"
+      }
+    },
+    {
+      "title": "Share of new homes built inside the already-built city",
+      "note": "The London Plan's intensification target vs the record. No achieved rate for any year after 2022 is published anywhere findable.",
+      "afterSection": "Where growth goes: infill, the boundary, and the land bill",
+      "rows": [
+        {
+          "label": "London Plan target",
+          "value": 45,
+          "display": "45%"
+        },
+        {
+          "label": "Average since 2017",
+          "value": 40,
+          "display": "just under 40%"
+        },
+        {
+          "label": "Achieved in 2022",
+          "value": 20.8,
+          "display": "20.8%"
+        }
+      ],
+      "source": {
+        "label": "CTV News (Feb. 2023), citing a municipal report",
+        "url": "https://www.ctvnews.ca/london/article/london-plan-preaches-housing-intensification-but-city-hall-missed-2022-target-by-half"
+      }
+    },
+    {
+      "title": "Two-bedroom rent: what sitting tenants pay vs what new tenants are asked",
+      "note": "Occupied rents are what sitting tenants actually pay (CMHC's survey tables); asking rents are advertised to a new tenant (Zumper, a listings platform). Two different measures from two different sources; this page never blends them. The asking one-bedroom is shown for scale.",
+      "afterSection": "Rents and vacancy: two different rent numbers",
+      "rows": [
+        {
+          "label": "Occupied 2-bed (CMHC)",
+          "value": 1645,
+          "display": "$1,645"
+        },
+        {
+          "label": "Asking 1-bed (Zumper)",
+          "value": 1675,
+          "display": "$1,675"
+        },
+        {
+          "label": "Asking 2-bed (Zumper)",
+          "value": 2180,
+          "display": "$2,180"
+        }
+      ],
+      "source": {
+        "label": "CMHC Rental Market Survey data tables (2025) — primary",
+        "url": "https://www03.cmhc-schl.gc.ca/hmip-pimh/en/TableMapChart/Table?TableId=2.1.31.2&GeographyId=35&GeographyTypeId=2&DisplayAs=Table&GeograghyName=Ontario"
+      }
+    }
+  ],
+  "options": [
+    {
+      "name": "Upzone further, as of right",
+      "whatItIs": "Extend what can be built without a rezoning application past today's four-unit rule: six-plexes, mid-block rowhouses, more mid-rise near transit. This is where every \"missing middle\" platform points. Check what is already legal first: four units per lot citywide since 2023, and 45-storey approvals near transit since 2024. A candidate promising to \"legalize fourplexes\" is promising 2023.",
+      "evidenceFor": [
+        {
+          "text": "The case is about certainty and land price, not just permission counts. London's paper pipeline is huge, 51,434 approvals since 2022 against a best year of 3,723 starts, which says case-by-case approval is not the only bottleneck. As-of-right rules aim at the cost and risk of the process itself, letting small projects skip the hearing-by-hearing route entirely.",
+          "source": {
+            "label": "city release (Feb. 2026)",
+            "url": "https://london.ca/newsroom/london-set-new-records-housing-growth-development-approvals-2025"
+          }
+        },
+        {
+          "text": "Auckland is the strongest measured case. After the 2016 Unitary Plan upzoned roughly three-quarters of residential land, a peer-reviewed study counted 21,808 additional dwellings permitted over the following five years, about 4.11% of the region's housing stock.",
+          "source": {
+            "label": "Greenaway-McGrevy & Phillips, Journal of Urban Economics (2023, peer-reviewed)",
+            "url": "https://cowles.yale.edu/sites/default/files/2024-02/p1863.pdf"
+          }
+        },
+        {
+          "text": "On Auckland rents, a follow-up study (a working paper, not yet peer-reviewed, carried here with that label) estimates three-bedroom rents six years in were 26 to 33% below where a synthetic comparison says they would otherwise have sat.",
+          "source": {
+            "label": "Greenaway-McGrevy, U. of Auckland Economic Policy Centre working paper 016",
+            "url": "https://www.auckland.ac.nz/assets/business/about/our-research/research-institutes-and-centres/Economic-Policy-Centre--EPC-/WP016%203.pdf"
+          }
+        },
+        {
+          "text": "Minneapolis, 2017 to 2022: the housing stock grew 12% while rents rose 1%; the rest of Minnesota grew its stock 4% while rents rose 14%. The honest caveat, which the same source concedes: the gains came mostly from apartment and parking reforms, not the famous triplex legalization. That change itself had produced only 72 duplexes and 37 triplexes by late 2023.",
+          "source": {
+            "label": "Pew Charitable Trusts (Jan. 2024, pro-supply lean)",
+            "url": "https://www.pew.org/en/research-and-analysis/articles/2024/01/04/minneapolis-land-use-reforms-offer-a-blueprint-for-housing-affordability"
+          }
+        },
+        {
+          "text": "Edmonton's citywide rezoning is the nearest Canadian test: 16,519 units approved in year one, up 30%, with row housing jumping from an average of about 146 units a year to 1,216.",
+          "source": {
+            "label": "Taproot Edmonton",
+            "url": "https://edmonton.taproot.news/news/2025/05/28/one-year-after-zoning-reform-housing-surges-but-sprawl-continues"
+          }
+        }
+      ],
+      "evidenceAgainst": [
+        {
+          "text": "Uptake is slow everywhere it is measured, and London has published no count of fourplexes actually built since the 2023 change. Zoned capacity is not built units: London missed its own intensification target by half in 2022, 20.8% achieved against a 45% target.",
+          "source": {
+            "label": "CTV News (Feb. 2023)",
+            "url": "https://www.ctvnews.ca/london/article/london-plan-preaches-housing-intensification-but-city-hall-missed-2022-target-by-half"
+          }
+        },
+        {
+          "text": "Edmonton's own numbers carry the limits: for all the approvals, only 0.2% of eligible residential properties actually redeveloped in the first two years of the reform.",
+          "source": {
+            "label": "independent two-year review of Edmonton's rezoning (pro-housing lean)",
+            "url": "https://www.jacobdawang.com/blog/2026/zbr-two-year-review/"
+          }
+        },
+        {
+          "text": "The politics stay live after passage: a mid-2025 Edmonton push to cut mid-block infill from eight units to six failed by one vote, 6 to 5, with design restrictions added instead. The neighbourhood-side critique, parking, character, infrastructure load, is the same one London's own station-area process drew repeatedly, and every approval stage removed is also a public objection stage removed.",
+          "source": {
+            "label": "CBC Edmonton",
+            "url": "https://www.cbc.ca/news/canada/edmonton/council-votes-maintain-existing-infill-requirements-motion-extends-summer-1.7580451"
+          }
+        },
+        {
+          "text": "New supply rents at the top of the market first, and the evidence on how fast relief reaches cheaper units cuts both ways. The classic peer-reviewed estimate says rental housing filters down-income at about 2.5% a year: decades, not a council term. That is why \"upzoning\" and \"affordable housing\" are different promises.",
+          "source": {
+            "label": "Rosenthal, American Economic Review (2014, peer-reviewed)",
+            "url": "https://www.aeaweb.org/articles?id=10.1257%2Faer.104.2.687"
+          }
+        },
+        {
+          "text": "The counter-estimate, also peer-reviewed, says the chain of moves runs faster: every 100 new market-rate units lead 45 to 70 people to move out of below-median-income neighbourhoods, with almost all of the effect inside five years.",
+          "source": {
+            "label": "Mast, Journal of Urban Economics (2023, peer-reviewed)",
+            "url": "https://research.upjohn.org/up_workingpapers/307/"
+          }
+        },
+        {
+          "text": "Scale matters to the whole case: a Chicago study of small, parcel-by-parcel upzonings near transit found property values rose and no additional homes were permitted within five years. It is usually cited as why broad reform can work where parcel tweaks don't, and it is a warning about half-measures either way.",
+          "source": {
+            "label": "Freemark, Urban Affairs Review (2020, peer-reviewed)",
+            "url": "https://yonahfreemark.com/2021/04/13/upzoning-chicago-impacts-of-a-zoning-reform-on-property-values-and-housing-construction/"
+          }
+        },
+        {
+          "text": "Auckland itself is contested: a supply-skeptic economist argues the study's comparison assumes consent growth would otherwise have stalled, and that \"stockpiling pieces of paper with approval to build (consents) does not grow the stock.\" Permits are not homes, in Auckland or in London.",
+          "source": {
+            "label": "Cameron Murray, Fresh Economic Thinking (supply-skeptic lean)",
+            "url": "https://www.fresheconomicthinking.com/p/the-auckland-upzoning-myth-response"
+          }
+        }
+      ],
+      "costElsewhere": [
+        {
+          "text": "London itself is the nearest test: four units per lot legal since August 2023, uptake unpublished three years later. The absence of a count is the current state of the evidence.",
+          "source": {
+            "label": "london.ca — More Homes",
+            "url": "https://london.ca/business-development/more-homes"
+          }
+        }
+      ],
+      "londonScale": {
+        "text": "Not derivable, and the absence is the finding: council changed the rules in 2023 and does not publish what the change built, so no honest projection of the next increment exists. The checkable ask is the count itself: permits and completions under the four-unit rule, published.",
+        "derivable": false
+      },
+      "whoDecides": {
+        "jurisdiction": "city",
+        "note": "Council writes the zoning by-law. Official-plan-level changes need provincial approval, and the province sets a units-per-lot floor it can move again."
+      }
+    },
+    {
+      "name": "Put city land into housing",
+      "whatItIs": "Contribute city-owned land, sold cheap, leased long, or bundled with incentives, so the land line of a housing project's budget drops toward zero.",
+      "evidenceFor": [
+        {
+          "text": "London has a working precedent. The Vision SoHo Alliance on the old Victoria Hospital lands: council approved the Phase II land sale in February 2021 to six non-profit builders, for \"over 600 units of housing, including 300 units of affordable housing.\"",
+          "source": {
+            "label": "city release (Feb. 2021)",
+            "url": "https://london.ca/newsroom/city-council-approves-sale-old-victoria-hospital-lands-phase-ii"
+          }
+        },
+        {
+          "text": "The built-out record: the city bought two hospital buildings in 2020 and put in $14 million; the project stands at about 690 units, roughly half affordable, with the first 60 affordable seniors' units renting in spring 2025.",
+          "source": {
+            "label": "CBC (2025)",
+            "url": "https://www.cbc.ca/news/canada/london/soho-housing-project-ready-to-rent-first-affordable-units-1.7534084"
+          }
+        },
+        {
+          "text": "The model has a standing pipeline: the city runs a disposal process for city land with affordable-housing potential, and has bought land specifically for housing, the former St. Robert school site on Duluth Crescent in 2020, which drew interest from 49 developers and community groups.",
+          "source": {
+            "label": "CBC (2024)",
+            "url": "https://www.cbc.ca/news/canada/london/city-plan-to-boost-affordable-housing-draws-interest-from-49-developers-community-groups-1.7077534"
+          }
+        }
+      ],
+      "evidenceAgainst": [
+        {
+          "text": "Slow even when the land is free: the SoHo sale closed in 2021 and the first affordable units rented in 2025. Four years, on a project that went right.",
+          "source": {
+            "label": "CBC (2022)",
+            "url": "https://www.cbc.ca/news/canada/london/soho-affordable-housing-project-on-old-victoria-hospital-land-to-get-underway-in-the-spring-1.6616989"
+          }
+        },
+        {
+          "text": "Toronto's Housing Now is the scale warning, now verified to primary documents: a 10,000-home target set in 2019, not a single shovel in the ground more than four years later, and, on the agency's own board report, about 3,400 homes (about 1,140 of them affordable) under construction as of September 30, 2025, roughly six and a half years in. The same report says projects are \"facing additional financial viability challenges and may require additional City benefits to enable the projects to get shovels in the ground\"; council had to vote to \"unstick\" two of them in June 2025.",
+          "source": {
+            "label": "CreateTO board report (Sept. 30, 2025) — primary",
+            "url": "https://www.toronto.ca/legdocs/mmis/2025/ra/bgrd/backgroundfile-259029.pdf"
+          }
+        },
+        {
+          "text": "Free land was not the binding constraint there. The city agency's CEO, on why the shovels stalled: construction material costs and interest rates \"have made the projects much more difficult for the city to finance.\" Free land does not fix interest rates or operating math, and that is the strongest single caution for any London version of this promise.",
+          "source": {
+            "label": "CBC Toronto (May 2023)",
+            "url": "https://www.cbc.ca/news/canada/toronto/toronto-affordable-housing-1.6845196"
+          }
+        },
+        {
+          "text": "A one-time asset, and the foregone money is real money: every parcel sold or contributed below market is revenue the budget never sees again, and the inventory is finite. Toronto's own accounting counted about $245 million in land-value contributions and foregone revenue on public land, plus about $625 million in waived fees, development charges and property-tax exemptions, roughly $900 million all in.",
+          "source": {
+            "label": "Storeys (May 2026), reporting Toronto's Build Canada Homes submission",
+            "url": "https://storeys.com/toronto-housing-development-offices-annual-report/"
+          }
+        }
+      ],
+      "costElsewhere": [
+        {
+          "text": "The verified cost picture is London's own: $14 million of city cash for about 690 units at SoHo, roughly $20,000 a unit, plus the land, with the rest of the capital stack federal and provincial in every verified example.",
+          "source": {
+            "label": "CBC (2025)",
+            "url": "https://www.cbc.ca/news/canada/london/soho-housing-project-ready-to-rent-first-affordable-units-1.7534084"
+          }
+        }
+      ],
+      "londonScale": {
+        "text": "SoHo's arithmetic: $14M for ~690 units is about $20,000 of city cash per unit, against the city Roadmap's own all-in cost of $350,000 to $400,000 per unit. City land closes maybe a tenth of the gap per unit; the rest is federal and provincial capital and somebody's operating subsidy. A candidate promising to \"build on city land\" owes voters the parcel list and the other 90% of the capital stack.",
+        "derivable": true,
+        "source": {
+          "label": "Roadmap to 3,000 Affordable Units (2021 staff report)",
+          "url": "https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=87631"
+        }
+      },
+      "whoDecides": {
+        "jurisdiction": "city",
+        "note": "The land is council's to sell or contribute. The capital stack on top of it has been federal and provincial in every verified example."
+      }
+    },
+    {
+      "name": "Speed up approvals further",
+      "whatItIs": "More as-of-right, more delegated staff approvals, e-permitting, fewer discretionary stages. \"Cut red tape\" is the standing promise. The question for London is which tape, since the city already leads the country.",
+      "evidenceFor": [
+        {
+          "text": "Delay is a real carrying cost on every project, and process speed is one of the few housing levers with no direct cost to the tax levy. The industry's benchmarking (commissioned by the home builders' association, a label every number from it carries here) prices delay at $2,178 to $10,700 per unit for every month a low-rise project waits, depending on the city.",
+          "source": {
+            "label": "CHBA Municipal Benchmarking Study, 3rd ed. 2025 (industry-commissioned)",
+            "url": "https://www.chba.ca/wp-content/uploads/2025/03/chba-municipal-benchmarking-study-3rd-edition-2024_compressed.pdf"
+          }
+        },
+        {
+          "text": "The gain is provable because London already banked it: the same study measures London's average approval timeline falling from 10.1 months in 2022 to 4.6 months in 2024, seventh-fastest of the roughly 23 municipalities studied, and among the largest improvements in the country.",
+          "source": {
+            "label": "CHBA Municipal Benchmarking Study, 3rd ed. 2025 (industry-commissioned)",
+            "url": "https://www.chba.ca/wp-content/uploads/2025/03/chba-municipal-benchmarking-study-3rd-edition-2024_compressed.pdf"
+          }
+        }
+      ],
+      "evidenceAgainst": [
+        {
+          "text": "London is already the national front-runner, third overall with the fastest site-plan timelines in Canada, and starts still fell: 1,260 in the province's partial-2023 count, and 2025 development-charge revenue about $40 million short \"as groundbreaking on new builds plummets.\" When approvals lead the country and shovels lag anyway, the binding constraint is financing, labour and demand, none of which a faster counter fixes.",
+          "source": {
+            "label": "CTV News (May 30, 2026)",
+            "url": "https://www.ctvnews.ca/london/article/london-faces-budget-bind-as-2025-development-charges-fell-well-short-of-expectation/"
+          }
+        },
+        {
+          "text": "Approvals are not starts anywhere: in the Toronto-Hamilton area, 28 active condo projects totalling 7,243 units were cancelled in 2025 alone, and every one of them had its approvals.",
+          "source": {
+            "label": "Urbanation (Jan. 2026)",
+            "url": "https://www.urbanation.ca/news/new-condo-sales-fall-4th-year-lowest-1991"
+          }
+        },
+        {
+          "text": "The national version of the same gap: 138,842 units sat with approved building permits but no construction start as of May 2026, on CMHC's own count.",
+          "source": {
+            "label": "CMHC starts data release (June 2026) — primary",
+            "url": "https://www.cmhc-schl.gc.ca/media-newsroom/news-releases/2026/housing-starts-construction-data-may-2026"
+          }
+        },
+        {
+          "text": "Every discretionary stage removed is public input removed. London's own station-area and neighbourhood fights show residents use those stages, and they are the only formal ones residents get."
+        }
+      ],
+      "costElsewhere": [
+        {
+          "text": "London is the test case. The measured improvement, 10.1 months down to 4.6, has already happened, and the benchmarking study crediting it is industry-funded, a label its ranking carries on this page too.",
+          "source": {
+            "label": "city summary of CHBA benchmarking",
+            "url": "https://london.ca/newsroom/london-ranks-third-national-benchmarking-study"
+          }
+        }
+      ],
+      "londonScale": {
+        "text": "Halving today's 4.6 months saves about ten weeks, on builds like Legacy Village's first tower, which its developer says will take four or five years. Real but marginal. A candidate promising to cut red tape should name the specific stage they would remove, because the benchmark says London already cut the famous ones.",
+        "derivable": true,
+        "source": {
+          "label": "CBC (Nov. 2025)",
+          "url": "https://www.cbc.ca/news/canada/london/legacy-village-groundbreaking-9.6968107"
+        }
+      },
+      "whoDecides": {
+        "jurisdiction": "city",
+        "note": "The process is council's own, inside provincial Planning Act timelines."
+      }
+    },
+    {
+      "name": "Inclusionary zoning, the Ontario version",
+      "whatItIs": "Inclusionary zoning (IZ) requires a share of below-market units inside new private developments. In Ontario it is legal only within provincially approved major transit station areas, and the province caps how much cities can require and for how long.",
+      "evidenceFor": [
+        {
+          "text": "Mixed-income units with no direct capital outlay from the city, delivered by the same projects the market builds anyway. And London now has provincially approved station-area heights as of July 2025, so the geography IZ needs exists on paper.",
+          "source": {
+            "label": "city release (July 2025)",
+            "url": "https://london.ca/newsroom/province-approves-official-plan-amendment-supporting-more-homes-london"
+          }
+        },
+        {
+          "text": "The longest-running program shows the mixed-income payoff: in Montgomery County, Maryland, children from subsidized IZ units assigned to low-poverty schools narrowed the achievement gap by half in math and a third in reading over five to seven years. Carried here through an advocacy group's summary of the underlying RAND study, with that label.",
+          "source": {
+            "label": "NLIHC summary of the Schwartz/RAND study (advocacy source)",
+            "url": "https://nlihc.org/resource/housing-policy-school-policy-case-montgomery-county-md"
+          }
+        },
+        {
+          "text": "Advocates say the tool fails only where it is not allowed to bind: Ontario's Human Rights Commission opposed the provincial pause as risking \"worsening systemic discrimination,\" and had previously recommended a 10% requirement to align with most other North American IZ policies.",
+          "source": {
+            "label": "OHRC submission — primary",
+            "url": "https://www.ohrc.on.ca/en/ohrc-submission-proposed-amendment-ontario-regulation-232-18-inclusionary-zoning-pause"
+          }
+        }
+      ],
+      "evidenceAgainst": [
+        {
+          "text": "It may not even be available in London yet. The station-area boundaries were adopted in December 2020 and sent to the ministry, and no verified confirmation exists that the minister has approved them for IZ purposes. Until that is resolved, \"London could adopt inclusionary zoning\" is not a claim this page will make."
+        },
+        {
+          "text": "The provincial caps make the yield small by design, and they are now primary-sourced: O. Reg. 54/25, finalized May 12, 2025, caps what a city can require at 5% of units (or of floor area) for a maximum 25-year affordability period, only in approved station areas. The province has since gone further, pausing IZ in Toronto, Mississauga and Kitchener entirely. O. Reg. 15/26 exempts applications made before July 1, 2027. The economics critique is standard: a set-aside works like a tax on the marginal project, and set too high, the project does not happen and the yield is zero.",
+          "source": {
+            "label": "Environmental Registry of Ontario, decision notice 019-6173 — primary",
+            "url": "https://ero.ontario.ca/notice/019-6173"
+          }
+        },
+        {
+          "text": "The one Ontario city that adopted IZ has zero units to show for it: Toronto adopted its policy in November 2021, and it sat inert waiting on provincial station-area approvals, was then capped, and is now paused to mid-2027. The delay was provincial regulation and approval-withholding, not a tribunal appeal. A pro-IZ critic's arithmetic makes the cap complaint concrete: \"When a development has 200 units and only 10 of them are affordable, we are not solving an affordability problem.\"",
+          "source": {
+            "label": "Spacing (Apr. 2026, pro-IZ lean); status per City of Toronto's IZ page",
+            "url": "https://spacing.ca/toronto/2026/04/02/more-housing-near-transit-wont-solve-torontos-affordability-crisis/"
+          }
+        },
+        {
+          "text": "The peer-reviewed record cuts against hot-market mandates: a study across Boston and San Francisco suburbs found IZ \"contributed to increased housing prices and lower rates of production\" in hot markets, and no significant effect on development in the Bay Area sample.",
+          "source": {
+            "label": "Schuetz, Meltzer & Been, Urban Studies (2011, peer-reviewed)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/21275196/"
+          }
+        },
+        {
+          "text": "A Baltimore-Washington study from the Mercatus Center (libertarian lean, labelled as such) associated mandatory IZ with house prices rising about 1% a year where it was in place, though not with a measurable drop in construction there. The balanced read: effects are conditional on market heat and stringency, and a 5% cap makes both the burden and the yield small, the province's rationale and the critics' complaint at once.",
+          "source": {
+            "label": "Mercatus Center working paper (libertarian lean)",
+            "url": "https://www.mercatus.org/research/working-papers/inclusionary-zoning-and-housing-market-outcomes"
+          }
+        }
+      ],
+      "costElsewhere": [
+        {
+          "text": "Toronto is the entire Ontario delivery record: adopted November 2021, zero units produced, paused to July 1, 2027. Delivery elsewhere is real but modest, and it is measured in decades, not terms of council. Montgomery County's program dates to 1974.",
+          "source": {
+            "label": "City of Toronto inclusionary-zoning policy page — primary",
+            "url": "https://www.toronto.ca/city-government/planning-development/planning-studies-initiatives/inclusionary-zoning-policy/"
+          }
+        }
+      ],
+      "londonScale": {
+        "text": "Not derivable. A single-digit percentage of an unpublished station-area pipeline is an unknown times an unknown. Any candidate saying \"inclusionary zoning\" owes voters three specifics: the geography (which station areas), the percentage, and the legal status of the tool itself in London.",
+        "derivable": false
+      },
+      "whoDecides": {
+        "jurisdiction": "shared-province",
+        "note": "The province decides whether IZ is available at all and caps what it can require; council can only adopt a policy inside those caps."
+      }
+    },
+    {
+      "name": "Discount development charges, and say who backfills",
+      "whatItIs": "Cut the DC, the $22,364-to-$50,564 per-unit charge on new construction, for defined classes: affordable units, non-profits, purpose-built rental, first-time buyers. The revenue hole lands on reserves or the tax levy unless someone else backfills.",
+      "evidenceFor": [
+        {
+          "text": "The province already exempts affordable and non-profit units by statute, and, decisive for London's books, confirmed in 2025 that it will cover municipalities' losses from those statutory exemptions, erasing a roughly $10-million hole in London's 2026 budget.",
+          "source": {
+            "label": "CBC (2025)",
+            "url": "https://www.cbc.ca/news/canada/london/london-won-t-be-on-the-tab-for-millions-of-dollars-in-developer-fee-exemptions-mayor-1.7558525"
+          }
+        },
+        {
+          "text": "That Bill 23 exemption has been in force since June 1, 2024.",
+          "source": {
+            "label": "AMCTO, the municipal administrators' association",
+            "url": "https://www.amcto.com/network-community/blog/reminder-affordable-residential-units-exempt-development-charges-force-june"
+          }
+        },
+        {
+          "text": "The fine print matters: the province defines an \"affordable\" unit as the lesser of an income-based threshold and a market-based one: for ownership, no more than 90% of the local average purchase price for the unit type; for rental, no more than the local average market rent. The definitional bulletin is primary.",
+          "source": {
+            "label": "Ontario's Affordable Residential Units bulletin — primary",
+            "url": "https://data.ontario.ca/dataset/affordable-residential-units-for-the-purposes-of-the-development-charges-act-1997-bulletin"
+          }
+        },
+        {
+          "text": "Demand for the tool is proven at scale: Toronto's purpose-built rental incentives stream (indefinite deferral of development charges plus a property-tax break) approved 7,156 net new rental homes in its first phase and drew 75 applications proposing more than 32,600 homes. Oversubscribed, on the city's own release.",
+          "source": {
+            "label": "City of Toronto release — primary",
+            "url": "https://www.toronto.ca/news/city-of-toronto-unlocks-more-than-7000-net-new-rental-homes-through-purpose-built-rental-housing-incentives-stream/"
+          }
+        },
+        {
+          "text": "London already stacks its own incentives. The Affordable Housing Community Improvement Plan's \"Dollars to Doors\" program pays up to $45,000 per affordable rental unit, with rents capped at 80% of average market rent for 25 years.",
+          "source": {
+            "label": "london.ca — affordable housing development programs",
+            "url": "https://london.ca/business-development/affordable-housing-development-programs"
+          }
+        },
+        {
+          "text": "The newest layer: the Home Ownership Incentive Program (Mayoral Direction 2026-001, February 2026) rebates buyers 60% of the DCs paid on new homes priced up to $630,646, with the builder funding the other 40%. Budget: $5 million, about 260 units.",
+          "source": {
+            "label": "city staff report (Feb. 2026)",
+            "url": "https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=121477"
+          }
+        }
+      ],
+      "evidenceAgainst": [
+        {
+          "text": "Who actually pockets a DC cut is unresolved. The economist's caution: DC cuts reach buyers \"through supply… not because builders are benevolent.\" In tight markets charges largely pass to buyers; in soft markets they sink into land values; no source settles it for London. The buyer-rebate design of London's own new program, 60% paid straight to the buyer, is itself an admission that pass-through is not automatic.",
+          "source": {
+            "label": "BNN Bloomberg",
+            "url": "https://www.bnnbloomberg.ca/federal-election-2025/2025/04/10/conservatives-want-cities-to-cut-development-charges-to-drop-housing-costs/"
+          }
+        },
+        {
+          "text": "The revenue side is already bleeding: DC revenue came in about $40 million short in 2025, before any new discount.",
+          "source": {
+            "label": "CTV News (May 30, 2026)",
+            "url": "https://www.ctvnews.ca/london/article/london-faces-budget-bind-as-2025-development-charges-fell-well-short-of-expectation/"
+          }
+        },
+        {
+          "text": "Every non-backfilled dollar moves to exactly the payers the Taxes File maps: the tax levy or the growth-capital plan. The municipalities' own province-wide estimate of the Bill 23 hole: $5.1 billion over nine years, meaning \"significant increases to property taxes or cuts to existing services.\" That number comes from AMO, the municipal lobby, an interested party, labelled as one.",
+          "source": {
+            "label": "Global News, reporting AMO's estimate (AMO is an interested party)",
+            "url": "https://globalnews.ca/news/9286722/ontario-housing-amo/"
+          }
+        }
+      ],
+      "costElsewhere": [
+        {
+          "text": "The costed record of a DC cut imposed from above: when the province cut DCs by statute in 2022, London's estimate of the hole ran as high as $97 million over five years, before the province ultimately agreed to cover the statutory exemptions.",
+          "source": {
+            "label": "CBC (2025)",
+            "url": "https://www.cbc.ca/news/canada/london/london-won-t-be-on-the-tab-for-millions-of-dollars-in-developer-fee-exemptions-mayor-1.7558525"
+          }
+        }
+      ],
+      "londonScale": {
+        "text": "London's own program prices one notch: $5 million for about 260 units is roughly $19,200 a unit, about 60% of a mid-rise apartment's DC, by design. Scaling up: every 1,000 single-detached-equivalents at a 50% discount is about $25 million of forgone revenue, nearly three points on the tax levy if the levy backfills (the Taxes File's ruler: one point is about $9 million a year).",
+        "derivable": true,
+        "source": {
+          "label": "city staff report (Feb. 2026)",
+          "url": "https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=121477"
+        }
+      },
+      "whoDecides": {
+        "jurisdiction": "shared-province",
+        "note": "Tilted provincial: the statutory exemptions and their reimbursement are Queen's Park's, and the province has rewritten the DC rules repeatedly. The incentive programs are council's own money."
+      }
+    },
+    {
+      "name": "Expand the growth boundary, or hold it",
+      "whatItIs": "The build-out-versus-build-up decision, now crystallized in Official Plan Amendment 166, roughly 1,670 hectares of expansion sitting on the minister's desk. Council adopted it in December 2025; the province decides it; the next council inherits the servicing bill either way.",
+      "evidenceFor": [
+        {
+          "text": "For expanding: demand for land inside the line is documented. 96 property owners made submissions asking in, and the London Home Builders' Association's position is on the record: \"We want to ensure that as the growth continues to come to our community that we're ready for it.\" An interested party, labelled as one.",
+          "source": {
+            "label": "CBC (June 23, 2025)",
+            "url": "https://www.cbc.ca/news/canada/london/as-london-moves-to-open-land-for-development-landowners-want-in-1.7566877"
+          }
+        },
+        {
+          "text": "The case against holding is infill's own record: if demand returns and infill keeps running at half its target, 20.8% achieved against 45%, a hard boundary meets the housing shortage at the land market. The city's land-needs study puts hectare numbers on 25 to 30 years of growth, but those figures verified only by search this session and sit in the appendix.",
+          "source": {
+            "label": "CTV News (Feb. 2023)",
+            "url": "https://www.ctvnews.ca/london/article/london-plan-preaches-housing-intensification-but-city-hall-missed-2022-target-by-half"
+          }
+        },
+        {
+          "text": "Where a boundary truly binds, the price evidence is dramatic: New Zealand's Productivity Commission found land just inside Auckland's urban limit priced at nine to ten times land just outside it, \"a binding constraint on land supply.\"",
+          "source": {
+            "label": "NZ Productivity Commission research paper",
+            "url": "https://www.treasury.govt.nz/sites/default/files/2024-05/pc-rp-the-effect-of-aucklands-metropolitan-urban-limit-on-land-prices.pdf"
+          }
+        },
+        {
+          "text": "Ontario's Housing Affordability Task Force is quoted by both camps, so read it whole: \"But a shortage of land isn't the cause of the problem. Land is available, both inside the existing built-up areas and on undeveloped land outside greenbelts. We need to make better use of land.\" It denies raw land scarcity, counts greenfield beyond the built boundary as available, and pivots to zoning as the main fix. Each side waves the half it likes.",
+          "source": {
+            "label": "Ontario Housing Affordability Task Force report (2022), p. 10 — primary",
+            "url": "https://files.ontario.ca/mmah-housing-affordability-task-force-report-en-2022-02-07-v2.pdf"
+          }
+        }
+      ],
+      "evidenceAgainst": [
+        {
+          "text": "For holding: the servicing arithmetic is the city's own. The growth-management plan assigns $245 million to growth infrastructure to 2033, and wastewater servicing was the stated reason lands south of the 401 were left out of the expansion, with a sitting councillor's cost objection on the record.",
+          "source": {
+            "label": "2026 GMIS Update (June 23, 2025)",
+            "url": "https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=118763"
+          }
+        },
+        {
+          "text": "The strongest Canadian cost number: Ottawa's city-commissioned analysis found new low-density greenfield homes cost that city a net $465 per person per year beyond the taxes and fees they generate, while high-density infill produces a net surplus of $606 per person per year. Single-city, methodology contested by the development industry; treat as indicative. No London-specific equivalent has been published.",
+          "source": {
+            "label": "CBC Ottawa",
+            "url": "https://www.cbc.ca/news/canada/ottawa/urban-expansion-costs-menard-memo-1.6193429"
+          }
+        },
+        {
+          "text": "The other Canadian fiscal numbers point the same way. Halifax's consultants put the sprawl bill at up to $3 billion over 18 years unless the region hit 50% infill.",
+          "source": {
+            "label": "Stantec via CBC Nova Scotia",
+            "url": "https://www.cbc.ca/news/canada/nova-scotia/hrm-sprawl-could-cost-extra-3b-for-municipal-services-1.1323130"
+          }
+        },
+        {
+          "text": "Calgary's own staff priced 11 proposed edge communities at $23 million in added annual costs. A much larger \"$33-billion\" Calgary figure circulates; it could not be traced to a source and is not used here.",
+          "source": {
+            "label": "CBC Calgary",
+            "url": "https://www.cbc.ca/news/canada/calgary/calgary-new-communities-1.5768867"
+          }
+        },
+        {
+          "text": "And the boundary-premium evidence has its own rebuttal: Auckland Council's economists put the premium at \"at most 5.2%\" once infrastructure costs are counted (\"Ten times a small number is immaterial\"), though they are the boundary's administrators, an institutional interest noted here.",
+          "source": {
+            "label": "Martin & Norman, Auckland Council economists (institutional interest noted)",
+            "url": "https://knowledgeauckland.org.nz/media/1575/does-the-rub-impose-a-price-premium-on-land-inside-it-martin-s-norman-d-feb-2020.pdf"
+          }
+        },
+        {
+          "text": "Portland research found no relationship between its growth boundary and housing prices in the years when surplus land inside meant the line did not bind. The synthesis both sides should accept: boundaries raise prices when, and only when, they bind. For London the critique bites only if infill is genuinely too slow relative to demand.",
+          "source": {
+            "label": "Alkadi, Portland State University dissertation",
+            "url": "https://pdxscholar.library.pdx.edu/open_access_etds/1345/"
+          }
+        }
+      ],
+      "costElsewhere": [
+        {
+          "text": "London is the live experiment: expansion adopted December 2025, ministerial decision pending, servicing sequenced through the growth-management plan. Whatever the minister decides, the next council owns the consequences.",
+          "source": {
+            "label": "Environmental Registry of Ontario, OPA 166 notice",
+            "url": "https://ero.ontario.ca/notice/025-1455"
+          }
+        }
+      ],
+      "londonScale": {
+        "text": "Partially derivable at best, so this page marks it not derivable. The DC schedule already prices the growth pattern (roads are $25,150 of the $50,564 greenfield single-detached charge) and the growth plan caps near-term spending at $245 million. What no city document provides is an Ottawa-style net cost or benefit per hectare for the OPA 166 lands. That missing number is exactly what candidates should be asked for.",
+        "derivable": false,
+        "source": {
+          "label": "2026 DC brochure (PDF)",
+          "url": "https://london.ca/sites/default/files/2025-11/2026%20Development%20Charges%20-%20Final%20for%20website%2011-20-2025.pdf"
+        }
+      },
+      "whoDecides": {
+        "jurisdiction": "shared-province",
+        "note": "City adopts; province decides. OPA 166's fate is literally the minister's, and the next council inherits whichever answer, plus the servicing bill."
+      }
+    },
+    {
+      "name": "Make the tenant bylaw mean something",
+      "whatItIs": "London already has a renoviction licence on the books. This option is enforcement: staff it, prosecute under it, and extend it to cover the demolition-and-conversion cases it currently misses.",
+      "evidenceFor": [
+        {
+          "text": "The loophole is documented in a named live case: a Nelson Street landlord filed a demolition-based notice after an N-13, and a council motion directing staff to report on closing the gap has been moving since November 2025.",
+          "source": {
+            "label": "CBC (Nov. 29, 2025)",
+            "url": "https://www.cbc.ca/news/canada/london/renoviction-demoviction-tenants-ferreira-9.6995691"
+          }
+        },
+        {
+          "text": "London's bylaw lacks the temporary-accommodation teeth Hamilton's and Toronto's have, because the referral to add them failed in 2024. And the enforcement-capacity question was built in from the start: the 2024 motion itself directed a budget update \"reflecting staffing needs.\"",
+          "source": {
+            "label": "council minutes, Sept. 24, 2024",
+            "url": "https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=112076"
+          }
+        },
+        {
+          "text": "The scale of the underlying pressure has an advocacy-sourced measure, carried with that label: ACORN's count of Landlord and Tenant Board filings puts London fourth in Ontario for own-use (N12) filings, 858 from 2017 to 2021, and fifth for renoviction (N13) filings, 153, with ACORN's own caveat that filings are \"a small fraction of the number of eviction notices being served.\"",
+          "source": {
+            "label": "CBC London, reporting ACORN's figures (advocacy-sourced)",
+            "url": "https://www.cbc.ca/news/canada/london/london-renovictions-acorn-report-1.7128539"
+          }
+        }
+      ],
+      "evidenceAgainst": [
+        {
+          "text": "Nobody knows if London's bylaw works yet: no application, licence or charge counts are published for London, and the 12-month evaluation council ordered is the evidence. It lands mid-campaign. Hamilton, the first mover, now has a published year one: N13 notices dropped from 119 in 2024 to 23 in 2025, against just seven licence applications and one licence issued. The councillor who championed it calls that \"working exactly as intended\"; critics answer that complaint-driven enforcement puts too much responsibility on tenants. And the honest caution: an N13 collapse could mean deterred bad-faith renovictions or chilled legitimate renovations, and the data cannot yet tell those apart.",
+          "source": {
+            "label": "CBC Hamilton (Mar. 2026)",
+            "url": "https://www.cbc.ca/news/canada/hamilton/renoviction-update-9.7142116"
+          }
+        },
+        {
+          "text": "The landlord association's counter-case is on the record: the bylaw is \"a balanced approach\" and \"further tightening may create unnecessary barriers for responsible landlords.\" An interested party, labelled as one. And the ceiling is provincial: eviction law, compensation rules and the Landlord and Tenant Board all live in the Residential Tenancies Act. A city licence can add friction and fines; it cannot rewrite tenancy law.",
+          "source": {
+            "label": "CBC (Nov. 29, 2025)",
+            "url": "https://www.cbc.ca/news/canada/london/renoviction-demoviction-tenants-ferreira-9.6995691"
+          }
+        },
+        {
+          "text": "How high that provincial ceiling sits is measurable: the Landlord and Tenant Board's backlog was cut from 53,057 to 41,465 applications over its last reported year, progress, and still a queue no city bylaw can clear.",
+          "source": {
+            "label": "Tribunal Watch Ontario (watchdog)",
+            "url": "https://tribunalwatch.ca/2025/the-landlord-and-tenant-board-annual-report-progress-but-still-a-long-way-to-go/"
+          }
+        }
+      ],
+      "costElsewhere": [
+        {
+          "text": "Hamilton's first year is the published Ontario track record: N13s down from 119 to 23, seven applications, one licence issued. No court challenge against Hamilton's bylaw had been filed as of mid-2026.",
+          "source": {
+            "label": "CBC Hamilton (Mar. 2026)",
+            "url": "https://www.cbc.ca/news/canada/hamilton/renoviction-update-9.7142116"
+          }
+        },
+        {
+          "text": "A caution against false credit: the $100,000 fine a Hamilton landlord drew in May 2025 was a provincial prosecution under the Residential Tenancies Act, not a charge under the city's bylaw.",
+          "source": {
+            "label": "CBC Hamilton (May 2025)",
+            "url": "https://www.cbc.ca/news/canada/hamilton/landlord-charge-fine-1.7544931"
+          }
+        },
+        {
+          "text": "Toronto's version came into force July 31, 2025: licence within seven days of an N13, temporary housing or rent-gap compensation, a public registry. Its early results are not yet published.",
+          "source": {
+            "label": "City of Toronto release — primary",
+            "url": "https://www.toronto.ca/news/city-of-toronto-set-to-roll-out-new-renovictions-bylaw/"
+          }
+        }
+      ],
+      "londonScale": {
+        "text": "Not derivable. The staffing cost of the licence program was ordered into a budget update whose figure has not been located, and no enforcement counts exist to project from. The checkable ask: commit to a position after the 12-month evaluation publishes its numbers, and name the enforcement staffing you would fund, in dollars.",
+        "derivable": false
+      },
+      "whoDecides": {
+        "jurisdiction": "city",
+        "note": "Bylaw scope, staffing and prosecution are council's. Everything underneath, eviction law, the LTB, compensation, belongs to the province."
+      }
+    },
+    {
+      "name": "Rent control: what the city cannot do",
+      "whatItIs": "Not an option. A boundary. Rent regulation in Ontario is provincial law under the Residential Tenancies Act: the province sets the annual guideline, units first occupied after November 15, 2018 are exempt from the guideline entirely, and rents reset without limit between tenancies, vacancy decontrol. No Ontario council can impose rent control, cap rent increases, or regulate rents between tenancies.",
+      "evidenceFor": [
+        {
+          "text": "The demand behind the promise is real, on this page's own verified split: the average occupied two-bedroom is $1,645, the advertised two-bedroom is $2,180 (Zumper, a listings platform), and the distance between those numbers is what a move now costs. Rising vacancy softens asking rents at the top of the market before it reaches anyone's existing lease.",
+          "source": {
+            "label": "CMHC Rental Market Survey data tables (2025) — primary",
+            "url": "https://www03.cmhc-schl.gc.ca/hmip-pimh/en/TableMapChart/Table?TableId=2.1.31.2&GeographyId=35&GeographyTypeId=2&DisplayAs=Table&GeograghyName=Ontario"
+          }
+        },
+        {
+          "text": "There is an honest municipal version: an advocacy resolution asking the province to act. Legitimate, and this site treats it as what it is: a posture, not a power."
+        }
+      ],
+      "evidenceAgainst": [
+        {
+          "text": "The boundary is now citable to the province's own page: the 2026 rent-increase guideline is 2.1%, the law caps any year's guideline at 2.5%, and the guideline \"does not apply to\" units first occupied after November 15, 2018, with rents resetting freely between tenancies. All of it provincial, none of it municipal.",
+          "source": {
+            "label": "Ontario.ca, residential rent increases — primary",
+            "url": "https://www.ontario.ca/page/residential-rent-increases"
+          }
+        },
+        {
+          "text": "Every election produces \"I'll fight for rent control\" promises. A candidate offering one is describing a lobbying position, not a municipal power, and any candidate who says council can cap rents has failed the jurisdiction test this site exists to apply."
+        },
+        {
+          "text": "The evidence debate on rent control itself is real, and one landmark peer-reviewed study carries both sides at once: San Francisco rent control made covered tenants nearly 20% more likely to stay in their homes, with \"large benefits to covered tenants,\" and landlords cut their supply of rental housing by 15%, which the authors say \"likely drove up market rents in the long run,\" a 5.1% citywide increase. Protection for sitting tenants and pressure on everyone else, from the same policy. It is also not on London's ballot. What is: the tenant-enforcement levers above and the supply levers across the rest of this page.",
+          "source": {
+            "label": "Diamond, McQuade & Qian, American Economic Review (2019, peer-reviewed)",
+            "url": "https://www.aeaweb.org/articles?id=10.1257%2Faer.20181289"
+          }
+        }
+      ],
+      "costElsewhere": [
+        {
+          "text": "Not applicable. There is no municipal version of this policy to cost, anywhere in Ontario."
+        }
+      ],
+      "londonScale": {
+        "text": "Nothing to derive, because there is no city lever. The useful test is the last question below: name something inside council's actual powers, with a budget line.",
+        "derivable": false
+      },
+      "whoDecides": {
+        "jurisdiction": "province",
+        "note": "Full stop. Council's only moves are advocacy resolutions and the municipal levers listed elsewhere on this page."
+      }
+    }
+  ],
+  "interfaceNote": {
+    "title": "Figures that will move before October 26",
+    "body": [
+      {
+        "text": "This file was researched July 5, 2026. These are the numbers known to be in motion, listed so a reader in October can check what changed."
+      },
+      {
+        "text": "Whether London applied to the federal-provincial DC-reduction program, and on what terms. Council debated the application June 17, 2026; whatever it decided rewrites the development-charge math above, and it is the first thing to resolve."
+      },
+      {
+        "text": "The minister's decision on OPA 166 could land any time, and flips the boundary question from pending to decided, either way."
+      },
+      {
+        "text": "The renoviction bylaw's 12-month effectiveness evaluation, ordered September 2024 with the bylaw in force March 2025, is due at committee in roughly the campaign window. It will carry the first real enforcement numbers. The separate staff report on closing the demoviction loophole, directed November 2025, has no confirmed timing."
+      },
+      {
+        "text": "The HAF commitment window closes in 2026: a reconciliation of units against the 2,371-unit commitment, and any clawback, may publish before the vote. The spend-by date for HAF-funded servicing is September 2027."
+      },
+      {
+        "text": "CMHC surveys the rental market each October and publishes after the election, so the 2025 report (4% vacancy) stays the current source on election day. Starts data publishes monthly; the pledge scoreboard above should be re-checked at the ballot box, along with whether London's 2025 starts earned a third-year Building Faster Fund payment."
+      },
+      {
+        "text": "Longer-cycle markers: consultations on the 2028 DC background study run through 2026 and 2027, and Legacy Village's first-tower progress is the visible test of the marquee-infill story."
+      }
+    ]
+  },
+  "askYourCandidates": [
+    "Council can't cap or freeze anyone's rent; that power sits with the province. When a tenant at your door asks you to hold their rent down, what will you tell them you can actually do from a council seat?",
+    "London can keep growing outward onto new land or build up inside the city we already have. Which do you pick, and who pays to run the water and sewer pipes out to wherever you choose?",
+    "The city approves far more homes than actually get built. Which single number will you put in front of voters every year to show real progress, and what result would count as falling behind?",
+    "The city spends millions helping people buy homes that still cost well over half a million dollars. Would you keep funding buyers at that level, or move the money into rentals people can actually afford, and why?",
+    "London already has some of the fastest development approvals in the country, and building still lagged behind. If your answer is to cut red tape, name the actual step you'd remove, and say why financing or labour isn't the real holdup.",
+    "The city aimed to reach its 3,000 affordable-unit target by this year, but counts most as planned rather than built and lived in. When will they actually be finished and occupied, and which count will you report?"
+  ],
+  "notSourced": [
+    "The \"roughly flat through 2026\" resale-price trend. Only the May 2026 level ($662,292 average) is verified; the verified February 2026 average was $622,414, which reads as a dip and a rebound, not flat, so the trend claim stays off this page.",
+    "Full-year 2023 and 2025 starts on the province's own City-of-London pledge count: 1,260 is a partial-2023 provincial figure, 2025's 5,462 counts building permits, and whether 2025 earned a third Building Faster Fund payment is unannounced. StatCan's full-year series above runs on a different geography and cannot stand in for the province's scoreboard.",
+    "The rental turnover gap (what a unit re-rents for when a sitting tenant leaves versus the rent they paid) from CMHC's own tables.",
+    "The achieved intensification rate for any year after 2022: not published anywhere findable.",
+    "A count of fourplexes actually built under the 2023 four-unit change: never published.",
+    "The HAF reconciliation: units delivered against the 2,371-unit commitment, instalments received, and whether any federal money has been withheld.",
+    "Whether London applied to the DC Reduction Program before its June 2026 deadline, and the program's exact mechanics (the 30–50% cut requirement, the deadline terms) from a loading provincial page, the biggest open fact in this file.",
+    "Bill 23's three-units-as-of-right provincial floor and Bill 185's repeal of the application-fee refund regime, corroborated only through search this session, so neither appears above as a sourced claim.",
+    "Ministerial approval status of London's transit-station-area boundaries (OPA 30) for inclusionary-zoning purposes: unresolved, so this page does not claim IZ is available in London.",
+    "The Land Needs Assessment's ~1,130-hectare (25-year) and ~1,476-hectare (30-year) figures from the PDF's own text: the document loads; the figures were corroborated only by search.",
+    "The RURL program's staffing cost (ordered into a budget update whose figure was not located) and any London enforcement counts: the \"7 applications\" figure that circulates belongs to Hamilton's verified first year, not to London.",
+    "An Ontario farmland-loss figure from anything other than advocacy sources.",
+    "A London-specific fiscal-impact-by-growth-form study: Ottawa's city-commissioned analysis is the only costed Canadian benchmark verified, and it is single-city and contested."
+  ]
+}

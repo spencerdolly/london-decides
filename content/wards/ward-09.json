@@ -1,0 +1,326 @@
+{
+  "number": 9,
+  "title": "Ward 9",
+  "region": "Southwest London: Byron · Lambeth · Talbot Village · Bostwick · River Bend",
+  "seatStatus": "incumbent",
+  "researchedDate": "July 2, 2026 · updated July 3, 2026",
+  "glance": "Incumbent Anna Hopkins, on council since 2014 and by one account London's longest-serving sitting councillor, is seeking a fourth term against three challengers, none of whom has held elected office. The race is about growth in the city's fastest-growing quadrant: how much, how dense, and whether roads, schools, and sewers can keep up. The boundary redraw appears to leave the ward's footprint largely intact, with all of Lambeth staying inside it.",
+  "issues": [
+    {
+      "jurisdiction": "city",
+      "title": "Colonel Talbot Road upgrade wrapping up mid-campaign",
+      "situation": "The Colonel Talbot rebuild is finishing right in the middle of the campaign, so lingering deficiencies or delays are a live local issue. The city has been converting the two-lane rural road with ditches and gravel shoulders into a two-lane urban complete street connecting Talbot Village and Lambeth, with new sidewalks, multi-use pathways, and boulevard bike paths.",
+      "honestNumbers": {
+        "text": "Construction ran through 2024–2025; surface asphalt, restoration, and deficiency clean-up are scheduled for summer 2026.",
+        "source": {
+          "label": "City of London – Colonel Talbot Road Upgrade",
+          "url": "https://london.ca/newsroom/public-service-announcement/upcoming-road-closure-colonel-talbot-road-upgrade-multi-year"
+        }
+      },
+      "ask": "After Colonel Talbot Road wraps up this summer, which corridor should be next?"
+    },
+    {
+      "jurisdiction": "city",
+      "title": "How fast should the southwest grow?",
+      "situation": "Lambeth, Talbot Village, and the surrounding southwest are the centre of London's fastest-growing quadrant; one planning summary describes the area as \"all about development in the next 10 to 15 years.\" The rulebook is the Southwest Area Secondary Plan, which the city has been reviewing to decide whether to update it or fold it directly into The London Plan.",
+      "honestNumbers": {
+        "text": "The Southwest Area Secondary Plan was approved by the Ontario Municipal Board in 2014 and is divided into 13 neighbourhoods, including the Bostwick and North Lambeth residential neighbourhoods.",
+        "source": {
+          "label": "Get Involved London – SWAP Detailed Review",
+          "url": "https://getinvolved.london.ca/swap-review"
+        }
+      },
+      "ask": "Should the Southwest Area Secondary Plan be updated on its own or folded into The London Plan?"
+    },
+    {
+      "jurisdiction": "city",
+      "title": "Lambeth's sewage plant can't keep up",
+      "situation": "How much new housing Lambeth can take is partly a plumbing question. The local sewage plant (the Southland Water Treatment Plant, London's smallest, built in 2003 and developer-owned to service the Talbot Village subdivision) runs well below its rated capacity because it is highly susceptible to wet-weather flows and sediment loading. That gap limits how much new Lambeth-area housing can be serviced without further infrastructure investment.",
+      "honestNumbers": {
+        "text": "The Southland Water Treatment Plant has a rated capacity of 564 m³/day but an actual operational capacity closer to 300 m³/day.",
+        "source": {
+          "label": "City of London – Southwest Area Sanitary Servicing Master Plan appendix",
+          "url": "https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=12054"
+        }
+      },
+      "ask": "What sewer and servicing investment would you require before approving more Lambeth-area housing?"
+    },
+    {
+      "jurisdiction": "shared-province",
+      "title": "The big three: homelessness, safety, roads",
+      "situation": "Homelessness, drugs, and roads topped voter concerns citywide in London polling ahead of the 2026 election. Ward 9's version of \"roads\" is the Colonel Talbot and Southdale construction, and affordability here plays out through new-subdivision servicing and pace-of-development questions rather than downtown-style disputes.",
+      "honestNumbers": {
+        "text": "A CBC London reader survey ahead of the 2026 election ranked homelessness, drugs, and roads as top voter concerns citywide.",
+        "source": {
+          "label": "CBC News – top election issues survey",
+          "url": "https://www.cbc.ca/news/canada/london/voters-in-london-ont-zero-in-on-homelessness-drugs-roads-as-top-election-issues-survey-9.7188378"
+        }
+      },
+      "ask": "On homelessness, drugs, or roads, name one thing you'd vote for that would actually reach Ward 9."
+    }
+  ],
+  "candidates": [
+    {
+      "slug": "tammy-abi-khalil",
+      "name": "Tammy Abi-Khalil",
+      "initials": "TA",
+      "bio": "Community advocate who has lived in Lambeth for nine years, with a background in caregiving work, the family restoration business, and federal campaign volunteer coordination; first-time municipal candidate.",
+      "specificity": { "kind": "counted", "concrete": 0, "aspirational": 6 },
+      "platform": [
+        {
+          "text": "Responsible growth: balance housing expansion against adequate roads, schools, parks, and services",
+          "kind": "aspirational",
+          "source": { "label": "campaign site", "url": "https://tammy4ward9.ca/" },
+          "note": "no dollar figures or specific mechanisms found"
+        },
+        {
+          "text": "Reasonable taxes: prioritize core services and demand better project management rather than cutting services outright",
+          "kind": "aspirational",
+          "source": { "label": "campaign site", "url": "https://tammy4ward9.ca/" }
+        },
+        {
+          "text": "Traffic and roads: address bottlenecks and dangerous intersections; ensure new growth pays for its own infrastructure",
+          "kind": "aspirational",
+          "source": { "label": "campaign site", "url": "https://tammy4ward9.ca/" }
+        },
+        {
+          "text": "Community safety: street safety, park maintenance, lighting, and responses to homelessness",
+          "kind": "aspirational",
+          "source": { "label": "campaign site", "url": "https://tammy4ward9.ca/" }
+        },
+        {
+          "text": "Reliable transit: develop convenient transit without burdening drivers",
+          "kind": "aspirational",
+          "source": { "label": "campaign site", "url": "https://tammy4ward9.ca/" }
+        },
+        {
+          "text": "Better city services: ensure Ward 9 gets its fair share of attention on roads, parks, and snow clearing",
+          "kind": "aspirational",
+          "source": { "label": "campaign site", "url": "https://tammy4ward9.ca/" }
+        }
+      ],
+      "questionnaire": { "kind": "not-sent" },
+      "links": [
+        { "label": "WEBSITE", "url": "https://tammy4ward9.ca/" },
+        { "label": "EMAIL", "url": "mailto:Contact@tammy4ward9.ca" }
+      ]
+    },
+    {
+      "slug": "anna-hopkins",
+      "name": "Anna Hopkins",
+      "initials": "AH",
+      "bio": "Ward 9's councillor since 2014, now seeking a fourth term; before council she worked as a legal secretary and came to politics through neighbourhood volunteering, including the Urban League's Save Reservoir Hill campaign.",
+      "recordChip": { "label": "Council record", "href": "/votes/", "member": "hopkins" },
+      "specificity": { "kind": "counted", "concrete": 0, "aspirational": 6 },
+      "platform": [
+        {
+          "text": "Active transportation: safe, accessible options for all road and pathway users, including cycling infrastructure and continuing the province's e-scooter pilot through November 2029",
+          "kind": "aspirational",
+          "source": { "label": "campaign site", "url": "https://www.annahopkins.ca/" }
+        },
+        {
+          "text": "Community safety: partnering with London Police Service on road and pathway safety education and enforcement",
+          "kind": "aspirational",
+          "source": { "label": "campaign site", "url": "https://www.annahopkins.ca/" }
+        },
+        {
+          "text": "Housing and homelessness: supports council's refreshed plan to improve housing stability and reduce homelessness",
+          "kind": "aspirational",
+          "source": { "label": "campaign site", "url": "https://www.annahopkins.ca/" }
+        },
+        {
+          "text": "Ongoing ward infrastructure projects",
+          "kind": "aspirational",
+          "source": { "label": "campaign site", "url": "https://www.annahopkins.ca/" }
+        },
+        {
+          "text": "Opposes expansion of London's Urban Growth Boundary, favouring proven best practices for affordable, appropriate housing within the current boundary",
+          "kind": "aspirational",
+          "note": "recorded in a thrivinglondon.ca housing-advocacy survey; the survey domain no longer resolves (DNS check, July 3, 2026), so this could not be re-verified"
+        },
+        {
+          "text": "Supports Bus Rapid Transit expansion with West and North legs, conditional on federal and provincial cost-sharing",
+          "kind": "aspirational",
+          "note": "recorded in a thrivinglondon.ca housing-advocacy survey; the survey domain no longer resolves (DNS check, July 3, 2026), so this could not be re-verified"
+        }
+      ],
+      "questionnaire": { "kind": "not-sent" },
+      "links": [
+        { "label": "WEBSITE", "url": "https://www.annahopkins.ca/" },
+        { "label": "EMAIL", "url": "mailto:ahopkins@london.ca" },
+        { "label": "PHONE (COUNCIL OFFICE)", "url": "tel:519-661-2489,4009" },
+        { "label": "PHONE (CAMPAIGN)", "url": "tel:226-927-0439" }
+      ]
+    },
+    {
+      "slug": "matt-millar",
+      "name": "Matt Millar",
+      "initials": "MM",
+      "bio": "Third-generation farmer and lifelong Lambeth resident who runs a small technology-support business; finished second to Anna Hopkins in the 2018 Ward 9 race and was the New Blue Party of Ontario's prospective candidate for Elgin–Middlesex–London ahead of the 2022 provincial election.",
+      "specificity": { "kind": "counted", "concrete": 3, "aspirational": 2 },
+      "platform": [
+        {
+          "text": "Taxpayer accountability: a proposed \"PACT\" (Pay Accountable to City Taxpayers) bylaw tying councillor, deputy mayor, budget chair, and mayoral pay directly to the property tax levy, citing council's November 4, 2025 vote (9–6) setting next-term base pay at $94,222, which his site characterizes as almost 40% above pay at the time of the vote",
+          "kind": "concrete",
+          "source": { "label": "PACT bylaw page", "url": "https://ward9.online/bylaw/" },
+          "note": "the pay raise is corroborated (base pay ~$67,420 → $94,222, roughly 35–40% depending on the measure, per differing reports); his companion property-tax claim is framed on his site as cumulative \"over this multi-year budget\". See caution"
+        },
+        {
+          "text": "Filed a written objection (June 3, 2026) to the redevelopment application for 3924, 4012 and 4050 Colonel Talbot Road (up to 100 units per hectare and six-storey apartment buildings) arguing it exceeds the Southwest Area Secondary Plan's four-storey standard for Lambeth and was filed without required transportation, servicing/stormwater, and school-capacity studies",
+          "kind": "concrete",
+          "source": { "label": "campaign article (June 3, 2026)", "url": "https://ward9.online/articles/3924-colonel-talbot/" },
+          "note": "his objection text is grounded in The London Plan and city documents; the application's status after the June 9, 2026 committee date was not tracked in this research"
+        },
+        {
+          "text": "Regulatory restraint: apply a stated four-part test to any new municipal regulation (prevents specific harm; costs justified; survives scrutiny; shrinks the overall regulatory footprint)",
+          "kind": "concrete",
+          "source": { "label": "campaign site", "url": "https://ward9.online/" }
+        },
+        {
+          "text": "Traffic and mobility: prioritize efficient through-flow on Wonderland, Wharncliffe, Commissioners, and Colonel Talbot",
+          "kind": "aspirational",
+          "source": { "label": "campaign site", "url": "https://ward9.online/" }
+        },
+        {
+          "text": "Public safety: align police resourcing with documented Ward 9 break-in patterns and push the Police Service Board to prioritize recurring hotspots",
+          "kind": "aspirational",
+          "source": { "label": "campaign site", "url": "https://ward9.online/" }
+        }
+      ],
+      "questionnaire": { "kind": "not-sent" },
+      "links": [
+        { "label": "WEBSITE", "url": "https://ward9.online/" }
+      ],
+      "cautions": [
+        {
+          "text": "His campaign's property-tax claim is framed on his site (re-checked July 3, 2026) as \"more than 25% over this multi-year budget\", a cumulative figure across the 2024–2027 budget, not a single-year increase. London's 2026 single-year increase was 3.4% (the Mayor proposed 3.6%; a committee amendment trimmed it to 3.4%, which stood, per CTV News, Nov. 26, 2025). The companion council pay raise (base pay ~$67,420 → $94,222, roughly 35–40% depending on the measure, per differing reports; voted 9–6 on November 4, 2025) is corroborated by CBC, CTV, and the Western Gazette.",
+          "source": {
+            "label": "CTV News (Nov. 26, 2025)",
+            "url": "https://www.ctvnews.ca/london/article/mayor-prepared-to-defend-recent-property-tax-increases-after-approving-34-in-2026/"
+          }
+        },
+        {
+          "text": "For the multi-year picture: the City's 2024–2027 Multi-Year Budget page reports a first-year tax levy increase of 8.7% in 2024 and a four-year average annual increase of 7.4% as adopted; figures found in this research put the four-year average at roughly 6.1–7.4% after later annual updates. Compounded over four years, the adopted figures are broadly consistent with a cumulative increase in the 25–30% range, though later annual updates trimmed individual years (2026: 3.4%).",
+          "source": {
+            "label": "City of London — Multi-Year Budget",
+            "url": "https://london.ca/government/property-taxes-finance/municipal-budget/multi-year-budget"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "luke-thomas",
+      "name": "Luke Thomas",
+      "initials": "LT",
+      "bio": "Lifelong Ward 9/Lambeth resident from the family that owns Thomas Brothers Farm Market; founder of the meal-preparation business Healthy Eats, personal trainer, and youth football coach; first-time candidate.",
+      "specificity": { "kind": "counted", "concrete": 0, "aspirational": 8 },
+      "platform": [
+        {
+          "text": "Oppose \"ultra-high density\" residential projects in Byron and Lambeth specifically, directing growth toward London's downtown core instead",
+          "kind": "aspirational",
+          "source": { "label": "campaign site", "url": "https://www.lukethomas.ca/" },
+          "note": "the most explicit anti-density stance of any Ward 9 candidate; no delivery mechanism or figures found"
+        },
+        {
+          "text": "Deliver basic city services reliably and efficiently",
+          "kind": "aspirational",
+          "source": { "label": "campaign site", "url": "https://www.lukethomas.ca/" }
+        },
+        {
+          "text": "Oppose Bus Rapid Transit and what he characterizes as wasteful municipal spending",
+          "kind": "aspirational",
+          "source": { "label": "campaign site", "url": "https://www.lukethomas.ca/" }
+        },
+        {
+          "text": "Protect parks and farmland",
+          "kind": "aspirational",
+          "source": { "label": "campaign site", "url": "https://www.lukethomas.ca/" }
+        },
+        {
+          "text": "Clean up and protect the Thames River",
+          "kind": "aspirational",
+          "source": { "label": "campaign site", "url": "https://www.lukethomas.ca/" }
+        },
+        {
+          "text": "Increase London's tree-canopy coverage",
+          "kind": "aspirational",
+          "source": { "label": "campaign site", "url": "https://www.lukethomas.ca/" }
+        },
+        {
+          "text": "Strictly enforce municipal bylaws",
+          "kind": "aspirational",
+          "source": { "label": "campaign site", "url": "https://www.lukethomas.ca/" }
+        },
+        {
+          "text": "Address the addiction and mental-health crisis, framed partly around reducing what he describes as enabling of public disturbances",
+          "kind": "aspirational",
+          "source": { "label": "campaign site", "url": "https://www.lukethomas.ca/" }
+        }
+      ],
+      "questionnaire": { "kind": "not-sent" },
+      "links": [
+        { "label": "WEBSITE", "url": "https://www.lukethomas.ca/" },
+        { "label": "EMAIL", "url": "mailto:Lukethomasward9@gmail.com" },
+        { "label": "PHONE", "url": "tel:519-860-8425" }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "label": "GROWTH & DENSITY",
+      "values": [
+        "Responsible growth: balance housing expansion against roads, schools, parks, and services",
+        "Case-by-case brake on intensity: publicly pushed back on the scale of the 6309 Pack Road rezoning; opposes Urban Growth Boundary expansion (survey response; survey site offline as of July 3, 2026)",
+        "Filed a written objection (June 2026) to a six-storey, 100-unit-per-hectare application on Colonel Talbot Road in Lambeth as exceeding the Southwest Area Secondary Plan; also engages growth through traffic flow on the ward's major arterials",
+        "Opposes ultra-high-density projects in Byron and Lambeth specifically; redirect growth downtown"
+      ]
+    },
+    {
+      "label": "TRANSIT / BRT",
+      "values": [
+        "Develop convenient transit without burdening drivers",
+        "Supports BRT West and North legs, conditional on federal and provincial cost-sharing (survey response; survey site offline as of July 3, 2026)",
+        "No position published",
+        "Opposes Bus Rapid Transit"
+      ]
+    },
+    {
+      "label": "TAXES & SPENDING",
+      "values": [
+        "Prioritize core services; demand better project management rather than cutting services",
+        "No position published",
+        "PACT bylaw tying councillor pay directly to the property tax levy",
+        "Opposes what he characterizes as wasteful municipal spending"
+      ]
+    },
+    {
+      "label": "SAFETY & HOMELESSNESS",
+      "values": [
+        "Street safety, park maintenance, lighting, and responses to homelessness",
+        "Partner with London Police Service on road and pathway safety; supports council's refreshed housing-stability plan",
+        "Align police resourcing with documented Ward 9 break-in patterns",
+        "Address the addiction and mental-health crisis; strictly enforce municipal bylaws"
+      ]
+    }
+  ],
+  "race": [
+    "Anna Hopkins (first elected in 2014 and, by one account, London's longest-serving sitting councillor) faces three challengers, none of whom have previously held elected office, though one has run against her before. Matt Millar placed second to Hopkins in the 2018 Ward 9 race (28.7% to her 54.4% in the final round under the ranked-ballot system then in use) and is back for a second attempt eight years later, having spent the intervening years as the New Blue Party of Ontario's prospective candidate for the provincial riding of Elgin–Middlesex–London.",
+    "The ward's central fault line is growth and its pace. All four candidates name it, but they land in different places. Hopkins argues for a case-by-case \"thoughtful\" brake on intensity rather than a blanket position, drawing on her committee-adjacent record: in July 2025 she publicly pushed back on the scale of the roughly 4,000-dwelling 6309 Pack Road rezoning proposal, warning that schools, parks, and amenity spaces would fall behind and calling for further traffic and sewer-capacity study.",
+    "Luke Thomas takes the most categorical stance of the field, opposing \"ultra-high density\" projects in Byron and Lambeth specifically and calling for growth to be redirected downtown, a position that, taken at face value, would be more restrictive than Hopkins's own record. Tammy Abi-Khalil's \"responsible growth\" plank is closer to Hopkins's framing but, as a first-time candidate, is not yet backed by a comparable record.",
+    "Matt Millar has since taken a direct density position of his own. In June 2026 he filed a written objection to a six-storey, 100-unit-per-hectare application at 3924–4050 Colonel Talbot Road, arguing it exceeds the Southwest Area Secondary Plan's four-storey standard for Lambeth, alongside his traffic-flow framing and his signature taxpayer-accountability proposal.",
+    "Public safety and homelessness-adjacent concerns appear in some form on every candidate's platform, consistent with those issues polling as top-of-mind citywide. Millar's platform is the most explicitly government-restraint-focused of the field (the PACT bylaw, a four-part regulatory-restraint test), framed more around national and provincial themes than the other three candidates' more locally-scoped priority lists. Thomas is the clearest opponent of the city's Bus Rapid Transit program; Hopkins is on record supporting BRT expansion conditional on senior-government funding, the sharpest single policy contrast identified between the incumbent and any challenger."
+  ],
+  "gaps": [
+    "Precise new Ward 9 boundary not confirmed. The official map PDF exceeded research fetch limits; indirect evidence indicates the footprint carries forward largely intact. Verify against the City's interactive ward map before relying on boundary details.",
+    "Ward 9 population (current or post-redraw) was not found in this research pass.",
+    "Matt Millar's property-tax claim is framed on his site as cumulative (\"more than 25% over this multi-year budget\"); the City's adopted multi-year figures are broadly consistent with that cumulative range, but the exact figure was not independently recomputed. The pay-raise half of his claim (base pay ~$67,420 → $94,222; 9–6 vote, November 4, 2025) is well corroborated.",
+    "A December 2023 vs. March 2024 date discrepancy on Anna Hopkins's graphic anti-abortion-imagery bylaw vote is unresolved; confirm the exact date and motion text against council minutes before publishing her record on that file. (Council ultimately abandoned the proposed ban in November 2024 over Charter concerns.)",
+    "Anna Hopkins's thrivinglondon.ca survey responses (Urban Growth Boundary opposition, conditional BRT support) could not be independently re-verified. The domain no longer resolves at all (NXDOMAIN via Cloudflare and Google DNS, checked July 3, 2026), and the Wayback Machine holds no 2026 snapshot of the survey pages.",
+    "The three challengers' platforms are sourced entirely to their own campaign sites and were not cross-checked against third-party reporting.",
+    "A Facebook page titled \"Kyle Thompson – Ward 9 Advocate\" surfaced in searches for Luke Thomas but appears to belong to a different person and is not attributed to his campaign.",
+    "Matt Millar's 2018 second-place figures were confirmed via Wikipedia's sourced results table only; check certified 2018 results at london.ca before quoting the specific numbers.",
+    "No candidate photos were sourced in this pass.",
+    "No 2026-specific dollar amounts, unit counts, or named programs were found for Abi-Khalil or Thomas; Millar's specifics are the PACT/pay-raise item and his June 2026 Colonel Talbot Road objection. Re-check closer to election day.",
+    "Some cautions and honest-numbers claims on this page are not yet tied to a linked primary source; they are pending primary-link verification before final publish."
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "number": 12,
+  "title": "Ward 12",
+  "region": "South London: White Oaks · Cleardale · Highland · Lockwood Park",
+  "seatStatus": "incumbent",
+  "researchedDate": "July 2, 2026 · updated July 3, 2026",
+  "glance": "Ward 12 is a two-candidate race: two-term incumbent Elizabeth Peloza, who chairs the city's Budget Committee, against first-time challenger Ribal Zebian. This is London's southern gateway, the White Oaks, Cleardale, Highland and Lockwood Park area where many newcomers first settle, now living with the W12A landfill's approved doubling and rapid-transit construction on Wellington Road. The ward's exact new boundary lines were still unconfirmed at research time. Check the city's map before assuming yours.",
+  "issues": [
+    {
+      "jurisdiction": "city",
+      "title": "Two more years of Wellington Road construction",
+      "situation": "Wellington Road carries one of London's three bus-rapid-transit lines, and construction runs through the Wellington/White Oaks stretch of the ward toward a planned transit hub at White Oaks, with lane restrictions expected through fall 2026.",
+      "honestNumbers": {
+        "text": "Phase 2A construction (Base Line Rd. to Wilkins St.) began May 6, 2026 and runs into early 2027; full BRT service is not slated until 2028.",
+        "source": {
+          "label": "City of London — Wellington Gateway",
+          "url": "https://getinvolved.london.ca/wellingtongateway"
+        }
+      },
+      "ask": "Name one concrete thing you'd do for Wellington Road residents and businesses during two more years of construction."
+    },
+    {
+      "jurisdiction": "shared-province",
+      "title": "The W12A landfill is doubling",
+      "situation": "London's provincially approved expansion plan will roughly double the W12A landfill's capacity and widen its service area to a six-county region. The landfill sits inside Ward 12.",
+      "honestNumbers": {
+        "text": "Approved April 25, 2024: landfill height raised roughly 25 metres, life extended to 2049, service area expanded to six counties (London, Huron, Perth, Elgin, Lambton, Middlesex).",
+        "source": {
+          "label": "Ontario.ca — W12A Landfill Expansion Project",
+          "url": "https://www.ontario.ca/page/w12a-landfill-expansion-project"
+        }
+      },
+      "ask": "What exactly should Ward 12 get in return for hosting a six-county landfill?"
+    },
+    {
+      "jurisdiction": "city",
+      "title": "What happens around White Oaks Mall",
+      "situation": "Big changes are proposed around White Oak Road and Dingman Drive. Westdell Development Corp acquired White Oaks Mall and has proposed a hotel, sports and entertainment facilities and new retail, while a city environmental assessment recommends widening Dingman Drive from two to four lanes with a roundabout at the Dingman/White Oak Road intersection.",
+      "ask": "What conditions should council attach to redevelopment around White Oaks Mall and Dingman Drive?"
+    },
+    {
+      "jurisdiction": "city",
+      "title": "Budget and property taxes",
+      "situation": "Not unique to Ward 12, but directly tied to this race: the incumbent currently chairs the city's Budget Committee, so this ward's councillor sits at the centre of the citywide tax-rate debate.",
+      "ask": "What tax increase is acceptable to you over the next term, and what would you cut to hit it?"
+    },
+    {
+      "jurisdiction": "city",
+      "title": "Build outward or build in?",
+      "situation": "Should London grow outward onto new land or build more within its current footprint? Ward 12 is one of the entry points for new development in south London, so the question is live both citywide and locally, and it is one of the few issues where a candidate position is on the record in this race.",
+      "ask": "Should London expand its Urban Growth Boundary, or grow within the current one?"
+    }
+  ],
+  "candidates": [
+    {
+      "slug": "elizabeth-peloza",
+      "name": "Elizabeth Peloza",
+      "initials": "EP",
+      "bio": "Two-term incumbent Ward 12 councillor, first elected in 2018 and re-elected unopposed in 2022, who currently chairs the city's Budget Committee.",
+      "recordChip": {
+        "label": "Voting record",
+        "href": "/votes/",
+        "member": "peloza"
+      },
+      "specificity": {
+        "kind": "counted",
+        "concrete": 0,
+        "aspirational": 4
+      },
+      "platform": [
+        {
+          "text": "Campaign bio describes her as \"a passionate advocate for creating safe community spaces for all, housing, and a comprehensive public and active transportation network,\" seeking a third term.",
+          "kind": "aspirational",
+          "source": {
+            "label": "Campaign site — About",
+            "url": "https://www.elizabethpeloza.ca/meet_elizabeth"
+          }
+        },
+        {
+          "text": "Does not support expanding London's Urban Growth Boundary. Favours infill and intensification within the current boundary to control servicing costs (water, wastewater, hydro, transportation) and reduce environmental impact.",
+          "kind": "aspirational",
+          "note": "from a thrivinglondon.ca candidate-survey response seen only in a search snippet; the survey domain no longer resolves (DNS check, July 3, 2026), so no working source link exists. Verify with the campaign before quoting"
+        },
+        {
+          "text": "Describes herself as an advocate for safe, walkable, well-lit, transit-connected \"complete neighbourhoods\".",
+          "kind": "aspirational",
+          "note": "from the same offline thrivinglondon.ca survey response; consistent with the wording on her campaign site's About page"
+        },
+        {
+          "text": "States she would support raising taxes as needed to fund housing, public health, transit, food security and climate-change preparedness.",
+          "kind": "aspirational",
+          "note": "stated willingness for named service areas; no figures attached; from the same offline thrivinglondon.ca survey response. Verify with the campaign before quoting"
+        }
+      ],
+      "questionnaire": {
+        "kind": "not-sent"
+      },
+      "links": [
+        {
+          "label": "WEBSITE",
+          "url": "https://www.elizabethpeloza.ca/"
+        },
+        {
+          "label": "EMAIL (CAMPAIGN)",
+          "url": "mailto:Hello@elizabethpeloza.ca"
+        },
+        {
+          "label": "EMAIL (COUNCIL)",
+          "url": "mailto:epeloza@london.ca"
+        },
+        {
+          "label": "PHONE (EXT. 4012)",
+          "url": "tel:519-661-2489"
+        }
+      ],
+      "cautions": [
+        "Her growth-boundary, complete-neighbourhoods and tax positions are from a thrivinglondon.ca survey response seen only in a search snippet; the survey domain no longer resolves at all (NXDOMAIN via Cloudflare and Google DNS, checked July 3, 2026) and no Wayback snapshot of the page exists, so those positions remain unverifiable against a live source.",
+        "Her campaign site (re-fetched July 3, 2026) contains bio, endorsements and newsletters but no detailed policy platform page; the sourced platform line above is from her About page.",
+        "City web pages are inconsistent on her current committee role (Audit Chair vs. Budget Chair); Budget Chair is the better-supported reading but is unconfirmed against the live council roster."
+      ]
+    },
+    {
+      "slug": "ribal-zebian",
+      "name": "Ribal Zebian",
+      "initials": "RZ",
+      "bio": "Western University mechanical engineering student and Schulich Leader Scholarship recipient, reported to be 19 years old, making his first run for elected office.",
+      "specificity": {
+        "kind": "counted",
+        "concrete": 0,
+        "aspirational": 5
+      },
+      "platform": [
+        {
+          "text": "Housing and homelessness: \"practical housing solutions\" moving residents toward stability, with taxpayer-funded assistance framed as \"a pathway to rebuilding, not a permanent system with no expectations\", tied to \"cooperation, responsibility, and real effort toward work, training, treatment, or community contribution where appropriate.\"",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site",
+            "url": "https://zebianforcouncil.ca"
+          },
+          "note": "clear conditional-assistance stance; no program design, cost or delivery mechanism stated"
+        },
+        {
+          "text": "Showcases his \"MicroCity\" modular-housing and deployment concept (simplified construction, low-cost transport, scalable implementation) as the housing model behind his campaign, with concept renderings and a floor plan on the site.",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site",
+            "url": "https://zebianforcouncil.ca"
+          },
+          "note": "a named concept of his own creation; the site does not state a council-level commitment, site, unit count or budget for it"
+        },
+        {
+          "text": "Safer streets and stronger neighbourhoods: \"better enforcement, stronger neighbourhood planning, and practical responses to homelessness, addiction, and disorder.\"",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site",
+            "url": "https://zebianforcouncil.ca"
+          }
+        },
+        {
+          "text": "\"Fix the basics\": prioritize road repairs, traffic flow, snow removal, garbage services, construction delays and infrastructure planning.",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site",
+            "url": "https://zebianforcouncil.ca"
+          }
+        },
+        {
+          "text": "Taxpayer respect and accountable government: \"Every dollar City Hall spends comes from someone who worked for it\": responsible budgets, clear communication, understandable decisions; the site also promises a \"Promise & Progress Report\" and a \"100-Day Progress Report\" to track his commitments.",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site",
+            "url": "https://zebianforcouncil.ca"
+          },
+          "note": "the progress-report pledge is a named accountability mechanism, but its content and cadence are not yet defined on the site"
+        }
+      ],
+      "questionnaire": {
+        "kind": "not-sent"
+      },
+      "links": [
+        {
+          "label": "WEBSITE",
+          "url": "https://zebianforcouncil.ca"
+        },
+        {
+          "label": "EMAIL",
+          "url": "mailto:Ribalzebian60@gmail.com"
+        },
+        {
+          "label": "PHONE",
+          "url": "tel:226-998-7306"
+        }
+      ],
+      "cautions": [
+        "His campaign website was successfully retrieved on July 3, 2026 (it is a JavaScript-rendered Wix site that defeated the July 2 fetch); the platform above is quoted from it.",
+        {
+          "text": "Biographical and recognition claims on his site (three books, Governor General's Academic Medal, founder of Generous Homes) are self-described and were not independently verified; his Schulich Leader Scholarship and the wooden Mercedes-Benz G-Class replica are corroborated by CTV News coverage linked from his own site.",
+          "source": {
+            "label": "CTV News",
+            "url": "https://www.ctvnews.ca/london/article/teen-scientist-donates-award-winning-mercedes-benz-g-class-replica-to-london-childrens-museum/"
+          }
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "label": "URBAN GROWTH BOUNDARY",
+      "values": [
+        "Opposes expansion; favours infill within the current boundary (survey-derived; survey site offline as of July 3, 2026)",
+        "No position published"
+      ]
+    },
+    {
+      "label": "HOUSING & HOMELESSNESS",
+      "values": [
+        "Advocate for housing and \"complete neighbourhoods\"; would support tax increases to fund housing among other services (survey-derived)",
+        "Conditional-assistance stance: taxpayer support as \"a pathway to rebuilding, not a permanent system with no expectations\"; showcases his MicroCity modular-housing concept"
+      ]
+    },
+    {
+      "label": "PROPERTY TAXES",
+      "values": [
+        "Would support raising taxes as needed for housing, public health, transit, food security, climate preparedness",
+        "\"Taxpayer respect\": responsible budgets, clear communication; pledges a \"Promise & Progress Report\" to track commitments, no dollar specifics published"
+      ]
+    },
+    {
+      "label": "EXPERIENCE",
+      "values": [
+        "Two-term councillor; Budget Committee chair; London Transit Commission; Tourism London",
+        "First campaign; engineering and design projects, no civic or policy record"
+      ]
+    }
+  ],
+  "race": [
+    "This is a two-candidate contest: a two-term incumbent and sitting Budget Chair against a first-time candidate who is a 19-year-old engineering student. CTV News covered the matchup on May 7, 2026, reporting that both candidates were keeping their campaigns focused on Ward 12 and citywide issues.",
+    "Peloza has a multi-term committee record and a citywide profile: Budget Chair, London Transit Commission, Tourism London, and committee chairing roles stretching back to 2019. She was re-elected unopposed in 2022, so this is her first contested race since 2018.",
+    "Zebian's public profile so far rests on youth-achievement media coverage rather than civic experience: a national Schulich Leader Scholarship, and a working modular micro-home he built as a teenager aimed at homelessness and housing affordability.",
+    "His campaign site (retrieved July 3, 2026) organizes his run around four priority areas: conditional taxpayer-funded assistance for housing and homelessness, safer streets, \"fix the basics\" city services, and taxpayer respect, plus his MicroCity modular-housing concept. The stances are clear but none yet carries dollar figures, targets or delivery mechanisms."
+  ],
+  "gaps": [
+    "New Ward 12 boundary lines are not confirmed. The neighbourhood description here is an approximation from the old ward's identity; verify against the City's interactive ward map before relying on it.",
+    "Peloza's current committee assignments are inconsistent across City web pages (Audit Chair vs. Budget Chair); confirm her live 2026 committee roster on london.ca.",
+    "Peloza's survey-derived positions (growth boundary, complete neighbourhoods, taxes) are sourced only via a search snippet from thrivinglondon.ca; the domain no longer resolves (NXDOMAIN, checked July 3, 2026) and no Wayback snapshot exists, so they cannot currently be verified against any live page. Her campaign site itself carries no policy platform page.",
+    "Zebian's campaign website was retrieved July 3, 2026 and his platform rebuilt from it; the earlier fetch-failure caveat no longer applies. The site's biographical claims are largely self-described.",
+    "No Zebian response to the thrivinglondon.ca survey was confirmed; the survey site itself was offline (NXDOMAIN) as of July 3, 2026, so whether the survey program is still running could not be determined.",
+    "A May 7, 2026 CTV headline referenced an unspecified health matter involving Peloza; no detail was found in accessible sources and none is asserted here.",
+    "A high-rise development near Westminster Ponds approved by council in April 2026 could not be confirmed as located within new Ward 12; it is excluded from the ward's issues pending verification.",
+    "Candidate list reflects the City's official List of Candidates as re-checked July 3, 2026 (still a two-candidate field); nominations remained open at research time (certification before Aug 24, 2026).",
+    "Some cautions and honest-numbers claims on this page are not yet tied to a linked primary source; they are pending primary-link verification before final publish."
+  ]
+}

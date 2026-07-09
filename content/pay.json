@@ -1,0 +1,564 @@
+{
+  "researchedDate": "July 5, 2026",
+  "note": "Every March the City Treasurer publishes a signed Statement of Remuneration and Expenses for each member of council, including the Mayor, as required by section 284 of the Municipal Act; the same annual report also discloses the per-diems and stipends paid to citizen appointees on boards and committees (Committee of Adjustment, BIA boards, etc.), all part of the public record. Council pay is set by bylaw following the 2021 Council Compensation Review Task Force, and whoever wins the October 2026 election will start under the new councillor base salary of roughly $94,000 approved in November 2025.",
+  "years": [
+    "2023",
+    "2024",
+    "2025"
+  ],
+  "members": [
+    {
+      "name": "Josh Morgan",
+      "role": "Mayor",
+      "runningIn2026": "Mayor",
+      "byYear": {
+        "2023": {
+          "base": 152323.08,
+          "roleStipend": null,
+          "roleTitle": null,
+          "boards": null,
+          "benefits": 47387.7,
+          "expenses": 14442.68,
+          "total": 214153.46
+        },
+        "2024": {
+          "base": 157661.14,
+          "roleStipend": null,
+          "roleTitle": null,
+          "boards": null,
+          "benefits": 47551.19,
+          "expenses": 21680.93,
+          "total": 226893.26
+        },
+        "2025": {
+          "base": 163145.96,
+          "roleStipend": null,
+          "roleTitle": null,
+          "boards": null,
+          "benefits": 1586.4,
+          "expenses": 20889.12,
+          "total": 185621.48,
+          "totalComputed": true
+        }
+      }
+    },
+    {
+      "name": "Hadleigh McAlister",
+      "role": "Ward 1 councillor",
+      "runningIn2026": "Ward 1",
+      "byYear": {
+        "2023": {
+          "base": 63744.81,
+          "roleStipend": null,
+          "roleTitle": null,
+          "boards": null,
+          "benefits": 18209.81,
+          "expenses": 10475.99,
+          "total": 92430.61
+        },
+        "2024": {
+          "base": 65137.8,
+          "roleStipend": null,
+          "roleTitle": null,
+          "boards": null,
+          "benefits": 22110.92,
+          "expenses": 16018.38,
+          "total": 103267.1
+        },
+        "2025": {
+          "base": 67402.52,
+          "roleStipend": null,
+          "roleTitle": null,
+          "boards": null,
+          "benefits": 3368.51,
+          "expenses": 13910.94,
+          "total": 84681.97,
+          "totalComputed": true
+        }
+      }
+    },
+    {
+      "name": "Shawn Lewis",
+      "role": "Ward 2 councillor",
+      "runningIn2026": "Ward 2",
+      "byYear": {
+        "2023": {
+          "base": 63744.81,
+          "roleStipend": null,
+          "roleTitle": null,
+          "boards": null,
+          "benefits": 16788.76,
+          "expenses": 16685.84,
+          "total": 97219.41
+        },
+        "2024": {
+          "base": 65137.8,
+          "roleStipend": 8140.86,
+          "roleTitle": "Deputy Mayor",
+          "boards": null,
+          "benefits": 20174.14,
+          "expenses": 14950.42,
+          "total": 108403.22
+        },
+        "2025": {
+          "base": 67402.52,
+          "roleStipend": 8424.4,
+          "roleTitle": "Deputy Mayor",
+          "boards": null,
+          "benefits": 3788.38,
+          "expenses": 13388.14,
+          "total": 93003.44,
+          "totalComputed": true
+        }
+      }
+    },
+    {
+      "name": "Peter Cuddy",
+      "role": "Ward 3 councillor",
+      "runningIn2026": "Ward 3",
+      "byYear": {
+        "2023": {
+          "base": 63744.81,
+          "roleStipend": null,
+          "roleTitle": null,
+          "boards": null,
+          "benefits": 19352.23,
+          "expenses": 15115.89,
+          "total": 98212.93
+        },
+        "2024": {
+          "base": 65137.8,
+          "roleStipend": null,
+          "roleTitle": null,
+          "boards": null,
+          "benefits": 21141.25,
+          "expenses": 13710.65,
+          "total": 99989.7
+        },
+        "2025": {
+          "base": 67402.52,
+          "roleStipend": null,
+          "roleTitle": null,
+          "boards": null,
+          "benefits": 2743.97,
+          "expenses": 11208.77,
+          "total": 81355.26,
+          "totalComputed": true
+        }
+      }
+    },
+    {
+      "name": "Susan Stevenson",
+      "role": "Ward 4 councillor",
+      "runningIn2026": "Mayor",
+      "byYear": {
+        "2023": {
+          "base": 63744.81,
+          "roleStipend": null,
+          "roleTitle": null,
+          "boards": null,
+          "benefits": 20199.28,
+          "expenses": 24626.59,
+          "total": 108570.68
+        },
+        "2024": {
+          "base": 65137.8,
+          "roleStipend": null,
+          "roleTitle": null,
+          "boards": null,
+          "benefits": 21853.52,
+          "expenses": 32575.24,
+          "total": 119566.56
+        },
+        "2025": {
+          "base": 61715.3,
+          "roleStipend": null,
+          "roleTitle": null,
+          "boards": null,
+          "benefits": 2603.16,
+          "expenses": 21045.24,
+          "total": 85363.7,
+          "totalComputed": true
+        }
+      }
+    },
+    {
+      "name": "Jerry Pribil",
+      "role": "Ward 5 councillor",
+      "runningIn2026": null,
+      "byYear": {
+        "2023": {
+          "base": 63744.81,
+          "roleStipend": null,
+          "roleTitle": null,
+          "boards": null,
+          "benefits": 18911.57,
+          "expenses": 13409.86,
+          "total": 96066.24
+        },
+        "2024": {
+          "base": 65137.8,
+          "roleStipend": null,
+          "roleTitle": null,
+          "boards": null,
+          "benefits": 21608.42,
+          "expenses": 18133.19,
+          "total": 104879.41
+        },
+        "2025": {
+          "base": 61308.78,
+          "roleStipend": null,
+          "roleTitle": null,
+          "boards": null,
+          "benefits": 2917.9,
+          "expenses": 16481.31,
+          "total": 80707.99,
+          "totalComputed": true
+        }
+      }
+    },
+    {
+      "name": "Samuel Trosow",
+      "role": "Ward 6 councillor",
+      "runningIn2026": "Ward 6",
+      "byYear": {
+        "2023": {
+          "base": 63744.81,
+          "roleStipend": null,
+          "roleTitle": null,
+          "boards": null,
+          "benefits": 15194.47,
+          "expenses": 9526.98,
+          "total": 88466.26
+        },
+        "2024": {
+          "base": 65137.8,
+          "roleStipend": null,
+          "roleTitle": null,
+          "boards": null,
+          "benefits": 15536.31,
+          "expenses": 13136.1,
+          "total": 93810.21
+        },
+        "2025": {
+          "base": 67402.52,
+          "roleStipend": null,
+          "roleTitle": null,
+          "boards": null,
+          "benefits": 1350.27,
+          "expenses": 13396.16,
+          "total": 82148.95,
+          "totalComputed": true
+        }
+      }
+    },
+    {
+      "name": "Corrine Rahman",
+      "role": "Ward 7 councillor",
+      "runningIn2026": "Ward 5",
+      "byYear": {
+        "2023": {
+          "base": 63744.81,
+          "roleStipend": null,
+          "roleTitle": null,
+          "boards": null,
+          "benefits": 19638.19,
+          "expenses": 14463.9,
+          "total": 97846.9
+        },
+        "2024": {
+          "base": 65137.8,
+          "roleStipend": null,
+          "roleTitle": null,
+          "boards": null,
+          "benefits": 22052.49,
+          "expenses": 17695.15,
+          "total": 104885.44
+        },
+        "2025": {
+          "base": 67402.52,
+          "roleStipend": null,
+          "roleTitle": null,
+          "boards": null,
+          "benefits": 2664.43,
+          "expenses": 13917.52,
+          "total": 83984.47,
+          "totalComputed": true
+        }
+      }
+    },
+    {
+      "name": "Steve Lehman",
+      "role": "Ward 8 councillor",
+      "runningIn2026": "Ward 8",
+      "byYear": {
+        "2023": {
+          "base": 63744.81,
+          "roleStipend": null,
+          "roleTitle": null,
+          "boards": null,
+          "benefits": 19145.38,
+          "expenses": 8801.79,
+          "total": 91691.98
+        },
+        "2024": {
+          "base": 65137.8,
+          "roleStipend": null,
+          "roleTitle": null,
+          "boards": null,
+          "benefits": 21717.56,
+          "expenses": 8932.92,
+          "total": 95788.28
+        },
+        "2025": {
+          "base": 67402.52,
+          "roleStipend": null,
+          "roleTitle": null,
+          "boards": null,
+          "benefits": 3270.55,
+          "expenses": 12209.97,
+          "total": 82883.04,
+          "totalComputed": true
+        }
+      }
+    },
+    {
+      "name": "Anna Hopkins",
+      "role": "Ward 9 councillor",
+      "runningIn2026": "Ward 9",
+      "byYear": {
+        "2023": {
+          "base": 63744.81,
+          "roleStipend": null,
+          "roleTitle": null,
+          "boards": null,
+          "benefits": 14334.78,
+          "expenses": 15312.1,
+          "total": 93391.69
+        },
+        "2024": {
+          "base": 65137.8,
+          "roleStipend": null,
+          "roleTitle": null,
+          "boards": null,
+          "benefits": 17222.87,
+          "expenses": 11274.3,
+          "total": 93634.97
+        },
+        "2025": {
+          "base": 67402.52,
+          "roleStipend": null,
+          "roleTitle": null,
+          "boards": null,
+          "benefits": 2863.81,
+          "expenses": 17110.57,
+          "total": 87376.9,
+          "totalComputed": true
+        }
+      }
+    },
+    {
+      "name": "Paul Van Meerbergen",
+      "role": "Ward 10 councillor",
+      "runningIn2026": null,
+      "byYear": {
+        "2023": {
+          "base": 63744.81,
+          "roleStipend": null,
+          "roleTitle": null,
+          "boards": null,
+          "benefits": 17960.48,
+          "expenses": 264.66,
+          "total": 81969.95
+        },
+        "2024": {
+          "base": 65137.8,
+          "roleStipend": null,
+          "roleTitle": null,
+          "boards": null,
+          "benefits": 20141.42,
+          "expenses": 907.08,
+          "total": 86186.3
+        },
+        "2025": {
+          "base": 67402.52,
+          "roleStipend": null,
+          "roleTitle": null,
+          "boards": null,
+          "benefits": 1619.16,
+          "expenses": 276.32,
+          "total": 69298.0,
+          "totalComputed": true
+        }
+      }
+    },
+    {
+      "name": "Skylar Franke",
+      "role": "Ward 11 councillor",
+      "runningIn2026": "Ward 11",
+      "byYear": {
+        "2023": {
+          "base": 63744.81,
+          "roleStipend": null,
+          "roleTitle": null,
+          "boards": null,
+          "benefits": 19556.36,
+          "expenses": 21749.26,
+          "total": 105050.43
+        },
+        "2024": {
+          "base": 65137.8,
+          "roleStipend": null,
+          "roleTitle": null,
+          "boards": null,
+          "benefits": 22000.96,
+          "expenses": 19114.96,
+          "total": 106253.72
+        },
+        "2025": {
+          "base": 67402.52,
+          "roleStipend": null,
+          "roleTitle": null,
+          "boards": null,
+          "benefits": 3074.3,
+          "expenses": 9858.05,
+          "total": 80334.87,
+          "totalComputed": true
+        }
+      }
+    },
+    {
+      "name": "Elizabeth Peloza",
+      "role": "Ward 12 councillor",
+      "runningIn2026": "Ward 12",
+      "byYear": {
+        "2023": {
+          "base": 63744.81,
+          "roleStipend": null,
+          "roleTitle": null,
+          "boards": null,
+          "benefits": 20154.13,
+          "expenses": 9810.13,
+          "total": 93709.07
+        },
+        "2024": {
+          "base": 65137.8,
+          "roleStipend": 8140.86,
+          "roleTitle": "Budget Chair",
+          "boards": null,
+          "benefits": 23680.83,
+          "expenses": 14750.87,
+          "total": 111710.36
+        },
+        "2025": {
+          "base": 67402.52,
+          "roleStipend": 8424.4,
+          "roleTitle": "Budget Chair",
+          "boards": null,
+          "benefits": 3114.32,
+          "expenses": 13684.59,
+          "total": 92625.83,
+          "totalComputed": true
+        }
+      }
+    },
+    {
+      "name": "David Ferreira",
+      "role": "Ward 13 councillor",
+      "runningIn2026": "Ward 13",
+      "byYear": {
+        "2023": {
+          "base": 63744.81,
+          "roleStipend": null,
+          "roleTitle": null,
+          "boards": null,
+          "benefits": 19101.12,
+          "expenses": 10703.75,
+          "total": 93549.68
+        },
+        "2024": {
+          "base": 65137.8,
+          "roleStipend": null,
+          "roleTitle": null,
+          "boards": null,
+          "benefits": 21625.84,
+          "expenses": 13014.19,
+          "total": 99777.83
+        },
+        "2025": {
+          "base": 67402.52,
+          "roleStipend": null,
+          "roleTitle": null,
+          "boards": null,
+          "benefits": 1979.24,
+          "expenses": 16890.96,
+          "total": 86272.72,
+          "totalComputed": true
+        }
+      }
+    },
+    {
+      "name": "Steve Hillier",
+      "role": "Ward 14 councillor",
+      "runningIn2026": null,
+      "byYear": {
+        "2023": {
+          "base": 63744.81,
+          "roleStipend": null,
+          "roleTitle": null,
+          "boards": null,
+          "benefits": 19976.2,
+          "expenses": 92.72,
+          "total": 83813.73
+        },
+        "2024": {
+          "base": 65137.8,
+          "roleStipend": null,
+          "roleTitle": null,
+          "boards": null,
+          "benefits": 21295.22,
+          "expenses": 0.0,
+          "total": 86433.02
+        },
+        "2025": {
+          "base": 67402.52,
+          "roleStipend": null,
+          "roleTitle": null,
+          "boards": null,
+          "benefits": 2617.16,
+          "expenses": 166.81,
+          "total": 70186.49,
+          "totalComputed": true
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "2023 Statement of Remuneration and Expenses (staff report + Appendix A, Corporate Services Committee, March 4, 2024)",
+      "url": "https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=106747"
+    },
+    {
+      "label": "2024 Statements of Remuneration and Expenses, signed (PDF, london.ca)",
+      "url": "https://london.ca/sites/default/files/2025-03/2024%20Statements%20signed.pdf"
+    },
+    {
+      "label": "2024 Statement of Remuneration and Expenses (staff report + Appendix A, Infrastructure and Corporate Services Committee, March 3, 2025)",
+      "url": "https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=114339"
+    },
+    {
+      "label": "2025 Statement of Remuneration and Expenses (staff report + Appendices A/B, Infrastructure and Corporate Services Committee, March 23, 2026)",
+      "url": "https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=122650"
+    }
+  ],
+  "caveats": [
+    "Expense figures here are the year-end totals stated in the annual Statement of Remuneration and Expenses; they can differ in scope and timing from the quarterly office-expense postings on london.ca (different cutoffs and included categories). The two were not reconciled.",
+    "The 2023 and 2024 statements report a Benefits column that includes employer-paid items (CPP, OMERS, extended health, etc.). The 2025 statement switched to reporting taxable benefits only, so 2025 benefit and total figures are not directly comparable to earlier years.",
+    "The 2025 statement no longer publishes a per-member grand total; 2025 totals here are computed as stipends + taxable benefits + expenses and are flagged with totalComputed.",
+    "No board or commission remuneration (stipends) is listed for any elected official in these statements, so 'boards' is null throughout; board-related lines that do appear (e.g., London Police Services Board conferences under Susan Stevenson, Middlesex-London Paramedic Services Authority Board) are expenses, not pay. Board per-diems in the same reports are paid to appointed citizen members, not councillors.",
+    "2025 stipends for Susan Stevenson ($61,715.30) and Jerry Pribil ($61,308.78) are below the standard councillor base of $67,402.52 as stated in the document; the statement gives no explanation, and none is inferred here.",
+    "The Deputy Mayor (Shawn Lewis) and Budget Chair (Elizabeth Peloza) receive an additional stipend equal to 12.5% of councillor base pay, effective January 2024; it is shown separately as roleStipend.",
+    "2022 is excluded (split council year spanning two terms).",
+    "The signed 2024 PDF on london.ca is partly scanned images; figures were extracted from the identical Appendix A in the committee report and spot-checked against the one machine-readable signed page (Shawn Lewis: 73,278.66 / 20,174.14 / 14,950.42 / 108,403.22 - exact match)."
+  ]
+}

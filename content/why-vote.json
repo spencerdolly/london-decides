@@ -1,0 +1,88 @@
+{
+  "researchedDate": "July 6, 2026",
+  "kicker": "WHY SHOWING UP MATTERS",
+  "title": "Your vote is bigger than you think",
+  "intro": [
+    "A municipal vote isn't one drop in the ocean. It's your share of a decision a small group of people makes for everyone else. In London's 2022 election, barely 1 in 4 eligible voters (25.5%) chose the mayor and all 14 councillors. The three-quarters who stayed home were a larger group than everyone who voted, combined.",
+    "Low turnout doesn't shrink your vote. It hands a small, organized group of neighbours outsized power over a city of 400,000. And city hall runs the most of what you touch every day (the roads, the water, the buses, what gets built next door) while drawing the lowest turnout of any level of government. That's not a reason to shrug. It's where an ordinary person's vote goes furthest."
+  ],
+  "sections": [
+    {
+      "eyebrow": "A HANDFUL OF VOTES",
+      "heading": "Races here are won by a few dozen ballots",
+      "items": [
+        {
+          "text": "London's Ward 13 came down to 34 votes in 2022, 1,885 to 1,851. Two dozen neighbours changing their minds would have picked a different councillor for roughly 20,000 people.",
+          "source": {
+            "label": "City of London — Certified 2022 Results",
+            "url": "https://london.ca/sites/default/files/2022-10/Certified%20Election%20Results%20-%2010.26.2022_0.pdf"
+          }
+        },
+        {
+          "text": "Just down the 401, a Chatham-Kent council seat was decided by a single vote in 2022, 2,083 to 2,082.",
+          "source": {
+            "label": "The Chatham Voice",
+            "url": "https://chathamvoice.com/2022/11/02/close-race-no-regrets/"
+          }
+        },
+        {
+          "text": "In Woodstock, about 50 km away, the whole mayor's race turned on 171 votes.",
+          "source": {
+            "label": "Global News",
+            "url": "https://globalnews.ca/news/9223228/ontario-municipal-election-2022-woodstock-results/"
+          }
+        },
+        {
+          "text": "And in Conmee Township, a council seat tied 121–121; a recount confirmed the tie, so under Ontario law the clerk broke it by drawing a name from a container. One more voter, either way, and it wouldn't have come down to luck.",
+          "source": {
+            "label": "Township of Conmee",
+            "url": "https://www.conmee.com/p/2022-municipal-elections-archived-"
+          }
+        }
+      ],
+      "note": "The most powerful thing you can do isn't complicated: vote, and bring one neighbour with you. In a race decided by dozens, the two of you matter."
+    },
+    {
+      "eyebrow": "SHOWING UP WORKS — HERE",
+      "heading": "People coming together move real decisions",
+      "lead": "It isn't only election day. When Londoners organize (at the ballot box, at council, in their neighbourhoods) outcomes change.",
+      "items": [
+        {
+          "text": "In May 2026, west-London neighbours organized as \"Londoners For Responsible Development,\" filled a council meeting, and watched council vote down a staff-recommended development 5–10. (The developer may still appeal to the Ontario Land Tribunal, a win, not a guarantee.)",
+          "source": {
+            "label": "CBC News London",
+            "url": "https://www.cbc.ca/news/canada/london/responsible-development-london-9.7198042"
+          }
+        },
+        {
+          "text": "Every year, Londoners vote directly on how $250,000 gets spent on local projects through Neighbourhood Decision Making. In 2023 they cast 12,229 votes and funded 15 ideas, built on their own streets.",
+          "source": {
+            "label": "CBC News London",
+            "url": "https://www.cbc.ca/news/canada/london/voting-set-to-begin-on-99-community-ideas-to-improve-london-neighbourhoods-1.7359469"
+          }
+        },
+        {
+          "text": "The Old East Village didn't turn around by accident. A resident-led community plan in 2003 shaped the city's investment strategy; the BIA reports more than $250 million has flowed into the Dundas corridor since.",
+          "source": {
+            "label": "Old East Village BIA",
+            "url": "https://www.oldeastvillage.com/history"
+          }
+        }
+      ]
+    },
+    {
+      "eyebrow": "THE MATH OF THE MANY",
+      "heading": "A small group decides for everyone else",
+      "items": [
+        {
+          "text": "London's 2022 turnout was a record-low 25.5% (71,678 of 281,073 eligible voters) down from about 40% in 2018. The people who showed up chose city hall for everyone who didn't.",
+          "source": {
+            "label": "Global News",
+            "url": "https://globalnews.ca/news/9225357/record-low-voter-turnout-london-ont/"
+          }
+        }
+      ],
+      "note": "None of this means your one vote elects a mayor by itself. It means you're one of a small number of people who actually decide, and the fewer who show up, the truer that is."
+    }
+  ]
+}

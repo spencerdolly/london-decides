@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- LD. tile — pure paths, no font dependency -->
+  <rect width="64" height="64" rx="13" fill="#23201C"/>
+  <path d="M7 17 h8 v24.5 h9 v7.5 H7 Z" fill="#FAF7F2"/>
+  <path fill-rule="evenodd" d="M28 17 h8.5 c9.5 0 15.2 6 15.2 16 s-5.7 16-15.2 16 H28 Z M36 24.5 v17 h0.8 c5.3 0 8-3 8-8.5 s-2.7-8.5-8-8.5 Z" fill="#FAF7F2"/>
+  <circle cx="57.5" cy="45" r="5.5" fill="#E9A83E"/>
+</svg>

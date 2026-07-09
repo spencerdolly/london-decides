@@ -1,0 +1,940 @@
+{
+  "slug": "transit",
+  "title": "The Transit File",
+  "kicker": "17.5M rides in 2025 · $69.5M city share · a $2.8–3.1B unfunded wish list",
+  "researchedDate": "July 4, 2026",
+  "intro": [
+    "This page is a menu of options, not a plan. It walks through the levers the next council could actually pull on transit: finishing the BRT network, buying frequency, changing fares, on-demand service, paratransit, electric buses, land use, and the GO file. For each one it gives the strongest evidence for it and against it, what it cost where it was tried, and the London-scale math, shown in full or honestly marked as not derivable. It recommends nothing.",
+    "One structural fact shapes everything here: transit promises lean harder on money council doesn't control than any other file. Ontario's gas tax transfer is shrinking. The permanent federal fund pays for capital only, and caps its share at 40%. No senior-government operating money exists, so every added service hour lands on fares and the levy. That is why every option below says who actually decides it, separating what a councillor can vote for from what they can only advocate for.",
+    "Three figures on this page are flagged to move before October 26. The province has not answered the city's $100-million north rapid-transit ask. The electric-bus contract award lands essentially at election time. And the review of who should govern London Transit (currently five councillors, after the citizen commission was dissolved in March 2025) remains open. Research was completed July 4, 2026, and every claim links to a source. The eight questions at the bottom go to every candidate in the race, equally, through the site's questionnaire, and their verbatim answers will appear here as they come in."
+  ],
+  "ruler": "The number every option here is measured against: about $5.09 to carry one rider on a regular bus (2024 operating cost per conventional ride).",
+  "bothTrue": [
+    {
+      "afterSection": "Where London Transit stands today",
+      "left": {
+        "fig": "0.7 trips",
+        "text": "of specialized transit per resident, well above the 0.4-trip Ontario peer average"
+      },
+      "right": {
+        "fig": "65 a day",
+        "text": "specialized trip requests still went unserved in September 2025"
+      }
+    }
+  ],
+  "baseline": [
+    {
+      "title": "Where London Transit stands today",
+      "body": [
+        {
+          "subhead": "Ridership",
+          "text": "The ridership arc: 24.9 million trips in 2019, 19.2 million in 2024, 17.5 million in 2025. That is a one-year drop of 1.77 million rides (−9.2%), leaving London near 70% of pre-pandemic ridership (derived). LTC attributes the 2025 drop to declining tuition-pass enrolment as international-student caps hit Fanshawe and Western, not to service cuts, and forecasts revenue falling a further $645,800 in 2026.",
+          "source": {
+            "label": "LTC 2025 Conventional Service Performance Report (PDF)",
+            "url": "https://www.londontransit.ca/wp-content/uploads/2026/04/Staff-Report-2-Conventional-Service-Report-without-signatures.pdf"
+          }
+        },
+        {
+          "subhead": "The money",
+          "text": "The money: LTC's 2026 operating budget is $123.4 million ($105.2M conventional, $18.1M specialized), and the City of London puts in $69.5 million of it. The 2024 funding mix: 39% fares and operating revenue, 9% provincial gas tax, 52% city. Operating cost per conventional ride in 2024: $5.09, second or third best in LTC's Ontario peer group.",
+          "source": {
+            "label": "LTC Staff Report #12 — 2026 Operating Budget",
+            "url": "https://www.londontransit.ca/staff-report-12-2026-operating-budget-program-2/"
+          }
+        },
+        {
+          "text": "The provincial context candidates rarely mention: Ontario's Financial Accountability Office found the London economic region received the lowest provincial transit subsidy per resident in the province, $18.00 against a $111.16 provincial average (2022–23), largely because GO and Metrolinx money is concentrated in the Toronto-Hamilton area.",
+          "source": {
+            "label": "FAO of Ontario — Provincial Transit Subsidies (2024)",
+            "url": "https://fao-on.org/en/report/transit-subsidies-2024/"
+          }
+        },
+        {
+          "subhead": "Fares",
+          "text": "Fares are not frozen, whatever campaign folklore says. LTC raised fares roughly 18% across the board on January 1, 2024 (cash $3.00 to $3.50, monthly Citipass $95 to $112) designed to raise about $3.3 million a year. No further increase appears in the 2026 budget, but a fare decision before October 26 remains possible.",
+          "source": {
+            "label": "LTC Staff Report #1 — Fare Strategy",
+            "url": "https://www.londontransit.ca/staff-report-1-fare-strategy-2/"
+          }
+        },
+        {
+          "subhead": "Paratransit",
+          "text": "The starkest gap in LTC's own reports is paratransit. An average of 18 specialized-transit trip requests a day could not be served in July–August 2025, jumping to 65 a day in September 2025, plus 373 pending subscription requests that could not be taken on. The misses cluster on weekdays from 8 a.m. to 6 p.m., which is to say work, program, and medical trips. LTC's plan states plainly that trips are \"not guaranteed.\"",
+          "source": {
+            "label": "LTC Draft 2026 Specialized Transit Service Plan (PDF)",
+            "url": "https://www.londontransit.ca/wp-content/uploads/2025/10/Staff-Report-13-2026-Draft-Specialized-Service-Plan.pdf"
+          }
+        },
+        {
+          "subhead": "Fleet and workforce",
+          "text": "Two more constraints frame every promise: only 46% of riders in LTC's 2025 survey agree \"the bus runs on time\" (no formal on-time measure is published), and in September 2025 nine routes were reduced and two express routes suspended over a mechanic shortage and late bus deliveries. Workforce and fleet capacity, not just money, limit how fast service can grow.",
+          "source": {
+            "label": "CBC — September 2025 service reductions",
+            "url": "https://www.cbc.ca/news/canada/london/riding-the-ltc-check-your-bus-schedule-as-temporary-service-reductions-route-suspensions-take-effect-1.7624444"
+          }
+        }
+      ]
+    },
+    {
+      "title": "The BRT money, start to finish",
+      "body": [
+        {
+          "text": "The network proposed in the 2010s: about 24 kilometres over five corridors at roughly $498 million ($130M city, $170M committed by the province in January 2018) plus a March 2018 federal allocation to London of $204.9 million under the ridership-based transit formula.",
+          "source": {
+            "label": "Global News — federal allocation",
+            "url": "https://globalnews.ca/news/4087025/london-receives-204-million-in-federal-funding-for-public-transit/"
+          }
+        },
+        {
+          "text": "What died in 2019: the north leg ($147M, failed 5–8) and the west leg ($72M). What survived: the Downtown Loop (completed 2024), the East London Link (downtown to Fanshawe, full service expected late 2027), and the Wellington Gateway (downtown to Exeter Road, full service expected late 2028).",
+          "source": {
+            "label": "CBC — the 2019 votes",
+            "url": "https://www.cbc.ca/news/canada/london/brt-london-transit-1.5070330"
+          }
+        },
+        {
+          "text": "Where the senior money went instead, August 2019: the federal government committed $123 million to ten London projects (the province, $103.5M in June 2019): the three surviving BRT legs plus the Adelaide underpass, 31 expansion buses, traffic signals, cycling and streetscape work. Against the original offers, that leaves roughly $82M federal and $66.5M provincial unclaimed, about $148.5M combined (derived; no official \"left on the table\" figure exists, so the split is shown rather than one number).",
+          "source": {
+            "label": "CBC — August 2019 funding package",
+            "url": "https://www.cbc.ca/news/canada/london/london-ontario-transit-projects-1.5257485"
+          }
+        },
+        {
+          "text": "What the surviving legs cost now: $174.2 million in overruns across the three corridors, bringing the approved budget to $454 million. In January 2024, council voted 9–6 to shift $6.5M of senior-government money away from the planned $18M Oxford/Wharncliffe intersection upgrade to cover the overruns. On the senior-government share of the $454M, two numbers circulate: $176M (CBC) and $167M (the city's rapid-transit page); this page reports both.",
+          "source": {
+            "label": "CBC — the $174.2M overrun and the Oxford/Wharncliffe shift",
+            "url": "https://www.cbc.ca/news/canada/london/money-to-upgrade-horror-show-oxford-wharncliffe-intersection-shifted-to-cover-brt-overrun-1.7092510"
+          }
+        },
+        {
+          "text": "One readiness fact for launch-year expectations: the system will open without all-door boarding (no rear-door fare payment, no fare inspectors) and a Stantec readiness report called the resulting impact on time spent sitting at stops (dwell time) significant.",
+          "source": {
+            "label": "CBC — BRT readiness report (April 2026)",
+            "url": "https://www.cbc.ca/news/canada/london/brt-readiness-report-9.7171825"
+          }
+        }
+      ]
+    },
+    {
+      "title": "A $2.8–3.1 billion wish list, unfunded",
+      "body": [
+        {
+          "text": "Council approved the Mobility Master Plan 10–2 on July 22, 2025 (nays: S. Stevenson, P. Van Meerbergen; absent: Cuddy, Peloza, Hillier). Its targets, set in April 2024: by 2050, raise walking, cycling, and transit from 23% to at least 32.5% of trips and cut the personal-vehicle share from 61% to 52.5%.",
+          "source": {
+            "label": "council minutes, July 22, 2025 (PDF)",
+            "url": "https://pub-london.escribemeetings.com/FileStream.ashx?DocumentId=118437"
+          }
+        },
+        {
+          "text": "The plan's own capital table (2025 dollars, to 2050): roads $2,100–2,200M, transit $550–650M, cycling $170–190M, sidewalks on major roads $20M: roughly $2.84–3.06 billion, explicitly labelled initial estimates \"subject to Council approval through future multi-year budget processes.\" In plain terms: unfunded. The same plan says transit hours must more than double by 2050. Every transit promise this fall is a claim about which slice of this list gets real money first.",
+          "source": {
+            "label": "Mobility Master Plan, final (PDF, 144 pp.)",
+            "url": "https://hdp-ca-prod-app-ldnca-getinvolved-files.s3.ca-central-1.amazonaws.com/8817/6425/1107/b24bb51f7fd4c71914fc04dd9fc4b259_LondonMMP_2025-07-04-300ppi.pdf"
+          }
+        },
+        {
+          "text": "The plan was edited on the way through, and the record matters in at least one ward. At the April 1, 2025 council meeting, the motion to remove Huron Street from the cycling network failed 5–10 (Huron survived as a medium-term cycling project, 14–1) while the Taylor, McNay, and Gammage routes were removed 10–5 (opposed: Peloza, McAlister, Trosow, Franke, Ferreira). The same meeting restarted the Wonderland Road environmental assessment around six general-purpose lanes (9–6).",
+          "source": {
+            "label": "council minutes, April 1, 2025",
+            "url": "https://pub-london.escribemeetings.com/Meeting.aspx?Id=b4e4a4d9-7c35-4803-8a11-a266aa5c4172&Agenda=PostMinutes&lang=English"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Who runs the buses right now",
+      "body": [
+        {
+          "text": "For most of its history London Transit was run by a commission dating to 1951: seven council-appointed members, two or three of them councillors, operating as \"the agent of the City of London,\" with council approving the funding envelope but the board controlling operations.",
+          "source": {
+            "label": "LTC — commission information",
+            "url": "https://www.londontransit.ca/commission-information/"
+          }
+        },
+        {
+          "text": "That ended in March 2025. A governance review was already underway: a ~$300,000 consultant, with a scope that included possibly dissolving the board. Then three board members abruptly quit, and on March 25, 2025, councillors voted 9–6 to eliminate the citizen commission and appoint five councillors to run London Transit directly, pending the review: Councillors Skylar Franke (chair), Corrine Rahman (vice-chair), Steve Lehman, Sam Trosow, and Mayor Josh Morgan.",
+          "source": {
+            "label": "CBC — councillors take over London Transit",
+            "url": "https://www.cbc.ca/news/canada/london/after-26-years-city-politicians-take-over-running-london-transit"
+          }
+        },
+        {
+          "text": "The plain consequence: the people who set transit fares and service plans right now are five elected officials. The review of whether that becomes permanent, reverts to a citizen commission, or becomes something else was still open when this research closed. (A reported end date for the interim arrangement could not be verified and is not published here.) The next council inherits an unresolved question about who should run the buses.",
+          "source": {
+            "label": "CBC — the governance review",
+            "url": "https://www.cbc.ca/news/canada/london/is-more-city-control-the-next-stop-for-london-transit-1.7426211"
+          }
+        }
+      ]
+    },
+    {
+      "title": "The unanswered $100-million north ask",
+      "body": [
+        {
+          "text": "The city's budget submission to Queen's Park asks for $100 million in capital for a north rapid-transit route up Wharncliffe and Western Road to a Masonville hub, deliberately different from the Richmond Street route rejected in 2019. Mayor Morgan put north first on ridership (\"the Masonville node is one of the busiest transit nodes that we have in the city\") and says the ask seeks \"a partnership where we share the costs equally even if they do change over time.\" Western political scientist Martin Horak's counterpoint: \"There was committed money, the city turned it down and the situation is now a little iffy.\"",
+          "source": {
+            "label": "CBC — the north BRT ask (Jan. 21, 2026)",
+            "url": "https://www.cbc.ca/news/canada/london/brt-north-9.7052931"
+          }
+        },
+        {
+          "text": "As of this research pass, no provincial response has been reported. An answer before October 26 would change the arithmetic of every BRT question on this page. Treat the ask's status as live.",
+          "source": {
+            "label": "CBC — the north BRT ask (Jan. 21, 2026)",
+            "url": "https://www.cbc.ca/news/canada/london/brt-north-9.7052931"
+          }
+        }
+      ]
+    },
+    {
+      "title": "What senior governments actually send",
+      "body": [
+        {
+          "text": "Provincial operating help arrives through one channel: the Ontario Gas Tax program. London's 2025–26 allocation is $10,158,287, and shrinking (2022–23: $11,052,415). LTC applies the full amount against conventional operating costs.",
+          "source": {
+            "label": "Ontario — 2025-26 gas tax allocations by municipality",
+            "url": "https://news.ontario.ca/en/backgrounder/1007343/2025-26-gas-tax-funding-by-municipality"
+          }
+        },
+        {
+          "text": "The permanent federal program, the Canada Public Transit Fund, gives London a Baseline allocation of $51,060,830 over ten years, about $5.1M a year from April 2026. Two hard strings in LTC's own reading: operating costs are ineligible, and the federal share is capped at 40% of eligible capital. Stacking across CPTF streams for one project is not allowed. The Zero Emission Transit Fund is closed; London received a $320,000 planning grant from it, and no capital.",
+          "source": {
+            "label": "Canada Public Transit Fund — baseline allocations",
+            "url": "https://housing-infrastructure.canada.ca/cptf-ftcc/bf-fb/allocations-eng.html"
+          }
+        },
+        {
+          "text": "Read those numbers against the wish list. Guaranteed senior money for London transit is roughly $10M a year of shrinking provincial gas tax plus $5.1M a year of capital-only federal baseline, against a Mobility Master Plan carrying $550–650M of transit capital. Everything larger is competitive, negotiated, or not yet answered. That gap is the honest context for every \"the province should pay\" answer this fall.",
+          "source": {
+            "label": "LTC Staff Report — Canada Public Transit Fund update",
+            "url": "https://www.londontransit.ca/staff-report-2-canadian-permanent-transit-fund-update/"
+          }
+        }
+      ]
+    }
+  ],
+  "chart": {
+    "title": "BRT money: what senior governments committed vs what London claimed",
+    "afterSection": "The BRT money, start to finish",
+    "note": "Committed = the 2018 offers (federal March 2018, provincial January 2018); claimed = the August/June 2019 funding package that replaced them. No official \"left on the table\" figure exists, so the split is shown, not a single number.",
+    "rows": [
+      {
+        "label": "Federal",
+        "promised": 204.9,
+        "delivered": 123,
+        "promisedLabel": "$204.9M committed",
+        "deliveredLabel": "$123M claimed"
+      },
+      {
+        "label": "Provincial",
+        "promised": 170,
+        "delivered": 103.5,
+        "promisedLabel": "$170M committed",
+        "deliveredLabel": "$103.5M claimed"
+      }
+    ],
+    "source": {
+      "label": "CBC — August 2019 funding package",
+      "url": "https://www.cbc.ca/news/canada/london/london-ontario-transit-projects-1.5257485"
+    }
+  },
+  "charts": [
+    {
+      "title": "Cost to add annual service hours: gross vs net of fares",
+      "afterSection": "Where London Transit stands today",
+      "note": "LTC's published growth-scenario price list (2024 dollars, annualized). Net is after farebox offset of about a seventh; operating dollars only, excluding fleet capital. Drawn from the \"More buses, more often\" option.",
+      "rows": [
+        {
+          "label": "22,000 hrs",
+          "promised": 2.4,
+          "delivered": 2.1,
+          "promisedLabel": "$2.4M gross",
+          "deliveredLabel": "$2.1M net"
+        },
+        {
+          "label": "35,000 hrs",
+          "promised": 4.6,
+          "delivered": 4.0,
+          "promisedLabel": "$4.6M gross",
+          "deliveredLabel": "$4.0M net"
+        },
+        {
+          "label": "50,000 hrs",
+          "promised": 6.6,
+          "delivered": 5.8,
+          "promisedLabel": "$6.6M gross",
+          "deliveredLabel": "$5.8M net"
+        }
+      ],
+      "source": {
+        "label": "LTC Staff Report #2 — 2024-2027 growth scenarios",
+        "url": "https://www.londontransit.ca/staff-report-2-2024-2027-growth-operating-budget-program/"
+      }
+    }
+  ],
+  "bars": [
+    {
+      "title": "LTC rides per year",
+      "note": "LTC attributes the 2025 drop to declining tuition-pass enrolment as international-student caps hit Fanshawe and Western, not to service cuts.",
+      "rows": [
+        {
+          "label": "2019",
+          "value": 24.9,
+          "display": "24.9M"
+        },
+        {
+          "label": "2024",
+          "value": 19.2,
+          "display": "19.2M"
+        },
+        {
+          "label": "2025",
+          "value": 17.5,
+          "display": "17.5M"
+        }
+      ],
+      "source": {
+        "label": "LTC 2025 Conventional Service Performance Report (PDF)",
+        "url": "https://www.londontransit.ca/wp-content/uploads/2026/04/Staff-Report-2-Conventional-Service-Report-without-signatures.pdf"
+      },
+      "afterSection": "Where London Transit stands today"
+    },
+    {
+      "title": "Provincial transit subsidy per resident",
+      "afterSection": "Where London Transit stands today",
+      "note": "Lowest in Ontario, per the Financial Accountability Office figures cited above.",
+      "rows": [
+        {
+          "label": "London",
+          "value": 18,
+          "display": "$18"
+        },
+        {
+          "label": "Ontario avg",
+          "value": 111,
+          "display": "$111"
+        }
+      ],
+      "source": {
+        "label": "FAO of Ontario — Provincial Transit Subsidies (2024)",
+        "url": "https://fao-on.org/en/report/transit-subsidies-2024/"
+      }
+    },
+    {
+      "title": "Capital cost per bus: electric vs diesel",
+      "afterSection": "What senior governments actually send",
+      "note": "LTC's own purchase process: about $2.6M per battery-electric bus all-in (10 buses plus 6 chargers, $25.96M) versus $926,859 for a 2025 diesel 40-footer. Capital cost per vehicle, not a senior-funding figure. Drawn from the \"Switch to electric buses\" option.",
+      "rows": [
+        {
+          "label": "Electric",
+          "value": 2.6,
+          "display": "$2.6M"
+        },
+        {
+          "label": "Diesel",
+          "value": 0.93,
+          "display": "$0.93M"
+        }
+      ],
+      "source": {
+        "label": "LTC — zero-emission bus procurement update",
+        "url": "https://www.londontransit.ca/staff-report-8-zero-emission-bus-procurement-update/"
+      }
+    }
+  ],
+  "options": [
+    {
+      "name": "Finish the BRT network",
+      "whatItIs": "Build the rapid-transit corridors council killed in 2019, starting with the north, the city's live $100-million ask at Queen's Park for a Wharncliffe/Western Road route to a Masonville hub. The 2019 north leg was priced at $147M; no official engineering estimate for a full north leg exists today.",
+      "evidenceFor": [
+        {
+          "text": "The closest comparison is York Region's Viva rapidways, BRT in mid-size Ontario. Year one posted +10% ridership on Highway 7 and +62% on Davis Drive, with transit travel times 15–39% faster.",
+          "source": {
+            "label": "Metrolinx — Viva rapidways results",
+            "url": "https://www.metrolinx.com/en/discover/bus-rapid-transit-in-york-region-opening-up-new-avenues"
+          }
+        },
+        {
+          "text": "Waterloo's ION LRT is the regional showcase: the region credits the central transit corridor with almost $5 billion in new development, 19 million-plus passengers, and corridor municipal taxes 75% above 2011, with the caveat that the development count starts in 2011, eight years before the trains ran.",
+          "source": {
+            "label": "Region of Waterloo — ION at five years",
+            "url": "https://aroundtheregion.ca/in-five-years-ion-light-rail-transformed-waterloo-region/"
+          }
+        },
+        {
+          "text": "The broader evidence is positive but not automatic: the U.S. national study of BRT development outcomes found station areas gained development share \"for most but not all systems.\"",
+          "source": {
+            "label": "National Study of BRT Development Outcomes (PDF)",
+            "url": "https://t4america.org/wp-content/uploads/2016/01/NATIONAL-STUDY-OF-BRT-DEVELOPMENT-OUTCOMES-11-30-15.pdf"
+          }
+        }
+      ],
+      "evidenceAgainst": [
+        {
+          "text": "Corridor capital does not guarantee riders. Mississauga's $528-million Transitway, completed 2017, lost about 91% of its ridership in the pandemic and was still declining year-over-year in 2024 (under 3 million riders January–September against 3.3 million-plus the year before) with standing criticism of its design and location.",
+          "source": {
+            "label": "INsauga — does anyone use the Transitway?",
+            "url": "https://www.insauga.com/do-people-use-the-500-million-mississauga-transitway/"
+          }
+        },
+        {
+          "text": "Construction disruption is London's lived experience: a Wellington Road pizza-shop owner's customer base was \"cut in half\" during Gateway construction, and there is no mechanism under the Municipal Act to compensate business losses.",
+          "source": {
+            "label": "CBC — businesses during BRT construction",
+            "url": "https://www.cbc.ca/news/canada/london/small-business-survival-major-construction-9.7148459"
+          }
+        },
+        {
+          "text": "The senior-money risk cuts both ways. The 2019 record shows committed money can die at council (5–8), and Mayor Morgan's own argument (that 2019's fixed contributions would have left the city holding overruns) shows senior \"matches\" don't cover rising costs. The $174.2M overrun on the legs that did get built is the local base rate.",
+          "source": {
+            "label": "CTV — the $174M overrun",
+            "url": "https://www.ctvnews.ca/london/article/londons-rapid-transit-project-faces-174m-cost-overrun/"
+          }
+        },
+        {
+          "text": "The capital-versus-service trade is real even though the pots differ: $100 million of capital equals roughly 15 years of LTC's 50,000-hour annual service-growth package at $6.6M a year gross (derived: capital and operating dollars come from different programs, but this is the trade councils actually argue about).",
+          "source": {
+            "label": "LTC Staff Report #2 — costed growth scenarios",
+            "url": "https://www.londontransit.ca/staff-report-2-2024-2027-growth-operating-budget-program/"
+          }
+        }
+      ],
+      "costElsewhere": [
+        {
+          "text": "York Region's rapidways: about 34 km and 38 stations for $1.8 billion in 2017 dollars, roughly $53 million per kilometre (derived), against London's entire remaining BRT budget of $454 million.",
+          "source": {
+            "label": "York Region Rapid Transit Corporation",
+            "url": "https://www.yrrtc.ca/y2FAQ"
+          }
+        },
+        {
+          "text": "Waterloo ION: 19 km for about $818 million plus roughly $50 million in estimated overruns, and its ridership has its own arc, 4.3 million in 2023 falling toward 3.6 million by late 2025.",
+          "source": {
+            "label": "Ion rapid transit — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ion_rapid_transit"
+          }
+        }
+      ],
+      "londonScale": {
+        "text": "The 2019 north leg was $147M. Statistics Canada's non-residential construction price index rose about 42% from early 2020 through Q3 2025, so a comparable scope would run roughly $205–210M today ($147M × ~1.42, derived, order-of-magnitude only; the proposed route is different, and no official estimate exists). The city's actual ask is $100M from the province toward whatever the full number turns out to be.",
+        "derivable": true,
+        "source": {
+          "label": "ICBA analysis of StatCan construction price index",
+          "url": "https://icba.ca/economics-blog/icba-economics-the-rising-cost-of-building-construction-in-canada"
+        }
+      },
+      "whoDecides": {
+        "jurisdiction": "shared-province",
+        "note": "Council starts the project and owns the local share; LTC operates. The capital hinges on the province (the unanswered $100M ask) and federal CPTF streams (40% cap, no stacking, operating ineligible). A councillor can vote for the route and the local share; the money that makes it real is advocacy."
+      }
+    },
+    {
+      "name": "More buses, more often",
+      "whatItIs": "Grow (or reshuffle) annual service hours into a high-frequency core network (15-minutes-or-better on main corridors) before or instead of corridor capital. The best-known implementations are Houston's 2015 network redesign and Auckland's 2012–2018 New Network.",
+      "evidenceFor": [
+        {
+          "text": "Houston METRO's 2015 System Reimagining, a near-budget-neutral redesign, added 4.5 million boardings (+6.8%) in year one (Saturdays +13%, Sundays +34%) with the honest breakdown that local bus alone was +1.2%, weekday bus slightly negative, and rail +16.6%.",
+          "source": {
+            "label": "Kinder Institute, Rice University",
+            "url": "https://kinder.rice.edu/urbanedge/year-after-bus-redesign-metro-houston-ridership"
+          }
+        },
+        {
+          "text": "The research says service is the strongest lever an agency controls. A 25-agency North American study (2002–2015) found revenue service kilometres a main driver of ridership. The standard elasticity references put service expansion at 0.6–1.0 and frequency around 0.5, against roughly −0.3 for fares. A dollar buys more ridership as service than as fare cuts.",
+          "source": {
+            "label": "Boisjoly et al., \"Invest in the ride\" (2018)",
+            "url": "https://ideas.repec.org/a/eee/transa/v116y2018icp434-445.html"
+          }
+        },
+        {
+          "text": "The local demand signal exists: LTC's 2024 budget ask cited 92% of routes reporting passenger loads over seat capacity, and \"full bus\" drive-bys were recorded throughout 2025.",
+          "source": {
+            "label": "CBC — LTC budget coverage",
+            "url": "https://www.cbc.ca/news/canada/london/service-cuts-loom-after-library-london-transit-shortchanged-in-mayor-s-budget-1.7105308"
+          }
+        }
+      ],
+      "evidenceAgainst": [
+        {
+          "text": "Redesigns create losers, and Houston is the cautionary half of its own success story: low-income communities lost 12 routes while non-low-income areas gained three (\"They've basically created a transit desert in low-income, minority areas\"), with longer walks and added transfers for the riders least able to absorb them.",
+          "source": {
+            "label": "Houston Press — the redesign's losers",
+            "url": "https://www.houstonpress.com/news/no-easy-ride-what-using-metros-new-bus-network-is-like-in-a-low-income-community-updated-7727049"
+          }
+        },
+        {
+          "text": "You can't buy hours you can't staff or maintain: LTC's 2021 \"perfect storm\" driver shortage suspended five routes, and the September 2025 mechanic shortage plus late bus deliveries cut nine more. Money is necessary, not sufficient.",
+          "source": {
+            "label": "CBC — September 2025 reductions",
+            "url": "https://www.cbc.ca/news/canada/london/riding-the-ltc-check-your-bus-schedule-as-temporary-service-reductions-route-suspensions-take-effect-1.7624444"
+          }
+        },
+        {
+          "text": "Operating money is the scarcest kind (the federal CPTF explicitly excludes it) and London's recent record is deferral. LTC asked for 25,000 growth hours in the 2024–2027 budget, the mayor's draft funded none, and council restored a partial package 8–7 ($18M over four years for 18,000 hours). At ~2.5% annual growth, that is below the Mobility Master Plan's own more-than-double-by-2050 trajectory.",
+          "source": {
+            "label": "CBC — council restores partial transit funding",
+            "url": "https://www.cbc.ca/news/canada/london/council-approves-more-transit-funding-shoots-down-pitch-to-move-8m-from-police-to-homeless-support-1.7116387"
+          }
+        }
+      ],
+      "costElsewhere": [
+        {
+          "text": "Houston's redesign was delivered \"without increasing the operating budget by much.\" The model's point is reshuffling before expansion. Auckland's south rollout posted +19% boardings in four months, but about three-quarters of that was transfers; growth in actual journeys was around 4%. Redesign numbers need careful reading everywhere.",
+          "source": {
+            "label": "Human Transit — Houston and Auckland results",
+            "url": "https://humantransit.org/2015/10/houston-good-ridership-news-on-the-new-network.html"
+          }
+        }
+      ],
+      "londonScale": {
+        "text": "LTC has already published London's price list (2024 dollars, annualized): 22,000 added hours costs $2.4M gross / $2.1M net of fares; 35,000 hours $4.6M / $4.0M; 50,000 hours $6.6M / $5.8M. That implies roughly $111 per service hour gross, about $95 net, with fares offsetting ~14% (derived from the table). These figures exclude fleet capital. The 50 expansion buses sit inside a separately reported ~$244M ten-year fleet need.",
+        "derivable": true,
+        "source": {
+          "label": "LTC Staff Report #2 — 2024-2027 growth scenarios",
+          "url": "https://www.londontransit.ca/staff-report-2-2024-2027-growth-operating-budget-program/"
+        }
+      },
+      "whoDecides": {
+        "jurisdiction": "city",
+        "note": "The option council most fully controls: LTC (currently five councillors) proposes, council funds through the levy, and fares offset about a seventh of each new hour. No senior government helps with operating costs, which is why this lever is both available and chronically underfunded."
+      }
+    },
+    {
+      "name": "Cheaper fares, or free rides",
+      "whatItIs": "Cut the price of riding: for everyone (fare-free), for target groups (subsidized passes; London already funds five such programs), or automatically once you ride enough (fare capping). The Commission (currently five councillors) sets fares; council sets the funding envelope.",
+      "evidenceFor": [
+        {
+          "text": "Fare-free genuinely moves access: in Kansas City's 2020 zero-fare experiment, a University of Kansas study found 17% of riders started riding because it was free and about 40% rode more. Tallinn, Estonia (the best-known residents-only case, running since 2013) saw usage rise 14% in year one, with improved low-income mobility.",
+          "source": {
+            "label": "University of Kansas — KC zero-fare study",
+            "url": "https://news.ku.edu/news/article/study-finds-kansas-city-fare-free-bus-policy-attracted-new-riders-increased-overall-use"
+          }
+        },
+        {
+          "text": "The closest Ontario comparison worked: Orangeville's fare-free pilot roughly doubled ridership (100,000 rides in 2019 toward an expected 263,000 in 2024) and was extended to 2027, because the forgone farebox was only ~$150,000 a year on a $1.2M budget. The caveat is the point: London's farebox is roughly 260 times Orangeville's, and none of this scales linearly.",
+          "source": {
+            "label": "Orangeville Citizen",
+            "url": "https://citizen.on.ca/orangeville-transit-more-than-doubles-ridership-since-offering-fare-free-service/"
+          }
+        },
+        {
+          "text": "Targeted relief is the model already running: the city (not LTC) funds five fare-subsidy programs (free children's and vision-impaired tickets, discounted senior tickets, youth passes, and the $72/month Income-Related Transit Pass) for just over $1.5 million a year, with uptake rising fast enough that staff flagged costs heading toward $1.7 million.",
+          "source": {
+            "label": "CBC — the rising cost of transit subsidies",
+            "url": "https://www.cbc.ca/news/canada/london/city-staff-are-flagging-the-rising-cost-of-transit-subsidies-but-disability-advocate-says-they-re-crucial-1.7271468"
+          }
+        }
+      ],
+      "evidenceAgainst": [
+        {
+          "text": "Kansas City is also the collapse case, and both halves belong in the record: when the backfill money ran out, council brought back a $2 fare in April 2025 AND cut frequency on most routes. Riders ended up paying again on a worse network. Fare-free without permanent replacement revenue is a loan against the service budget.",
+          "source": {
+            "label": "KCUR — fares return, frequency cut",
+            "url": "https://www.kcur.org/news/2025-04-04/kansas-city-will-reinstate-bus-fares-and-reduce-frequency-of-most-routes-under-funding-plan"
+          }
+        },
+        {
+          "text": "The elasticity arithmetic is stubborn: fare elasticity is around −0.3 (a 10% fare cut buys ~3% more riders) versus 0.5–1.0 for service. Even Tallinn's own researchers credited only 1.2 percentage points of its 14% usage increase to the fare change itself; the rest came from expanded transit lanes and frequency.",
+          "source": {
+            "label": "Cats, Susilo & Reimal — the Tallinn evaluation",
+            "url": "https://research.tudelft.nl/en/publications/the-prospects-of-fare-free-public-transport-evidence-from-tallinn/"
+          }
+        },
+        {
+          "text": "LTC's own stated position on fares as social policy: \"It is beyond the mandate and expertise of London Transit to effectively resolve broader social and community issues related to income distribution.\" Whoever wins inherits that institutional stance and decides whether to override it with levy dollars.",
+          "source": {
+            "label": "LTC Staff Report #1 — Fare Strategy",
+            "url": "https://www.londontransit.ca/staff-report-1-fare-strategy-2/"
+          }
+        }
+      ],
+      "costElsewhere": [
+        {
+          "text": "Kansas City's zero-fare policy cost about $8–9 million a year in foregone farebox, and it ended in fares plus service cuts when the money ran out. Orangeville's cost ~$150,000 a year, and survives. The difference between the two stories is almost entirely the size of the hole.",
+          "source": {
+            "label": "MARC — zero-fare impact analysis (PDF)",
+            "url": "https://www.marc.org/sites/default/files/2022-04/Transit-Zero-Fare-Impact-Analysis.pdf"
+          }
+        },
+        {
+          "text": "Fare capping is the cheaper cousin: Brampton makes rides free after 12 trips a week on PRESTO, GO discounts after ~41 monthly rides, and the TTC adds monthly capping in September 2026. LTC runs its own smart card, its Fare Strategy report contains no capping analysis, and whether its platform can support capping is not publicly documented.",
+          "source": {
+            "label": "Brampton Transit — fares",
+            "url": "https://www.brampton.ca/EN/residents/transit/Fares/Pages/TransitFares.aspx"
+          }
+        }
+      ],
+      "londonScale": {
+        "text": "The 2024 fare structure was designed to generate about $39.2 million a year, what full fare-free must permanently replace, plus unquantified capacity costs for the extra riders it attracts (not derivable). Replacing $39M of farebox on the levy would be a more-than-50% jump on the city's $69.5M transit contribution (derived). Targeted versions are orders of magnitude cheaper: the existing five-program subsidy line is ~$1.5M a year.",
+        "derivable": true,
+        "source": {
+          "label": "LTC Staff Report #5 — Fare Adjustment Impacts",
+          "url": "https://www.londontransit.ca/staff-report-5-fare-adjustment-impacts-2/"
+        }
+      },
+      "whoDecides": {
+        "jurisdiction": "city",
+        "note": "Entirely local: the Commission (currently five councillors) sets fares, council sets the envelope, and the existing $1.5M subsidy line is the precedent for buying fare relief with levy dollars. The constraint isn't jurisdiction. It's the $39M hole and what fills it, permanently."
+      }
+    },
+    {
+      "name": "On-demand vans instead of empty buses",
+      "whatItIs": "App-booked, flexible-route shared vans replacing or topping up fixed routes where buses run nearly empty: industrial parks, late nights, new subdivisions. LTC has already studied the terrain: its Industrial Service review of routes 30, 36, and 37 assessed dial-a-ride, employer shuttles, and industrial trippers, all requiring employer partnerships.",
+      "evidenceFor": [
+        {
+          "text": "Under narrow conditions it works: Belleville's 2018 conversion of a nearly-empty fixed night route to on-demand saw monthly ridership rise 300% and riders per vehicle-hour go from 6 to over 30, at about $4.25 per ride, with the caveat that the figures are vendor-published (an independent University of Toronto rider survey exists alongside them).",
+          "source": {
+            "label": "Pantonium — Belleville results (vendor-published)",
+            "url": "https://pantonium.com/initial-results-from-belleville-on-demand-transit/"
+          }
+        },
+        {
+          "text": "It is now a normal Ontario tool at regular fares: Durham Region Transit and York Region both run on-demand zones inside their regular networks, though neither publishes per-trip operating cost, which is telling in itself.",
+          "source": {
+            "label": "Durham Region Transit — On Demand",
+            "url": "https://www.durhamregiontransit.com/en/routes-and-schedules/on-demand-service.aspx"
+          }
+        }
+      ],
+      "evidenceAgainst": [
+        {
+          "text": "Innisfil is the canonical Ontario warning: its subsidized-Uber model saw the per-trip subsidy rise from $8.70 (2022) to $10.56 (2023), the town's bill hit $1.8 million in 2024 ($400,000 more than the year before), and record ridership drove costs UP, forcing trip caps and a 2026 restructure. The structural point: on-demand gets more expensive per rider as it succeeds, the opposite of fixed-route economics.",
+          "source": {
+            "label": "InnisfilToday — record rides drove up costs",
+            "url": "https://www.innisfiltoday.ca/local-news/record-rides-drove-up-cost-for-innisfil-transit-last-year-town-says-9218277"
+          }
+        },
+        {
+          "text": "At big-city scale the numbers get worse: LA Metro's microtransit subsidy has been reported around $43 per ride, and TransitCenter's standing critique is that microtransit costs agencies far more than an average bus route. The fair framing (Jarrett Walker's): it is a coverage tool for places fixed routes can't justify, not a ridership tool.",
+          "source": {
+            "label": "Governing — microtransit's drawbacks",
+            "url": "https://www.governing.com/transportation/microtransit-has-broad-appeal-despite-clear-drawbacks"
+          }
+        },
+        {
+          "text": "The comparison every proposal must survive: LTC's conventional operating cost is $5.09 per ride. An on-demand pitch that can't beat that number in a specific zone, or justify exceeding it, is a service cut wearing an app.",
+          "source": {
+            "label": "LTC 2024 Annual Report (PDF)",
+            "url": "https://www.londontransit.ca/wp-content/uploads/2025/06/2024-LTC-Annual-Report-pdfa.pdf"
+          }
+        }
+      ],
+      "costElsewhere": [
+        {
+          "text": "The honest range where tried: Belleville ~$4.25/ride (replacing a near-empty night route; the best case, vendor-reported), Innisfil $10.56/trip subsidy and climbing (general service; the warning case), LA Metro ~$43/ride (big-city zones; the worst case). Where a London pilot lands depends entirely on what it replaces.",
+          "source": {
+            "label": "BarrieToday — Innisfil's 2026 restructure",
+            "url": "https://www.barrietoday.com/local-news/innisfil-scrapping-transit-hubs-rolling-out-higher-costs-for-lengthier-uber-trips-12378633"
+          }
+        }
+      ],
+      "londonScale": {
+        "text": "Not derivable. LTC's Industrial Service review found routes 30/36/37 struggling against the agency's 50% cost-recovery threshold and sketched three flexible models, all needing employer partnerships, but no London per-ride cost exists until LTC costs a specific pilot. A candidate proposing on-demand service owes voters the zone, the service it replaces, and the per-trip cost ceiling at which they'd shut it down.",
+        "derivable": false,
+        "source": {
+          "label": "LTC — Industrial Service review, final report",
+          "url": "https://www.londontransit.ca/industrial-service-industry-review-final-report/"
+        }
+      },
+      "whoDecides": {
+        "jurisdiction": "city",
+        "note": "LTC's service plan and buying decisions (established vendors run Brampton, Hamilton, York, and Belleville deployments); council funds the envelope. Fully local. The discipline required is honest per-trip accounting, not permission."
+      }
+    },
+    {
+      "name": "Fund the paratransit gap",
+      "whatItIs": "Fund specialized (door-to-door, pre-booked) transit so demand is actually met. The gap is in LTC's own reports: 18 unaccommodated trip requests a day in July–August 2025 rising to 65 a day in September, plus 373 standing subscription requests it could not take on, concentrated in weekday work, program, and medical hours.",
+      "evidenceFor": [
+        {
+          "text": "The legal floor makes this a genuine choice: Ontario's accessibility regulation (O. Reg. 191/11) requires fare parity, hours matching conventional service, and no trip caps, but it does not require that every requested trip be accommodated. A candidate can legally preside over 65 unmet trips a day; the ballot question is whether they choose to.",
+          "source": {
+            "label": "O. Reg. 191/11 — Integrated Accessibility Standards",
+            "url": "https://www.ontario.ca/laws/regulation/110191"
+          }
+        },
+        {
+          "text": "The demand is not an outlier problem: LTC already delivers more specialized service than its Ontario peers (0.4 hours per capita versus a 0.3 peer average, 0.7 trips per capita versus 0.4) and still cannot meet demand. On the published numbers this is a growth file, not a mismanagement file.",
+          "source": {
+            "label": "LTC 2024 Annual Report (PDF)",
+            "url": "https://www.londontransit.ca/wp-content/uploads/2025/06/2024-LTC-Annual-Report-pdfa.pdf"
+          }
+        },
+        {
+          "text": "The cheapest paratransit trip is the one that becomes a regular-bus trip: LTC's own plan notes specialized demand falls in summer \"as the weather-related barriers associated with the use of accessible conventional service diminish.\" Snow-cleared stops and accessible regular routes are a paratransit-demand lever at a fraction of the cost of dedicated vehicles.",
+          "source": {
+            "label": "LTC Draft 2026 Specialized Service Plan (PDF)",
+            "url": "https://www.londontransit.ca/wp-content/uploads/2025/10/Staff-Report-13-2026-Draft-Specialized-Service-Plan.pdf"
+          }
+        }
+      ],
+      "evidenceAgainst": [
+        {
+          "text": "The unit economics are the hardest in transit: London's specialized service runs roughly $52–58 gross per trip (derived: the $18.1M 2026 budget against ~310–348K annual trips; LTC publishes no per-trip figure) versus $5.09 per conventional ride, roughly 10 to 1. Meeting every trip request is an expensive promise and deserves to be costed as one.",
+          "source": {
+            "label": "LTC Staff Report #12 — 2026 Operating Budget",
+            "url": "https://www.londontransit.ca/staff-report-12-2026-operating-budget-program-2/"
+          }
+        },
+        {
+          "text": "Growth is already funded and the gap persists anyway: the multi-year budget added 10,000 specialized hours in each of 2024–2026, with 8,000 more in 2027, and September 2025 still saw 65 unmet daily requests. \"More of the same ramp\" has a documented record of not closing the gap.",
+          "source": {
+            "label": "LTC Draft 2026 Specialized Service Plan (PDF)",
+            "url": "https://www.londontransit.ca/wp-content/uploads/2025/10/Staff-Report-13-2026-Draft-Specialized-Service-Plan.pdf"
+          }
+        }
+      ],
+      "costElsewhere": [
+        {
+          "text": "Toronto's Wheel-Trans ran $25.98 per trip against a $0.35 conventional subsidy in OHRC consultation-era figures (early 2000s, date them accordingly); North American paratransit now averages roughly US$45–50 per trip in industry reporting. London's derived $52–58 is not out of line; it is what this service costs everywhere.",
+          "source": {
+            "label": "OHRC — para-transit programs consultation",
+            "url": "https://www.ohrc.on.ca/en/whether-para-transit-services-provided-public-transit-services-cities-toronto-hamilton-london-and/para-transit-programs"
+          }
+        }
+      ],
+      "londonScale": {
+        "text": "The 2026 specialized budget is $18.14M in expenditures against $932K in revenue, about $17.2M net on the levy (derived), implying roughly $103 per service hour gross ($18.14M ÷ ~175K hours; derived, order of magnitude only). A candidate promising to close the gap owes voters two numbers: the daily unaccommodated count they consider acceptable, and how many added hours at ~$100+/hour they will fund to reach it.",
+        "derivable": true,
+        "source": {
+          "label": "LTC Staff Report #12 — 2026 Operating Budget",
+          "url": "https://www.londontransit.ca/staff-report-12-2026-operating-budget-program-2/"
+        }
+      },
+      "whoDecides": {
+        "jurisdiction": "shared-province",
+        "note": "Council funds the specialized envelope and LTC allocates hours; the province sets the legal floor through AODA/IASR (parity, no trip caps, but no right to every trip). The gap above the legal floor is a pure council choice."
+      }
+    },
+    {
+      "name": "Switch to electric buses",
+      "whatItIs": "Replace diesel buses with battery-electric. Correct the common premise first: LTC has zero electric buses in service as of mid-2026. The live program is a joint purchase of 10 battery-electric buses plus chargers; the RFP closed October 2025 and the contract-award recommendation was expected in Q2 2026, a decision landing essentially at election time, with only 50% of the cost (the city's share) confirmed as funded.",
+      "evidenceFor": [
+        {
+          "text": "The operating case, per the federal lender financing the transitions: the Canada Infrastructure Bank says lifetime fueling and maintenance costs \"could be up to 50 per cent lower than a diesel bus,\" with roughly 115 tonnes of CO2 avoided per bus per year. Note the CIB is an interested party, and its loans are repaid only from actual savings versus diesel.",
+          "source": {
+            "label": "Canada Infrastructure Bank — Ottawa ZEB investment",
+            "url": "https://cib-bic.ca/en/medias/articles/canada-infrastructure-bank-and-city-of-ottawa-achieve-financial-close-on-380-million-investment-toward-oc-transpo-zero-emission-buses/"
+          }
+        },
+        {
+          "text": "The peer wave is real and financed: TTC is buying 340 battery-electric buses with a joint $700M city-federal package; Ottawa closed CIB financing of up to $380M; Brampton up to $400M for 450 buses; Calgary $165M. London deciding to electrify would not be London going first.",
+          "source": {
+            "label": "CIB — Brampton 450-bus investment",
+            "url": "https://cib-bic.ca/en/medias/articles/the-canada-infrastructure-bank-will-invest-up-to-400-million-towards-the-city-of-bramptons-450-zero-emission-bus-transition/"
+          }
+        }
+      ],
+      "evidenceAgainst": [
+        {
+          "text": "Edmonton is the Canadian cautionary tale: 60 Proterra buses, the manufacturer bankrupt by 2023, one November 2023 morning when only 16 of 60 could roll, failures on range, battery life, and durability, $1.3M-plus in fixes, and a city claim against Proterra that grew to $82 million. Technology and vendor risk on this file is not hypothetical.",
+          "source": {
+            "label": "CBC — Edmonton's Proterra fleet",
+            "url": "https://www.cbc.ca/news/canada/edmonton/edmonton-buses-proterra-1.7035186"
+          }
+        },
+        {
+          "text": "LTC's own strategy carries the cost case against: full-fleet conversion needs ~20 extra buses just to hold current service, $13.4–15M in charging capital, garage grid connections from $100K to $10M, and roughly $16 million more per year than like-for-like diesel, about 2.4 times the entire 50,000-hour service-growth package (derived).",
+          "source": {
+            "label": "LTC — ZEB Implementation Strategy",
+            "url": "https://www.londontransit.ca/staff-report-1-zero-emission-bus-implementation-strategy/"
+          }
+        },
+        {
+          "text": "Meanwhile the actual 2026 fleet decision went the other way: LTC's 2026 bus orders are 100% diesel (29 buses for $27.9 million) and the federal Zero Emission Transit Fund is closed; London received a $320,000 planning grant from it and no capital. Half the e-bus pilot's cost has no identified funder.",
+          "source": {
+            "label": "LTC — 2026 bus replacement and expansion programs",
+            "url": "https://www.londontransit.ca/staff-report-1-2026-bus-replacement-and-expansion-programs/"
+          }
+        }
+      ],
+      "costElsewhere": [
+        {
+          "text": "The unit prices, from LTC's own purchase process: $25.96M for 10 e-buses and 6 chargers (about $2.6M per bus all-in) versus $926,859 for a 2025 diesel 40-footer. The same $26M buys roughly 28 diesel buses (derived). That is the trade on the table, in London's own numbers.",
+          "source": {
+            "label": "LTC — zero-emission bus procurement update",
+            "url": "https://www.londontransit.ca/staff-report-8-zero-emission-bus-procurement-update/"
+          }
+        }
+      ],
+      "londonScale": {
+        "text": "The pilot is $25.96M for 10 buses and chargers, half unfunded, with the award decision landing around the election. Full electrification per LTC's strategy: ~$16M a year above diesel, ~20 extra buses, up to $10M in grid work, against a fleet that separately needs 220 new buses (~$244M) over ten years for renewal and growth. Proceed, pause, or redirect is a real three-way choice, and each branch has a named price.",
+        "derivable": true,
+        "source": {
+          "label": "LTC — ZEB procurement update",
+          "url": "https://www.londontransit.ca/staff-report-8-zero-emission-bus-procurement-update/"
+        }
+      },
+      "whoDecides": {
+        "jurisdiction": "shared-federal",
+        "note": "Council approves LTC's capital envelope and the city's 50% is the only confirmed money; the federal side (CIB loans, CPTF capital at a 40% cap, the closed ZETF) determines whether the other half exists. A councillor votes the local share; the business case lives or dies on federal programs."
+      }
+    },
+    {
+      "name": "Build homes where the buses run",
+      "whatItIs": "Zone for density along corridors, cut parking minimums, and approve towers at stations, so the transit London has, and is building at $454M, has riders. This is the one option with no capital price tag: its cost is administrative and political.",
+      "evidenceFor": [
+        {
+          "text": "The framework is already built: parking minimums were removed in 2022 in the Downtown, Transit Village, Rapid Transit Corridor, and Main Street place types; station-area zoning approved in September 2024 allows up to 45 storeys downtown, 35 in Transit Villages, and 25 on rapid-transit corridors; and council voted unanimously on August 29, 2023 to permit four units as-of-right on residential lots, a vote that came just before, and helped land, Canada's first Housing Accelerator deal ($74M, signed September 13, 2023).",
+          "source": {
+            "label": "City of London — PMTSA zoning review (PDF)",
+            "url": "https://london.ca/sites/default/files/2024-09/FINAL%20OZ-9749%20PMTSA%20Zoning%20Review%20(KK).pdf"
+          }
+        },
+        {
+          "text": "The standard evidence says proximity works: Ewing and Cervero's meta-analysis (the field's benchmark citation) finds transit use most strongly linked to how close people live to transit and to street-network design. (The same study's honest half: every built-environment elasticity is 0.39 or less, and raw density alone is a weak lever. Use both halves.)",
+          "source": {
+            "label": "Ewing & Cervero — Travel and the Built Environment",
+            "url": "https://www.tandfonline.com/doi/abs/10.1080/01944361003766766"
+          }
+        },
+        {
+          "text": "It is already arriving on London's corridors without subsidy: a pair of 32- and 30-storey towers with 568 units has been proposed on White Oaks Mall parking frontage, \"right on the under-construction BRT route.\"",
+          "source": {
+            "label": "CBC — White Oaks towers proposal",
+            "url": "https://www.cbc.ca/news/canada/london/pair-of-towers-30-plus-storeys-high-are-planned-for-white-oaks-mall-and-that-s-just-the-start-1.7171978"
+          }
+        }
+      ],
+      "evidenceAgainst": [
+        {
+          "text": "Zoned capacity is not built units, and London's own record proves it: the London Plan targets 45% of new units inside the built-area boundary, and the city missed its 2022 intensification target by half. Nothing about approving heights compels anyone to build them, and no count of fourplexes actually built since the 2023 as-of-right change has been published.",
+          "source": {
+            "label": "CTV — intensification target missed by half",
+            "url": "https://www.ctvnews.ca/london/article/london-plan-preaches-housing-intensification-but-city-hall-missed-2022-target-by-half"
+          }
+        },
+        {
+          "text": "The timeline mismatch is structural: density takes decades to become ridership, and density without service is car-dependent density. The city's own climate materials concede the municipality directly controls only ~4% of community emissions while its land-use and transport decisions influence ~70%. Influence, not control, is the honest verb for this option.",
+          "source": {
+            "label": "City of London — climate engagement materials",
+            "url": "https://getinvolved.london.ca/climate"
+          }
+        },
+        {
+          "text": "The political cost arrives even in the easiest cases: the White Oaks towers sit on mall parking on a BRT corridor (as unobjectionable as intensification gets) and the ward councillor still prefaced support with \"I know not everyone will agree with me.\" Candidates promising corridor density should be asked about the first tower vote, not the principle.",
+          "source": {
+            "label": "CBC — White Oaks towers proposal",
+            "url": "https://www.cbc.ca/news/canada/london/pair-of-towers-30-plus-storeys-high-are-planned-for-white-oaks-mall-and-that-s-just-the-start-1.7171978"
+          }
+        }
+      ],
+      "costElsewhere": [
+        {
+          "text": "Vancouver's Canada Line passed 100,000 riders a day three years ahead of projections amid the Cambie-corridor rezoning, the strongest Canadian demonstration that corridor land use and ridership feed each other when both actually happen.",
+          "source": {
+            "label": "Daily Hive — Canada Line ridership",
+            "url": "https://dailyhive.com/vancouver/canada-line-ridership"
+          }
+        },
+        {
+          "text": "The provincial floor already binds London anyway: PPS 2024 (in force October 2024) sets minimum station-area densities of 160 residents-plus-jobs per hectare for BRT corridors. Some of this option is no longer optional. The live question is whether council approves at the floor or above it.",
+          "source": {
+            "label": "PPS 2024 summary of changes",
+            "url": "https://overlandllp.ca/blog/pps-2024-summary-key-changes"
+          }
+        }
+      ],
+      "londonScale": {
+        "text": "Not derivable as a dollar figure, by the option's nature: the zoning is enacted, the parking minimums are gone, and the capital cost is zero. The scale question is counting, not costing (corridor units approved and built per year) and the city publishes no zoned-capacity-versus-built-units tracker. The checkable candidate commitment here is a voting rule for corridor towers, not a budget line.",
+        "derivable": false,
+        "source": {
+          "label": "London Plan — official plan",
+          "url": "https://london.ca/government/council-civic-administration/master-plans-strategies/london-plan-official-plan"
+        }
+      },
+      "whoDecides": {
+        "jurisdiction": "city",
+        "note": "Council alone enacts zoning under the Planning Act; the province constrains from below via PPS 2024 minimums, and appeals go to the Ontario Land Tribunal. The only option on this page a council majority can execute without asking anyone for money."
+      }
+    },
+    {
+      "name": "GO trains back to London",
+      "whatItIs": "Rail or bus service connecting London to Toronto and Kitchener beyond Via Rail's existing corridor service. Jurisdiction first, because it decides everything: Metrolinx and the province decide service, CN owns the track east of Kitchener, and London can lobby and fund station-side improvements, at most. The 2021–2023 GO pilot began and ended by provincial decision.",
+      "evidenceFor": [
+        {
+          "text": "The province is actively extending the corridor toward London: Metrolinx bought 53 km of CN's Guelph Subdivision for $76M in 2014, its October 2025 agreement with CN targets two-way hourly service to Kitchener, and daily GO round trips reached Stratford on July 6, 2026. The realistic ask has shrunk from \"restore the pilot\" to \"extend Stratford service one more segment.\"",
+          "source": {
+            "label": "CP24 — GO service returning to Stratford",
+            "url": "https://www.cp24.com/politics/queens-park/2026/04/17/go-train-service-returning-to-stratford-with-daily-trips-to-toronto/"
+          }
+        },
+        {
+          "text": "Regional advocacy machinery exists and London sits inside it: the Western Ontario Wardens' Caucus runs a standing connecting-southwest-ontario campaign, and Mayor Morgan says he doesn't care who runs the train: \"I don't care what the name of the train is, frankly... it is the rail service that is important.\"",
+          "source": {
+            "label": "Western Ontario Wardens' Caucus",
+            "url": "https://wowc.ca/projects/connecting-southwest-ontario/"
+          }
+        }
+      ],
+      "evidenceAgainst": [
+        {
+          "text": "The pilot's record is the strongest argument that a bad train is worse than no train: roughly 300 weekly trips on average in year one (about 60 boardings a day systemwide, per a Metrolinx report obtained by FOI, more than half of it redacted), with riders citing the ~5 a.m. departure, no weekend service, and a four-hour trip on track limited to about 50 km/h. Via Rail does London–Toronto in 2h09–2h36, roughly six times a day.",
+          "source": {
+            "label": "CBC — the FOI'd Metrolinx pilot report",
+            "url": "https://www.cbc.ca/news/canada/london/london-go-transit-metrolinx-final-report-1.7078430"
+          }
+        },
+        {
+          "text": "The hard constraints have not moved: Kitchener–London remains CN's line, Metrolinx's current CN agreement targets hourly service to Kitchener (not beyond) and Alto, the federal high-speed rail project, is Toronto–Québec City only; southwestern Ontario is outside its scope. No amount of London council resolve changes those three facts.",
+          "source": {
+            "label": "Alto — frequently asked questions",
+            "url": "https://www.altotrain.ca/en/frequently-asked-questions"
+          }
+        },
+        {
+          "text": "A telling gap in the local record: no formal 2024–2026 London council motion demanding GO's return was found in this research. Candidates campaigning on GO trains should be asked why the current council never formally asked, and whether they would move the motion themselves.",
+          "source": {
+            "label": "Global News — Via returns, GO exits",
+            "url": "https://globalnews.ca/news/9804720/via-rail-service-return-go-train-exits-london-ont/"
+          }
+        }
+      ],
+      "costElsewhere": [
+        {
+          "text": "What corridor control costs when the province wants it: Metrolinx paid $76 million for 53 km of CN track to Kitchener in 2014. What the intercity-bus alternative costs the province: Community Transportation grants max out at $1.5M. Since Greyhound's 2021 exit, FlixBus, Megabus, and Onex serve London–Toronto commercially.",
+          "source": {
+            "label": "Transit Toronto — the Metrolinx CN purchase",
+            "url": "https://transittoronto.ca/archives/weblog/2014/09/29-metrolinx_.shtml"
+          }
+        }
+      ],
+      "londonScale": {
+        "text": "Not derivable. No public costing exists for a Stratford-to-London extension, and the spending decision would be Metrolinx's and the province's, not London's. The city's honest toolkit is motions, intergovernmental advocacy through WOWC, and city money for station-side improvements. That is the full list.",
+        "derivable": false,
+        "source": {
+          "label": "Kitchener line — corridor ownership",
+          "url": "https://en.wikipedia.org/wiki/Kitchener_line"
+        }
+      },
+      "whoDecides": {
+        "jurisdiction": "province",
+        "note": "Metrolinx and the province decide service; CN owns the track; Via and the federal government run the actual current rail service. A London councillor can vote for a motion and station-side spending. Everything else is advocacy, and candidates should be graded on whether they say so."
+      }
+    }
+  ],
+  "askYourCandidates": [
+    "The province still hasn't answered the city's ask for the north rapid-transit route, and council once turned down money that was already on the table for it. If Queen's Park says no, do you still build north, and with whose money?",
+    "No senior government pays the day-to-day cost of running buses, and fares cover only a small share of new service, so the rest lands on the tax levy. Are you willing to raise the levy to add service, and roughly how much, or hold service where it is?",
+    "Much of the electric-bus plan has no funder yet, and the federal fund that used to help is closed. If the money doesn't come, do you buy electric anyway, buy diesel, or wait?",
+    "Right now councillors themselves run London Transit, after the citizen commission was scrapped. Should elected councillors keep running the buses, should a citizen board come back, or something else, and why?",
+    "Many riders say the bus doesn't show up on time, and routes have been cut over staffing and delivery problems. What actually fixes that for the rider waiting in the cold, and is your fix money, hiring, or something else?",
+    "London already helps people who struggle to afford the bus through targeted subsidy programs. If you want to make riding cheaper, do you grow that targeted help or cut fares for everyone, and what does your choice cost the budget?"
+  ],
+  "notSourced": [
+    "An official current cost estimate for a full north BRT leg: only the $100M ask exists; the $205–210M on this page is an inflation-index derivation, not an engineering number.",
+    "LTC's fully-allocated average cost per service hour: only the marginal ~$111/hour is derivable from the published growth table.",
+    "A single official \"money left on the table in 2019\" figure: only the derived split ($204.9M federal allocated vs $123M claimed; $170M provincial vs $103.5M) is supportable.",
+    "Route-level ridership for the Downtown Loop corridors or Route 2 Dundas: no corridor-level ridership is published.",
+    "The interim council-run commission's reported end date (Nov. 14, 2026): one student-paper source only; the official LTC page shows five councillors and no end date.",
+    "A formal LTC on-time-performance metric: the only public reliability number is the customer survey (46% agree buses run on time).",
+    "The capacity cost of full fare-free in London (extra buses and drivers for induced demand): fare-free is presented as ~$39M/yr of farebox replacement PLUS unquantified capacity costs.",
+    "Whether LTC's smart-card platform can support fare capping: no public document addresses it.",
+    "Any city or LTC costing of fare-free transit for youth or seniors: council interest is verified; no costing was ever published.",
+    "Kansas City operator-assault or security claims as a driver of the fare-free retreat: widely asserted; the verified drivers are the funding shortfall and the council ordinance.",
+    "Whether LTC applied to the federal ZETF capital stream and was refused: LTC says only that the fund is \"no longer available.\"",
+    "Per-trip operating costs for Durham Region and York Region on-demand services: fares are published, unit costs are not.",
+    "Per-train London-only GO pilot rider counts: only the FOI'd ~300-weekly-trips systemwide average is verified.",
+    "A formal London council motion (2024–2026) requesting GO service restoration: none was found.",
+    "London's zoned-capacity-versus-built-units gap, including any count of fourplexes actually built since the 2023 as-of-right change."
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "number": 10,
+  "title": "Ward 10",
+  "region": "Southwest London: Westmount (new boundaries unconfirmed)",
+  "seatStatus": "open",
+  "researchedDate": "July 2, 2026 · updated July 3, 2026",
+  "glance": "The big question in Ward 10: councillor Paul Van Meerbergen wasn't on the candidate list as of July 3, no source says he's retiring, and nominations stay open until August 21. He may simply not have filed yet. Three candidates have: Juman Al-Jumaili, Alex Moore, and Lois Margaret Ward. So far the race is about development, from the pace at Westmount Mall to the shelved Wonderland Road widening. New boundary lines weren't confirmed in this research.",
+  "issues": [
+    {
+      "jurisdiction": "city",
+      "title": "When what's built isn't what was approved",
+      "situation": "Candidate Alex Moore's platform explicitly opposes \"post-approval (bait-and-switch) changes to developments,\" suggesting this has been a live local frustration, though no specific Ward 10 case was independently verified in this research.",
+      "ask": "Name one change you'd make so what gets built matches what council approved."
+    },
+    {
+      "jurisdiction": "city",
+      "title": "What's happening at Westmount Mall?",
+      "situation": "Development pace and quality in the Westmount area is a live local frustration. Candidate Lois Margaret Ward told CBC News she is unhappy with the pace of development at Westmount Mall, saying \"there's been some unwise choices\" and calling for development to be \"managed a little more intelligently.\"",
+      "ask": "What would you support, and what would you block, in the next phase of development around Westmount Mall?"
+    },
+    {
+      "jurisdiction": "city",
+      "title": "Wonderland Road's future",
+      "situation": "Council halted a roughly $212-million plan to widen Wonderland Road to six lanes in September 2021 over climate and environmental concerns, and the road's role has been folded into the city's long-range Mobility Master Plan. What happens to the road that cuts the ward in half is still an open question.",
+      "honestNumbers": {
+        "text": "The \"Discover Wonderland\" environmental assessment carried a roughly $212-million price tag; council halted it on a 9–5 vote in September 2021.",
+        "source": {
+          "label": "CBC News",
+          "url": "https://www.cbc.ca/news/canada/london/council-pulls-over-212-million-plan-to-widen-wonderland-road-1.6176175"
+        }
+      },
+      "ask": "Should the city revive, redesign, or permanently shelve the Wonderland Road widening?"
+    },
+    {
+      "jurisdiction": "shared-province",
+      "title": "The big three: homelessness, safety, roads",
+      "situation": "A non-scientific CBC London reader survey of 330+ respondents ahead of the 2026 election found homelessness, open drug use and roads as the top-ranked concerns citywide, with affordability, crime and transit also ranking high. This is citywide data, not a Ward 10 measurement.",
+      "ask": "Name one thing you'd fund on homelessness or open drug use that's actually council's to decide."
+    }
+  ],
+  "candidates": [
+    {
+      "slug": "juman-al-jumaili",
+      "name": "Juman Al-Jumaili",
+      "initials": "JA",
+      "bio": "Registered candidate for Ward 10 on the City of London's official candidate list; no public platform or confirmed biographical details were found in this research.",
+      "specificity": {
+        "kind": "no-platform",
+        "checkedDate": "July 3, 2026"
+      },
+      "platform": [],
+      "questionnaire": {
+        "kind": "not-sent"
+      },
+      "links": [
+        {
+          "label": "WEBSITE (PLACEHOLDER)",
+          "url": "https://votejuman.ca"
+        },
+        {
+          "label": "EMAIL",
+          "url": "mailto:info@votejuman.ca"
+        }
+      ],
+      "cautions": [
+        "Her campaign domain (votejuman.ca) displayed only a \"Launching Soon\" placeholder with a contact form when re-fetched July 3, 2026, still no bio or platform content.",
+        {
+          "text": "Her registration, email and ward are confirmed on the City of London's official List of Candidates.",
+          "source": {
+            "label": "City of London — List of Candidates",
+            "url": "https://london.ca/government/council-civic-administration/elections/list-candidates"
+          }
+        },
+        "A LinkedIn profile under this name shows a connection to the London Cross Cultural Learner Centre, but the identity match and role could not be independently confirmed; it is not stated as fact here."
+      ]
+    },
+    {
+      "slug": "alex-moore",
+      "name": "Alex Moore",
+      "initials": "AM",
+      "bio": "Self-described small business owner and long-time London resident with sales and operations management experience and over 20 years coaching martial arts, making what appears to be his first run for council.",
+      "specificity": {
+        "kind": "counted",
+        "concrete": 0,
+        "aspirational": 4
+      },
+      "platform": [
+        {
+          "text": "Commits to regular Ward 10 updates through the year and \"consistent town halls (in-person and virtual),\" with transparent communication on major votes and decisions.",
+          "kind": "aspirational",
+          "source": {
+            "label": "Campaign site",
+            "url": "https://alexmooreward10.ca"
+          },
+          "note": "no stated frequency beyond \"consistent\""
+        },
+        {
+          "text": "Advocates \"coordinated approaches to housing, health care, and recovery,\" pledging to work with provincial and community partners to strengthen local resources and treatment access.",
+          "kind": "aspirational",
+          "source": {
+            "label": "Campaign site",
+            "url": "https://alexmooreward10.ca"
+          }
+        },
+        {
+          "text": "Opposes \"post-approval (bait-and-switch) changes to developments,\" while supporting \"well-planned, sustainable\" housing growth.",
+          "kind": "aspirational",
+          "source": {
+            "label": "Campaign site",
+            "url": "https://alexmooreward10.ca"
+          },
+          "note": "clear stance, but no mechanism or process change specified"
+        },
+        {
+          "text": "Calls for transparency and \"clear connections between spending and results,\" prioritizing essential services.",
+          "kind": "aspirational",
+          "source": {
+            "label": "Campaign site",
+            "url": "https://alexmooreward10.ca"
+          }
+        }
+      ],
+      "questionnaire": {
+        "kind": "not-sent"
+      },
+      "links": [
+        {
+          "label": "WEBSITE",
+          "url": "https://alexmooreward10.ca"
+        },
+        {
+          "label": "EMAIL",
+          "url": "mailto:alexmooreward10@gmail.com"
+        },
+        {
+          "label": "PHONE",
+          "url": "tel:226-289-7402"
+        }
+      ],
+      "cautions": [
+        "All biographical claims are sourced to his own campaign site; none were independently corroborated by third-party sources in this research."
+      ]
+    },
+    {
+      "slug": "lois-margaret-ward",
+      "name": "Lois Margaret Ward",
+      "initials": "LW",
+      "bio": "Described by CBC News as a long-time west London resident who lives and works in Ward 10; no professional background beyond this was found.",
+      "specificity": {
+        "kind": "counted",
+        "concrete": 0,
+        "aspirational": 1
+      },
+      "platform": [
+        {
+          "text": "Wants development \"managed a little more intelligently,\" saying \"there's been some unwise choices\" and citing the pace of development at Westmount Mall specifically.",
+          "kind": "aspirational",
+          "source": {
+            "label": "CBC News",
+            "url": "https://www.cbc.ca/news/canada/london/nominations-open-9.7184351"
+          },
+          "note": "values statement; no mechanism, target or process named. No other policy areas found."
+        }
+      ],
+      "questionnaire": {
+        "kind": "not-sent"
+      },
+      "links": [
+        {
+          "label": "EMAIL",
+          "url": "mailto:loismw90@gmail.com"
+        },
+        {
+          "label": "PHONE",
+          "url": "tel:519-520-1344"
+        },
+        {
+          "label": "FACEBOOK",
+          "url": "https://facebook.com/p/Lois-Ward-for-Ward-10-61589335227345/"
+        }
+      ],
+      "cautions": [
+        "Her campaign Facebook page could not be read in this research (Facebook blocks automated fetches; re-tried July 3, 2026, still behind a login wall); her platform may be fuller than the single CBC quote summarized here.",
+        {
+          "text": "The CBC quotes were re-verified July 3, 2026 against the full article (\"Plenty of early entries as candidates kick off city hall election season\"); the wording used here matches the article.",
+          "source": {
+            "label": "CBC News",
+            "url": "https://www.cbc.ca/news/canada/london/nominations-open-9.7184351"
+          }
+        }
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "label": "DEVELOPMENT",
+      "values": [
+        "No platform published",
+        "Opposes post-approval \"bait-and-switch\" changes; supports well-planned, sustainable housing growth",
+        "Wants development \"managed a little more intelligently\"; critical of pace at Westmount Mall"
+      ]
+    },
+    {
+      "label": "TAXES & SPENDING",
+      "values": [
+        "No platform published",
+        "Transparency and \"clear connections between spending and results\"; prioritize essential services",
+        "No position published"
+      ]
+    },
+    {
+      "label": "EXPERIENCE",
+      "values": [
+        "No prior electoral run or public office record found",
+        "Small business owner; first run for council",
+        "No prior electoral run or public office record found"
+      ]
+    }
+  ],
+  "race": [
+    "Three candidates have filed for Ward 10's single council seat as of this research, and per the City's candidate list (checked June 30, re-checked July 3, 2026) none of them is the sitting councillor, Paul Van Meerbergen. If Van Meerbergen has genuinely decided not to seek re-election, this would be an open seat; if he simply hasn't filed yet (nominations run to August 21), the field could still change materially. This ambiguity is the single most important thing to resolve before election day.",
+    "In the 2022 election, on the old ward boundaries, Ward 10 was a five-candidate field: incumbent Van Meerbergen, John Kuypers, Kevin May (endorsed by the London and District Labour Council), Claire Grant, and Michael McMullen; Van Meerbergen won. None of the 2022 challengers is running in 2026 under the names on the current candidate list.",
+    "Of the three current candidates, only Lois Margaret Ward and Alex Moore have any public-facing campaign presence found in this research: a CBC quote and a campaign website, respectively. Juman Al-Jumaili has none found beyond her name and email on the official candidate list and a placeholder website. New ward boundaries also mean this is not a simple re-run of the old Ward 10 map."
+  ],
+  "gaps": [
+    "Incumbent status is the top open question: Paul Van Meerbergen was not on the City's candidate list as of a July 3, 2026 re-check, but a CBC report suggested he intended to run again and no source states an explicit retirement. This must be re-checked against the certified list (nominations close August 21, 2026); no language implying he is \"retiring\" should be relied on.",
+    "New Ward 10 boundaries were not independently confirmed at street/neighbourhood level; the official ward map PDF could not be rendered by the research tools. Verify against the City's interactive ward map before relying on the neighbourhood description. Ward 10 was not on the city's list of post-approval map amendments (only Wards 1, 4, 11, 13 were), so its shape is likely close to the adopted Final Option 1 map, but this is an inference, not a confirmed description.",
+    "Juman Al-Jumaili has no verifiable public platform; votejuman.ca was re-fetched July 3, 2026 and still shows only a \"Launching Soon\" placeholder. Re-check again before the election.",
+    "Lois Margaret Ward's Facebook campaign page content was still not retrievable on a July 3, 2026 re-try (login wall); a manual review is needed for platform detail beyond the single CBC quote used here.",
+    "The CBC article quoting Lois Margaret Ward was fetched in full on July 3, 2026 and her quotes verified against it; the earlier snippet-only caveat no longer applies to her entries.",
+    "Citywide issue-survey data (homelessness/drugs/roads) is not ward-specific and is included only as likely relevant context, not a measured Ward 10 finding.",
+    "No candidate's professional or biographical claims were independently corroborated beyond their own campaign materials or a single CBC line.",
+    "Candidate list reflects the City's official List of Candidates as re-checked July 3, 2026; nominations remained open at research time (certification before Aug 24, 2026).",
+    "Alex Moore's campaign site was re-fetched in full on July 3, 2026 and all four platform planks quoted here were confirmed against it.",
+    "Some cautions and honest-numbers claims on this page are not yet tied to a linked primary source; they are pending primary-link verification before final publish."
+  ]
+}

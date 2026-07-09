@@ -1,0 +1,852 @@
+{
+  "slug": "taxes",
+  "title": "The Taxes & Budget File",
+  "kicker": "3.4% in 2026 · 1 point ≈ $9M ≈ $38 on the average bill · what every tax promise actually costs",
+  "researchedDate": "July 4, 2026",
+  "intro": [
+    "This page is a menu of options, not a plan. It walks through the levers a council can actually pull on taxes and spending: freezes, service reviews, user fees, development charges, debt, growth, the provincial money question, and the police budget. For each one it gives the strongest evidence for it, the strongest evidence against it, what it cost where it was tried, and the London-scale math, shown in full or honestly marked as not derivable. It recommends nothing.",
+    "One timing fact shapes everything here. The municipal election pushes the next budget season into early 2027, so the 2027 Annual Budget Update (the document that will revise the current 4.7% forecast) lands after the vote. Every candidate is campaigning against a forecast, not an adopted number.",
+    "Here is a ruler for every promise on this page. London's general levy is about $896 million, so one percentage point of tax increase is roughly $9 million a year in city revenue. On the city's own average-bill math, that same point is roughly $38 a year on the average home. Research was completed July 4, 2026, and every claim links to a source. The eight questions at the bottom go to every candidate in the race, equally, through the site's questionnaire, and their verbatim answers will appear here as they come in."
+  ],
+  "ruler": "One point of tax ≈ $9M in city revenue ≈ $38 on the average home.",
+  "bothTrue": [
+    {
+      "afterSection": "What a London household actually pays",
+      "left": {
+        "fig": "$5,760",
+        "text": "average residential bill, seventh-lowest of the 33 big Ontario cities (average $6,450)"
+      },
+      "right": {
+        "fig": "$1,730",
+        "text": "levy per $100,000 of assessment, which ranks high because home values here are low"
+      },
+      "source": {
+        "label": "BMA Municipal Study 2025 (PDF)",
+        "url": "https://www.muskoka.on.ca/en/finance-and-administration/resources/Documents/2025-BMA-Municipal-Study---final-acc.pdf"
+      }
+    }
+  ],
+  "baseline": [
+    {
+      "title": "Who writes the budget now",
+      "body": [
+        {
+          "subhead": "Strong-mayor rules",
+          "text": "Since July 1, 2023, London runs on strong-mayor budget rules. The mayor proposes the budget, council has 30 days to amend it, the mayor has 10 days to veto amendments, and council can override a veto with a two-thirds majority. If nobody acts, the budget is \"deemed adopted.\" Two consequences are worth a voter's attention: there is never a single up-or-down council vote on the whole budget, and the only recorded votes are on individual amendments.",
+          "source": {
+            "label": "2026 Annual Budget Update (Adopted), p. 23",
+            "url": "https://hdp-ca-prod-app-ldnca-getinvolved-files.s3.ca-central-1.amazonaws.com/9517/7152/5388/2026_Annual_Budget_Update_-_Adopted_-_FINAL.pdf"
+          }
+        },
+        {
+          "subhead": "The 2026 cycle",
+          "text": "The 2026 cycle, start to finish: Mayor Morgan released the update October 27, 2025 at 3.6%, down from a 6.4% forecast. Budget Committee trimmed it to 3.4% on November 20, council adopted the amendments November 26, and the mayor declined to veto December 1.",
+          "source": {
+            "label": "getinvolved.london.ca/budget",
+            "url": "https://getinvolved.london.ca/budget"
+          }
+        },
+        {
+          "text": "The biggest of the seven adopted amendments was the 0.2-point trim itself. It was paid for by redirecting $2.4 million in each of 2026 and 2027, tax money freed up when the province confirmed cities won't carry development-charge exemptions. That is one-time relief, moved by Coun. Stevenson, passed 12–3 (Ferreira: \"robbing Peter two years from now to pay Peter today\"). Coun. Ferreira's amendment added free two-hour downtown and Old East Village parking at $784,000 a year from the levy. Coun. McAlister's added $250,000 for the Housing Stability Bank from a reserve fund, 14–0. The other four were smaller: a restored road-reconstruction cut ($114,000/yr), survey frequency ($28,000), a blue-box change reducing the levy $250,000/yr, and reserve-funded school-zone traffic calming.",
+          "source": {
+            "label": "2026 Annual Budget Update (Adopted), p. 39",
+            "url": "https://hdp-ca-prod-app-ldnca-getinvolved-files.s3.ca-central-1.amazonaws.com/9517/7152/5388/2026_Annual_Budget_Update_-_Adopted_-_FINAL.pdf"
+          }
+        },
+        {
+          "text": "Where the halving of the 2026 forecast came from matters, because candidates will claim it shows \"efficiencies work.\" The pieces: about $20 million of departmental savings from reviews ($9.6 million permanent), $16–17 million of 2024 surplus spread across 2026–27 (one-time), $18 million of avoided debt-servicing costs, and $6.4 million a year freed by the province's DC-exemption confirmation. A big share of that is one-time money, which is why 2027 is still forecast at 4.7%.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/london/mayor-2026-budget-update-9.6955163"
+          }
+        },
+        {
+          "subhead": "Your 2026 bill",
+          "text": "What that means for the 2026 bill on the average home (assessed value $252,000): property tax up 3.4% (about $130), water up 2.2% (about $12), wastewater up 2.4% (about $18), roughly $160 in total.",
+          "source": {
+            "label": "2026 Annual Budget Update (Adopted)",
+            "url": "https://hdp-ca-prod-app-ldnca-getinvolved-files.s3.ca-central-1.amazonaws.com/9517/7152/5388/2026_Annual_Budget_Update_-_Adopted_-_FINAL.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "title": "What taxes did from 2024 to 2027",
+      "body": [
+        {
+          "text": "The city's budget tables carry two rows, and mixing them up produces most of the bad numbers in circulation. \"Tax levy % increase\" counts total levy dollars: 10.4% in 2024, 8.5% in 2025, 5.0% in 2026. \"Tax levy % increase from rates\" is what the average bill does: 8.7% in 2024, 7.3% in 2025, 3.4% in 2026, and a 4.7% forecast for 2027. The gap between the rows is assessment growth, new construction paying in. So 2024 was a 10.4% total levy increase, 8.7% of it from rates. It was not \"8.7% later restated to 7.3%.\" The four-year average from rates is 6.0%. The dollar path on the average home: +$286, +$263, +$130, +$189 forecast.",
+          "source": {
+            "label": "2026 Annual Budget Update (Adopted), p. 6",
+            "url": "https://hdp-ca-prod-app-ldnca-getinvolved-files.s3.ca-central-1.amazonaws.com/9517/7152/5388/2026_Annual_Budget_Update_-_Adopted_-_FINAL.pdf"
+          }
+        },
+        {
+          "text": "What drove it: the police budget was the single biggest driver. The $672-million four-year police budget (97 new officers among 189 positions, body-worn cameras, a training facility (now the London Emergency Services Campus at 3243 Manning Drive)) accounted for roughly 5 of the 8.7 points in 2024, and about 2 points of 2025's 7.3%.",
+          "source": {
+            "label": "Global News",
+            "url": "https://globalnews.ca/news/10332316/london-ont-council-approves-budget-tax-increase-2024/"
+          }
+        },
+        {
+          "text": "The base versus the asks: at draft stage, staff said keeping existing services running needed only about 4.9% a year. Business cases (led by police modernization ($56.9M), the Climate Emergency Action Plan ($45.5M), and transit service hours ($41.9M)) pushed the total toward 9%. No official city point-by-point breakdown of the full 8.7% by driver has been published.",
+          "source": {
+            "label": "CTV News (Dec. 2023)",
+            "url": "https://www.ctvnews.ca/london/article/heres-whats-driving-a-potential-54-to-13-property-tax-increase-in-london-next-year/"
+          }
+        },
+        {
+          "text": "The Multi-Year Budget was deemed adopted March 1, 2024, when the mayor declined to veto council's amendments, the same mechanics as 2026, at much higher numbers.",
+          "source": {
+            "label": "city release",
+            "url": "https://london.ca/newsroom/city-london-2024-2027-multi-year-budget-adopted"
+          }
+        }
+      ]
+    },
+    {
+      "title": "What a London household actually pays",
+      "body": [
+        {
+          "text": "The BMA Municipal Study is the standard Ontario comparison, and its 2025 edition holds three things at once. London's net levy per person is $1,743 against a study average of $1,971, which ranks low: the city spends below the big-city average per person. The average residential bill is $5,760 against a big-city average of $6,450, seventh-lowest of the 33 cities over 100,000 (peers range from Ottawa's $5,490 to Windsor's $6,837). And the levy per $100,000 of assessment is $1,730, which ranks high, because London's assessment base is small: average dwelling value $241,969 at frozen 2016 values. Any candidate quoting only one half of that pair is telling half the story, and BMA publishes no single combined \"cheap or expensive\" ranking. As a share of income, London property taxes are mid-pack: 3.8% of average household income.",
+          "source": {
+            "label": "BMA Municipal Study 2025 (PDF)",
+            "url": "https://www.muskoka.on.ca/en/finance-and-administration/resources/Documents/2025-BMA-Municipal-Study---final-acc.pdf"
+          }
+        },
+        {
+          "text": "Underneath it all sits the assessment freeze. Ontario assessments for the 2026 tax year are still based on January 1, 2016 values, postponed every year since 2020, with no restart date announced. Council sets the levy first; assessments only divide it up. Under the freeze, a bill rises because of the levy increase, not because a home's market value rose. Reassessment, when it comes, will shuffle who pays what share of the levy but won't raise city revenue. That decision belongs to the province, and it is a live wildcard for the next term.",
+          "source": {
+            "label": "MPAC",
+            "url": "https://www.mpac.ca/en/UnderstandingYourAssessment/AssessmentCycle"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Where the rest of the money comes from",
+      "body": [
+        {
+          "subhead": "The revenue mix",
+          "text": "The 2024–2027 operating revenue mix: property tax 63%, government grants and subsidies 24%, other municipal revenues 8%, user fees 5% (about $294 million in 2024). The 24% \"grants\" line is not free money. It is overwhelmingly cost-sharing for services London runs as the area's service manager: Ontario Works, child care and early years, and community housing, for both London and Middlesex County.",
+          "source": {
+            "label": "2026 Annual Budget Update (Adopted), p. 8",
+            "url": "https://hdp-ca-prod-app-ldnca-getinvolved-files.s3.ca-central-1.amazonaws.com/9517/7152/5388/2026_Annual_Budget_Update_-_Adopted_-_FINAL.pdf"
+          }
+        },
+        {
+          "text": "London receives $0 from the Ontario Municipal Partnership Fund in 2026. It does not appear in the province's allocations table. The $600-million fund goes to 388 mostly small, northern, and rural municipalities. No-strings provincial aid to London is essentially nil.",
+          "source": {
+            "label": "Ontario OMPF allocations",
+            "url": "https://www.ontario.ca/document/2026-ontario-municipal-partnership-fund/municipal-allocations"
+          }
+        },
+        {
+          "subhead": "New construction",
+          "text": "Development charges on new construction inside the urban growth area in 2026: $50,564 for a single or semi-detached house (roads alone: $25,150), down to $22,364–$30,306 for apartments. Rates were indexed up 4.2% for 2026 under the construction-price index the DC Act prescribes.",
+          "source": {
+            "label": "2026 DC brochure (PDF)",
+            "url": "https://london.ca/sites/default/files/2025-11/2026%20Development%20Charges%20-%20Final%20for%20website%2011-20-2025.pdf"
+          }
+        },
+        {
+          "text": "Assessment growth (new construction joining the tax roll) was 1.60% for 2026, worth about $20 million, most of it allocated by policy to serving the new development itself. The 20-year record runs 0.91% to 2.36%, averaging about 1.5% a year. Total weighted assessment is about $58.8 billion; the general levy about $896 million. That is where this page's one-point-equals-$9M ruler comes from.",
+          "source": {
+            "label": "city staff report (Jan. 2026)",
+            "url": "https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=121074"
+          }
+        },
+        {
+          "subhead": "Water and wastewater",
+          "text": "Water and wastewater are funded by their own separate rates. They are not on the property-tax levy. The adopted 2026 update set water at +2.2% and wastewater at +2.4%, trimming the multi-year averages to 2.7% and 4.3%.",
+          "source": {
+            "label": "2026 Annual Budget Update (Adopted), pp. 4–5",
+            "url": "https://hdp-ca-prod-app-ldnca-getinvolved-files.s3.ca-central-1.amazonaws.com/9517/7152/5388/2026_Annual_Budget_Update_-_Adopted_-_FINAL.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Debt and reserves, now and ahead",
+      "body": [
+        {
+          "text": "The audited position at December 31, 2024: net long-term debt of $193.6 million, down every year from $281.2 million in 2020, $1,012 per household, roughly half tax-supported and half rate-supported. Debt servicing cost $45.8 million in 2024. Consolidated reserves and reserve funds: $2.138 billion, up from $1.406 billion in 2020.",
+          "source": {
+            "label": "2024 Consolidated Financial Statements (PDF)",
+            "url": "https://london.ca/sites/default/files/2025-09/2024%20Consolidated%20Financial%20Statement.pdf"
+          }
+        },
+        {
+          "text": "Moody's has held London at Aaa for 47-plus consecutive years, citing \"low reliance on debt and high levels of cash and investments,\" while flagging \"upward pressure on debt levels from growth related capital projects.\"",
+          "source": {
+            "label": "city release",
+            "url": "https://london.ca/newsroom/city-london-retains-top-tier-aaa-credit-rating"
+          }
+        },
+        {
+          "text": "The underreported story: the approved plan grows debt roughly five-fold. The 2025 update's debt appendix forecasts issued debt rising from $195.2 million (2024) to about $509 million (2026), $665 million (2027), and $1.06 billion by 2033, driven by growth projects. Annual debt payments grow from $45 million toward roughly $153 million by 2031. Debt payments as a share of levy revenue go from 2.8% (2024) to 4.8% (2027) to 7.8% (2032). \"Low debt\" describes where the city is now, not where the approved plan takes it. Both facts belong in front of voters.",
+          "source": {
+            "label": "2025 Annual Budget Update, Appendix D (PDF)",
+            "url": "https://london.ca/sites/default/files/2025-02/2025%20Annual%20Budget%20Update.pdf"
+          }
+        },
+        {
+          "text": "The rules: Ontario's Annual Repayment Limit caps municipal debt payments at 25% of own-source revenue. With $45.8 million of payments against well over $1.5 billion in revenue, London operates far inside the ceiling, arithmetic on sourced figures, not a published city number. The city's own Debt Management Policy adds an internal cap and makes borrowing to replace worn-out assets (lifecycle renewal) a last resort. That is a structural link between the low-debt brand and the infrastructure gap below.",
+          "source": {
+            "label": "Ontario — understanding municipal debt",
+            "url": "https://www.ontario.ca/document/tools-municipal-budgeting-and-long-term-financial-planning/understanding-municipal-debt"
+          }
+        }
+      ]
+    },
+    {
+      "title": "The repair backlog behind every promise",
+      "body": [
+        {
+          "text": "London's 2023 Corporate Asset Management Plan values the city's assets at $28.5 billion. It projects a ten-year (2022–2031) cumulative gap of $946.1 million just to maintain current service levels, and $1,378.1 million to reach proposed levels. About 11% of the portfolio is already rated poor or very poor. The plan's own words: the current-service gap \"is considered a well managed gap,\" but unaddressed gap growth \"has the potential to escalate beyond the City's ability to manage effectively.\"",
+          "source": {
+            "label": "Corporate Asset Management Plan 2023 (PDF)",
+            "url": "https://london.ca/sites/default/files/2023-10/Corporate%20Asset%20Management%20Plan%202023.pdf"
+          }
+        },
+        {
+          "text": "Context: Ontario's Financial Accountability Office put the province-wide municipal backlog at $52.1 billion (2020), with roughly 45% of municipal assets not in a state of good repair. London's gap as a share of replacement value, about 3.3%, compares well to the implied provincial 10.8%. Why this number disciplines promises: every option below that cuts revenue or delays capital work either widens this gap or names another payer. It is the standing answer to \"just spend less.\"",
+          "source": {
+            "label": "FAO of Ontario",
+            "url": "https://fao-on.org/en/communication/mr-municipal-infrastructure-2021/"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Where the spending actually goes",
+      "body": [
+        {
+          "text": "London's 2024–2027 budget commits $5.7 billion in operating spending over four years. Property taxes cover 63% of it; the rest comes from government grants, user fees, and other revenue. The two biggest envelopes together take over half the operating budget. Worth knowing: much of the city's homelessness and housing money never touches the tax levy. It runs through the ~$37.6M donor-funded Fund for Change, provincial homelessness dollars, and federal transfers, which makes that spending hard to follow through normal budget lines. And the bill-versus-rate paradox is real: Londoners pay a below-average total bill compared to other big Ontario cities, but at an above-average rate, because home values here are comparatively low. Both are true at once."
+        }
+      ]
+    }
+  ],
+  "bars": [
+    {
+      "title": "The tax-increase arc (from rates)",
+      "note": "These are the from-rates increases, the ones the average bill follows; 2024's total levy increase was 10.4% once assessment growth is counted in.",
+      "rows": [
+        {
+          "label": "2024",
+          "value": 8.7,
+          "display": "8.7%"
+        },
+        {
+          "label": "2025",
+          "value": 7.3,
+          "display": "7.3%"
+        },
+        {
+          "label": "2026",
+          "value": 3.4,
+          "display": "3.4%"
+        },
+        {
+          "label": "2027 (forecast)",
+          "value": 4.7,
+          "display": "4.7%"
+        }
+      ],
+      "source": {
+        "label": "2026 Annual Budget Update (Adopted), p. 6",
+        "url": "https://hdp-ca-prod-app-ldnca-getinvolved-files.s3.ca-central-1.amazonaws.com/9517/7152/5388/2026_Annual_Budget_Update_-_Adopted_-_FINAL.pdf"
+      },
+      "afterSection": "What taxes did from 2024 to 2027"
+    },
+    {
+      "title": "Where each city dollar comes from",
+      "afterSection": "Where the rest of the money comes from",
+      "note": "Shares of city revenue. London gets $0 from the province's OMPF fund.",
+      "rows": [
+        {
+          "label": "Property tax",
+          "value": 63,
+          "display": "63%"
+        },
+        {
+          "label": "Senior grants",
+          "value": 24,
+          "display": "24%"
+        },
+        {
+          "label": "Other",
+          "value": 8,
+          "display": "8%"
+        },
+        {
+          "label": "User fees",
+          "value": 5,
+          "display": "5%"
+        }
+      ],
+      "source": {
+        "label": "2026 Annual Budget Update (Adopted), p. 8",
+        "url": "https://hdp-ca-prod-app-ldnca-getinvolved-files.s3.ca-central-1.amazonaws.com/9517/7152/5388/2026_Annual_Budget_Update_-_Adopted_-_FINAL.pdf"
+      }
+    },
+    {
+      "title": "Where each tax dollar goes",
+      "afterSection": "Where the spending actually goes",
+      "note": "One colour on purpose: spending is not good or bad by category. These are only the two largest of several spending envelopes; together they take over half the operating budget.",
+      "rows": [
+        {
+          "label": "Housing, Social & Health Services",
+          "value": 33,
+          "display": "33%"
+        },
+        {
+          "label": "Protective Services (police and fire)",
+          "value": 20,
+          "display": "20%"
+        }
+      ]
+    },
+    {
+      "title": "Issued debt, 2024 to 2033",
+      "afterSection": "Debt and reserves, now and ahead",
+      "note": "2024 is the actual position; 2026–2033 are the 2025 update's debt-appendix forecasts (approximate), driven by growth projects.",
+      "rows": [
+        {
+          "label": "2024",
+          "value": 195.2,
+          "display": "$195.2M"
+        },
+        {
+          "label": "2026",
+          "value": 509,
+          "display": "$509M"
+        },
+        {
+          "label": "2027",
+          "value": 665,
+          "display": "$665M"
+        },
+        {
+          "label": "2033",
+          "value": 1060,
+          "display": "$1.06B"
+        }
+      ],
+      "source": {
+        "label": "2025 Annual Budget Update, Appendix D (PDF)",
+        "url": "https://london.ca/sites/default/files/2025-02/2025%20Annual%20Budget%20Update.pdf"
+      }
+    }
+  ],
+  "options": [
+    {
+      "name": "Freeze taxes, or hold the line",
+      "whatItIs": "Cap the levy increase at or near zero, on purpose, for one or more years, the most common promise in any municipal race, and the one with the clearest arithmetic attached.",
+      "evidenceFor": [
+        {
+          "text": "The affordability squeeze is real: property tax takes a larger share of income from low-income households, and it falls hardest on seniors whose homes gained value while their incomes didn't.",
+          "source": {
+            "label": "Statistics Canada (PDF)",
+            "url": "https://www150.statcan.gc.ca/n1/pub/75-001-x/10305/7796-eng.pdf"
+          }
+        },
+        {
+          "text": "London's bills rose fast recently (up $286 in 2024 and $263 in 2025 on the average home) against a bill still seventh-lowest among Ontario's 33 largest cities. The case for restraint and the case that restraint has room come from the same table.",
+          "source": {
+            "label": "2026 Annual Budget Update (Adopted), p. 6",
+            "url": "https://hdp-ca-prod-app-ldnca-getinvolved-files.s3.ca-central-1.amazonaws.com/9517/7152/5388/2026_Annual_Budget_Update_-_Adopted_-_FINAL.pdf"
+          }
+        }
+      ],
+      "evidenceAgainst": [
+        {
+          "text": "Freezes do not lower costs; they push them into the asset base and onto the next council's levy. Toronto is the best-documented Canadian case: after years CBC describes as effectively austerity budgets, its state-of-good-repair backlog hit $9.5 billion in 2023, projected to nearly double to $18.8 billion by 2032.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/toronto/austerity-budgets-trend-critics-2023-1.6714383"
+          }
+        },
+        {
+          "text": "London has run this experiment. The Ontario Ombudsman's 2013 investigation records the 2010 campaign promise to freeze taxes, the \"Fontana 8\" voting 0% increases in 2011 and 2012, and the 2013 budget landing at 1.2%, not zero. The timeline is sourced: freezes then, a $946-million ten-year infrastructure gap and an 8.7% increase now. No document proves the causation, and this page claims only the timeline.",
+          "source": {
+            "label": "Ontario Ombudsman",
+            "url": "https://www.ombudsman.on.ca/en/our-work/municipal-meetings/city-london-back-room-october-22-2013"
+          }
+        }
+      ],
+      "costElsewhere": [
+        {
+          "text": "Toronto's deferred bill arrived with interest: in 2025 it added what it called a historic $6 billion to the repair budget just to \"flatten the growth curve\" of a backlog heading for $22.7 billion.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/toronto/toronto-2025-capital-budget-state-of-good-repair-1.7440967"
+          }
+        }
+      ],
+      "londonScale": {
+        "text": "Freezing 2027 at 0% instead of the 4.7% forecast gives up about $42 million of annual base revenue (4.7 points × ~$9M). That is roughly the city's entire 2024 debt-servicing bill ($45.8M), or about 40% of the asset plan's annual maintain-current-service gap ($100.7M). A freeze candidate owes voters the list of what fills that hole.",
+        "derivable": true,
+        "source": {
+          "label": "city staff report (levy base)",
+          "url": "https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=121074"
+        }
+      },
+      "whoDecides": {
+        "jurisdiction": "city",
+        "note": "Council alone sets the levy. But the province controls assessment, the arbitration that sets police and fire costs, and the mandated cost-shared services, so a freeze is a city choice exercised over mostly non-city cost drivers."
+      }
+    },
+    {
+      "name": "Find savings through service reviews",
+      "whatItIs": "Hire internal or outside reviewers to find savings without (the promise goes) cutting services; it is the most common answer to \"what would you cut?\" and the hardest one to check.",
+      "evidenceFor": [
+        {
+          "text": "Reviews do find real money, mostly the embedded, bit-by-bit kind: London's 2026 update credits internal reviews and right-sizing with about $20 million of departmental savings, $9.6 million of it permanent.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/london/mayor-2026-budget-update-9.6955163"
+          }
+        },
+        {
+          "text": "London already has a standing review body: the Strategic Opportunities Review Working Group, created May 2024, with authority to review programs and services. A candidate promising \"a review\" is promising something that already exists.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/london/london-city-council-new-working-group-committee-property-tax-1.7195353"
+          }
+        }
+      ],
+      "evidenceAgainst": [
+        {
+          "text": "The classic test is Toronto's 2011 KPMG Core Service Review, ordered by a mayor elected to \"stop the gravy train.\" The Globe and Mail's verdict: one of the world's top consultancies \"failed to identify a single spoonful of gravy.\" What KPMG offered instead was service cuts: mowing standards, snow standards, fluoridation.",
+          "source": {
+            "label": "Globe and Mail",
+            "url": "https://www.theglobeandmail.com/news/toronto/turns-out-its-not-all-gravy/article625922/"
+          }
+        },
+        {
+          "text": "Toronto's own committee documents put 96% of public-works-reporting services as core (mandatory or essential) leaving about 4% genuinely optional. The optional share of a city budget is small everywhere the question has been formally asked.",
+          "source": {
+            "label": "City of Toronto (PDF)",
+            "url": "https://www.toronto.ca/wp-content/uploads/2017/08/9648-backgroundfile-39532.pdf"
+          }
+        },
+        {
+          "text": "\"Savings identified\" and \"savings banked\" are different numbers, and no province-wide tally of Audit and Accountability Fund savings actually implemented exists in any loading source. London also has no unexamined budget: zero-based reviews already run inside the multi-year process, so the easy findings are already found.",
+          "source": {
+            "label": "Open Council",
+            "url": "https://opencouncil.ca/municipal-operational-reviews/"
+          }
+        }
+      ],
+      "costElsewhere": [
+        {
+          "text": "Ontario's Audit and Accountability Fund paid for consultant reviews (Kitchener $686,000 for six, York Region $654,000 for three) with no published accounting of what was ultimately implemented. Toronto 2011 produced a menu of service cuts, not painless efficiencies.",
+          "source": {
+            "label": "Open Council",
+            "url": "https://opencouncil.ca/municipal-operational-reviews/"
+          }
+        }
+      ],
+      "londonScale": {
+        "text": "The 2026 update's permanent internal savings ($9.6M) equal about 1.1 points of levy. Holding 2027 at, say, 2.7% instead of 4.7% through efficiencies alone means finding that scale of new, permanent savings again, after the reviews that already ran. Possible or not, it is a checkable claim: \"we'll find efficiencies\" without a named program and a dollar figure is not one.",
+        "derivable": true,
+        "source": {
+          "label": "CBC",
+          "url": "https://www.cbc.ca/news/canada/london/mayor-2026-budget-update-9.6955163"
+        }
+      },
+      "whoDecides": {
+        "jurisdiction": "shared-province",
+        "note": "Council orders reviews and votes on the results. The province mandates many of the services under review and controls the arbitration rules that wall off police and fire costs."
+      }
+    },
+    {
+      "name": "Charge users more, tax less",
+      "whatItIs": "Recover more service cost from the people who use it (recreation, parking, permits, transit fares, waste) instead of from the levy. Council sets fees by by-law under s. 391 of the Municipal Act, and case law requires a fee to bear a reasonable nexus to the cost of the service, so fees legally cannot become a general substitute for taxes.",
+      "evidenceFor": [
+        {
+          "text": "The standard municipal-finance case: prices ration use and tie the cost to the person who benefits, and fees can be structured to balance benefits received against ability to pay.",
+          "source": {
+            "label": "IMFG (Tassonyi & Kitchen)",
+            "url": "https://imfg.org/research/doc/?doc_id=561"
+          }
+        },
+        {
+          "text": "London already runs the model where it fits: recreation and sport services recover about 63% of cost, and a 2026 amendment moves budgeted recovery toward 65%, a sourced template for what one notch of user-pay looks like.",
+          "source": {
+            "label": "2026 Annual Budget Update (Adopted)",
+            "url": "https://hdp-ca-prod-app-ldnca-getinvolved-files.s3.ca-central-1.amazonaws.com/9517/7152/5388/2026_Annual_Budget_Update_-_Adopted_-_FINAL.pdf"
+          }
+        }
+      ],
+      "evidenceAgainst": [
+        {
+          "text": "Fairness: user fees keep showing up as a top barrier to recreation for low-income households. Shifting cost from the levy to fees moves it onto the people already priced out.",
+          "source": {
+            "label": "CES Institute (PDF)",
+            "url": "https://atrium.lib.uoguelph.ca/server/api/core/bitstreams/feff53b4-d76a-4ac9-8b05-4d8e7cc63b61/content"
+          }
+        },
+        {
+          "text": "Volatility: fee revenue evaporates in a shock while property tax doesn't. Ontario municipal revenue fell $4.7 billion over 2020–21, led by transit fees (−$2.1B) and recreation and culture fees (−$0.8B). And scale: user fees are 5% of London's operating revenue, so even large percentage fee increases move the levy needle only modestly.",
+          "source": {
+            "label": "FAO of Ontario",
+            "url": "https://fao-on.org/en/report/municipal-finances-2020/"
+          }
+        }
+      ],
+      "costElsewhere": [
+        {
+          "text": "London Transit raised fares about 17% on January 1, 2024 (cash $3.00 to $3.50, monthly pass $95 to $112), its first increase in years. That is what a meaningful fee move looks like in practice, and what it asks of riders.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/london/higher-bus-fares-coming-in-the-new-year-as-london-transit-aims-to-balance-its-budget-1.7045169"
+          }
+        }
+      ],
+      "londonScale": {
+        "text": "User fees total about $294 million, and each further point of recreation cost recovery is small against a $9-million levy point. A candidate proposing user-pay as a levy substitute owes voters the specific fee schedule and its dollar yield. The sourced 63%-to-65% recreation move is the honest unit of measure for one notch.",
+        "derivable": true,
+        "source": {
+          "label": "2026 Annual Budget Update (Adopted)",
+          "url": "https://hdp-ca-prod-app-ldnca-getinvolved-files.s3.ca-central-1.amazonaws.com/9517/7152/5388/2026_Annual_Budget_Update_-_Adopted_-_FINAL.pdf"
+        }
+      },
+      "whoDecides": {
+        "jurisdiction": "shared-province",
+        "note": "Council sets fees by by-law; the province writes the enabling law and its limits; courts police the line between a lawful fee and an unlawful indirect tax."
+      }
+    },
+    {
+      "name": "Make new construction pay its way",
+      "whatItIs": "Charge new development for the growth share of capital (roads, sewers, parks) so existing taxpayers don't fund it. London's 2026 charge on a new single-detached house is $50,564. The province sets the rules; the city calculates rates through a background study, with a new by-law targeted for January 1, 2028.",
+      "evidenceFor": [
+        {
+          "text": "Without DCs, growth infrastructure lands on the levy: roads alone are $25,150 of London's single-detached charge, and DC reserve funds are budgeted to carry a rising share of London's growth debt: $5.5 million in 2025 rising toward roughly $48 million by 2033.",
+          "source": {
+            "label": "2026 DC brochure (PDF)",
+            "url": "https://london.ca/sites/default/files/2025-11/2026%20Development%20Charges%20-%20Final%20for%20website%2011-20-2025.pdf"
+          }
+        },
+        {
+          "text": "London's charge is comparatively moderate: about a third of Toronto's (roughly $141,000 as of September 2024), and London ranked among the most supply-friendly municipalities in the home-builders' association's own 2024 benchmarking.",
+          "source": {
+            "label": "Storeys",
+            "url": "https://storeys.com/toronto-development-charges-approach-change/"
+          }
+        }
+      ],
+      "evidenceAgainst": [
+        {
+          "text": "Who really pays is genuinely contested. Sancton (C.D. Howe, market-liberal lean) argues buyers of new homes ultimately pay (that DCs add up to $135,000 to a new GTA house) and that they should be scrapped in favour of general taxation and borrowing.",
+          "source": {
+            "label": "C.D. Howe Institute",
+            "url": "https://cdhowe.org/publication/andrew-sancton-putting-lid-development-charges/"
+          }
+        },
+        {
+          "text": "Moffatt's caution cuts both ways: \"Development charges increase the cost of homes… They are a housing tax,\" but savings from cutting them reach buyers only through supply, \"not because builders are benevolent.\" In tight markets charges largely pass to buyers; in soft markets they sink into land values; no source settles it for London specifically.",
+          "source": {
+            "label": "BNN Bloomberg",
+            "url": "https://www.bnnbloomberg.ca/federal-election-2025/2025/04/10/conservatives-want-cities-to-cut-development-charges-to-drop-housing-costs/"
+          }
+        },
+        {
+          "text": "The province keeps rewriting the deal mid-cycle: on March 31, 2026, Ottawa and the province announced DCs cut in half for three years, backed by $8.8 billion over ten years, with municipalities \"expected to help pay.\" Mayor Morgan: supportive \"if it works as intended… that reduction has to be passed on to those purchasing the home.\" Whatever a candidate says about DCs, this deal rewrites the arithmetic mid-term.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/london/development-charges-impact-on-buyers-9.7147995"
+          }
+        }
+      ],
+      "costElsewhere": [
+        {
+          "text": "The Bill 23 ledger is the costed record of a provincial DC cut: London staff first estimated a potential $97-million hole over five years; the April 2023 revision put it at $25–100 million; the actual reserve drawdown came to about $32 million in 2023–24.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/london/london-won-t-be-on-the-tab-for-millions-of-dollars-in-developer-fee-exemptions-mayor-1.7558525"
+          }
+        },
+        {
+          "text": "The partial walk-backs: Bill 185 (June 2024) repealed the mandatory five-year DC phase-in, and in fall 2025 the province confirmed cities won't fund the statutory exemptions, erasing a $10-million hole in London's 2026 budget and directly enabling the 6.4%-to-3.4% path.",
+          "source": {
+            "label": "Osler LLP",
+            "url": "https://www.osler.com/en/insights/updates/fundamental-changes-made-to-planning-act-appeals-as-bill-185-receives-royal-assent/"
+          }
+        }
+      ],
+      "londonScale": {
+        "text": "The growth share of the 2024–2027 tax-supported capital plan is $709.7 million of $1,704.1 million. How much of the halved-DC revenue the new federal-provincial backstop actually replaces for London cannot be worked out from any published source yet, which makes it exactly the costed question to put to candidates, rather than a number this page can print.",
+        "derivable": false,
+        "source": {
+          "label": "2025 Annual Budget Update (PDF)",
+          "url": "https://london.ca/sites/default/files/2025-02/2025%20Annual%20Budget%20Update.pdf"
+        }
+      },
+      "whoDecides": {
+        "jurisdiction": "shared-province",
+        "note": "Council sets rates within the DC Act; the province sets the ceiling, exemptions, and indexing, and has rewritten the deal mid-cycle three times (Bill 23 down, Bill 185 partway back, the 2026 halving down again)."
+      }
+    },
+    {
+      "name": "Borrow more to build",
+      "whatItIs": "Borrow for long-lived infrastructure instead of paying cash from taxes, inside the provincial Annual Repayment Limit and the city's own policy, under which borrowing to replace worn-out assets is currently a last resort.",
+      "evidenceFor": [
+        {
+          "text": "Fairness across generations (future users of a 50-year asset help pay for it) is the province's own stated rationale, and London's headroom is unusually large: debt per household halved since 2020, with debt payments at 2.8% of the levy against a 25% provincial ceiling.",
+          "source": {
+            "label": "Ontario — understanding municipal debt",
+            "url": "https://www.ontario.ca/document/tools-municipal-budgeting-and-long-term-financial-planning/understanding-municipal-debt"
+          }
+        },
+        {
+          "text": "IMFG's assessment of the sector: \"Strict rules on borrowing, sometimes self-imposed, have left municipalities with considerable unrealized borrowing capacity.\" The rate environment is moderate: the Bank of Canada's overnight rate stood at 2.25% as of June 10, 2026, and London's 2024 issues priced at 4.427% and 3.44%.",
+          "source": {
+            "label": "IMFG (PDF)",
+            "url": "https://imfg.org/uploads/226/context_of_municipal_borrowing_in_canada_col.pdf"
+          }
+        }
+      ],
+      "evidenceAgainst": [
+        {
+          "text": "Debt payments crowd out services: London's approved forecast has total annual payments growing from $45 million toward roughly $153 million by 2031 (money unavailable for services) with the levy share rising from 2.8% to 7.8% by 2032, and 10.7% of the wastewater rate base by 2033.",
+          "source": {
+            "label": "2025 Annual Budget Update, Appendix D (PDF)",
+            "url": "https://london.ca/sites/default/files/2025-02/2025%20Annual%20Budget%20Update.pdf"
+          }
+        },
+        {
+          "text": "Moody's names low debt as a pillar of the 47-year Aaa rating while flagging upward pressure from growth projects. The peer cautionary tale is Sudbury: a run-up toward roughly $600 million (a projected $3,333 per person by 2027) and the resident backlash that followed (Fraser Institute commentary; market-liberal lean noted).",
+          "source": {
+            "label": "Fraser Institute",
+            "url": "https://www.fraserinstitute.org/commentary/municipal-debt-rising-substantially-some-ontario-cities"
+          }
+        }
+      ],
+      "costElsewhere": [
+        {
+          "text": "The 2023 Ontario major-municipality range ran from Kingston at $3,284 of debt per person to Markham at $20, averaging $913, London among the substantial decliners. Canada's municipal bond market itself is thin: about $53 billion outstanding against roughly C$6 trillion in the United States.",
+          "source": {
+            "label": "Policy Options",
+            "url": "https://policyoptions.irpp.org/2026/06/municipal-bond-market/"
+          }
+        }
+      ],
+      "londonScale": {
+        "text": "$100 million of new ten-year debt at London's 2024 issue rate (4.427%) means roughly $12–13 million a year in payments, about 1.4 points of levy, against, say, the asset plan's $100.7-million-a-year maintain-current-service gap. And the \"borrow more?\" debate is partly beside the point: the approved plan already quintuples issued debt by 2033. The live question is whether a candidate would go faster, slower, or reshuffle what's already planned.",
+        "derivable": true,
+        "source": {
+          "label": "2025 Annual Budget Update, Appendix D (PDF)",
+          "url": "https://london.ca/sites/default/files/2025-02/2025%20Annual%20Budget%20Update.pdf"
+        }
+      },
+      "whoDecides": {
+        "jurisdiction": "city",
+        "note": "Council authorizes borrowing under its own policy, inside provincial rules: the Annual Repayment Limit, with tribunal approval required beyond it."
+      }
+    },
+    {
+      "name": "Grow the tax base, not the rate",
+      "whatItIs": "Add new assessment (industrial plants, infill, denser building) so the levy grows without rate increases. The sourced reality check: London's weighted assessment growth has averaged about 1.5% a year over 20 years and has never topped 2.36%.",
+      "evidenceFor": [
+        {
+          "text": "It funds real money: 2026's 1.60% of growth was worth about $20 million, and the mix is shifting toward higher-yield forms. Multi-residential contributed 0.50 of the 1.60 points (up 43.67%), with residential at 0.64 and commercial at 0.49.",
+          "source": {
+            "label": "city staff report (Jan. 2026)",
+            "url": "https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=121074"
+          }
+        },
+        {
+          "text": "The strongest Canadian evidence on what kind of growth pays: Ottawa's city-commissioned analysis found new low-density greenfield homes cost the city a net $465 per person per year beyond the taxes and fees they generate, while high-density infill produces a net surplus of $606 per person per year. Treat it as indicative: single-city, methodology contested by the development industry.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/ottawa/urban-expansion-costs-menard-memo-1.6193429"
+          }
+        }
+      ],
+      "evidenceAgainst": [
+        {
+          "text": "Growth is largely eaten up serving the growth itself: the ~$20 million is allocated by policy mostly to extending services to new development. The record shows assessment growth softening levy increases by 1.2–1.7 points a year. Nothing in it shows growth replacing them.",
+          "source": {
+            "label": "city staff report (Jan. 2026)",
+            "url": "https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=121074"
+          }
+        },
+        {
+          "text": "The industrial fine print: London's Industrial Lands CIP offers a DC grant of up to 100% and a ten-year tax-increment grant of up to 100%, so marquee industrial wins can contribute little net levy in their first decade. Industrial actually contributed negatively (−0.02 points) to the 2026 roll. The recent story is apartments and commercial, not factories.",
+          "source": {
+            "label": "Industrial Lands CIP (PDF)",
+            "url": "https://london.ca/sites/default/files/2024-05/Industrial_Lands_CIP_2024_AODA.pdf"
+          }
+        },
+        {
+          "text": "Boundary honesty: the VW/PowerCo gigafactory is in St. Thomas and the Amazon fulfillment centre is at Talbotville. Neither adds a dollar to London's assessment roll. The MPAC freeze also mutes every strategy in this bucket: new construction enters the roll at 2016-equivalent values.",
+          "source": {
+            "label": "Infrastructure Ontario",
+            "url": "https://www.infrastructureontario.ca/en/what-we-do/projectssearch/electric-vehicle-battery-cell-plant/"
+          }
+        }
+      ],
+      "costElsewhere": [
+        {
+          "text": "Ottawa's fiscal-impact-by-growth-form numbers ($465 net cost per person for greenfield; $606 net surplus for infill) are the only costed Canadian benchmark located; no London-specific equivalent has been published.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/ottawa/urban-expansion-costs-menard-memo-1.6193429"
+          }
+        }
+      ],
+      "londonScale": {
+        "text": "The 20-year record is the arithmetic: growth of 0.91%–2.36% a year, worth about $20 million in the best recent year, mostly pre-committed to serving new development. \"Growth\" by itself is not a revenue strategy; the mix of growth is the claim to test. A candidate promising growth-funded tax relief owes voters a number that has never appeared in two decades of the city's own tables.",
+        "derivable": true,
+        "source": {
+          "label": "city staff report (Jan. 2026)",
+          "url": "https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=121074"
+        }
+      },
+      "whoDecides": {
+        "jurisdiction": "shared-province",
+        "note": "City: zoning, servicing order, industrial land, CIP incentives. Province: the Assessment Act, MPAC, the reassessment freeze, and tax ratios."
+      }
+    },
+    {
+      "name": "The province-shaped hole",
+      "whatItIs": "A built-in feature of Ontario municipal finance, and the option candidates reach for when the arithmetic gets hard. The 1998 realignment downloaded social assistance administration, public health shares, land ambulance, transit, and social housing (0% to 100% municipal) onto property taxes; the 2008 review uploaded some of it back, worth a net $1.5 billion a year to municipalities by 2018.",
+      "evidenceFor": [
+        {
+          "text": "The structural claim is documented, not invented: what stayed municipal after the uploads (social housing, half of land ambulance, a quarter of public health) is what AMO means by \"municipalities in Ontario are responsible for services that are typically provincial jurisdiction in other provinces.\"",
+          "source": {
+            "label": "IMFG Paper No. 17 (PDF)",
+            "url": "https://imfg.org/uploads/275/1560_imfg_no_17_online_full_colour.pdf"
+          }
+        },
+        {
+          "text": "The current ask, exactly: AMO's Social and Economic Prosperity Review says municipal funding has outpaced provincial contributions by almost $4 billion (2022) and asks for a joint fiscal review, the first since 2008. That is the municipal lobby's side of the ledger, an advocacy figure, labelled as one. London's council has passed the supporting resolution. And London carries service-manager duty for Ontario Works, child care, and community housing across London and Middlesex County while receiving $0 in unconditional OMPF aid.",
+          "source": {
+            "label": "AMO backgrounder (PDF)",
+            "url": "https://www.amo.on.ca/sites/default/files/assets/DOCUMENTS/Backgrounders/2024/AMO_Backgrounder_-_Social_and_Economic_Prosperity_Review_August_2024.pdf"
+          }
+        }
+      ],
+      "evidenceAgainst": [
+        {
+          "text": "The province's side is also sourced: a $1.2-billion Building Faster Fund tied to housing targets, the OMPF raised to $600 million (tilted to equalization: London's share is zero), the Homelessness Prevention Program up about $202 million a year, and public health cost-sharing restored to 75/25. AMO calls these piecemeal; the province calls them investments. Both characterizations belong in front of voters.",
+          "source": {
+            "label": "AMO news release",
+            "url": "https://www.amo.on.ca/about-us/news-releases/premier-ford-announces-12-billion-building-faster-fund-municipalities"
+          }
+        },
+        {
+          "text": "A candidate who answers a budget question with \"the province should pay\" is describing a lobbying strategy, not a budget line. The strategy is legitimate, and it has not produced a comprehensive fiscal review since 2008. The follow-up that matters to voters is the fallback: what happens to the levy when the province says no.",
+          "source": {
+            "label": "AMO — SEPR hub",
+            "url": "https://www.amo.on.ca/policy/social-and-economic-prosperity-review"
+          }
+        }
+      ],
+      "costElsewhere": [
+        {
+          "text": "The 2008 precedent shows what an upload is worth when it happens: Ontario Works and ODSP benefits, seniors' drug benefits, and court security phased back to the province over 2008–2018, a net $1.5 billion a year to municipalities by the end.",
+          "source": {
+            "label": "IMFG Paper No. 17 (PDF)",
+            "url": "https://imfg.org/uploads/275/1560_imfg_no_17_online_full_colour.pdf"
+          }
+        }
+      ],
+      "londonScale": {
+        "text": "Not derivable. The ~$4-billion gap is AMO's province-wide advocacy figure; no published source breaks out London's share, and this page will not invent one. What a councillor can actually do is sourced and short: vote the municipal share within mandated minimums, pass advocacy resolutions (done: London is on AMO's list), and lobby. The checkable part of any candidate's answer is the fallback plan.",
+        "derivable": false,
+        "source": {
+          "label": "AMO — resolutions list",
+          "url": "https://www.amo.on.ca/policy/social-and-economic-prosperity-review/list-municipalities-passing-resolutions-support-amos"
+        }
+      },
+      "whoDecides": {
+        "jurisdiction": "province",
+        "note": "The framework is the province's. Council votes only the leftover municipal share (much of it legally required service delivery) and how hard it lobbies."
+      }
+    },
+    {
+      "name": "The police budget, explained",
+      "whatItIs": "Included because candidates promise things council cannot do here, in both directions. Under the Community Safety and Policing Act, 2019 (in force April 1, 2024), the police board prepares the estimates and council sets an overall budget, but \"the municipality does not have the authority to approve or disapprove specific items in the estimates.\" Council sets only the bottom-line total; it cannot go line by line.",
+      "evidenceFor": [
+        {
+          "text": "Council's power over the total is real: the Act says council \"is not bound to adopt the estimates,\" and pushback can work through negotiation. In Peterborough (2025), council pushed back and the board came back at 7.8% instead of 8.8%, with the chief now presenting bronze/silver/gold budget options, bronze being the legal minimum. A candidate implying the police budget is untouchable is wrong on the record.",
+          "source": {
+            "label": "Open Council",
+            "url": "https://opencouncil.ca/police-budgets-ontario/"
+          }
+        }
+      ],
+      "evidenceAgainst": [
+        {
+          "text": "A candidate promising to \"cut the police budget line by line\" or \"defund by $X from unit Y\" is promising a power council does not have. Line items belong to the board, and an under-funded board can take council to conciliation or binding arbitration on the \"adequate and effective policing\" standard.",
+          "source": {
+            "label": "Ontario — CSPA, 2019",
+            "url": "https://www.ontario.ca/laws/statute/19c01"
+          }
+        },
+        {
+          "text": "The one adjudicated precedent favoured the board: Guelph, 1999. The board sought $252,000 more than council would fund, and the commission ordered council to pay $187,750 of it. Everything else has been leverage: Hamilton (2011) council sent back a 5% increase, the board threatened referral, and council backed down.",
+          "source": {
+            "label": "Canadian Dimension",
+            "url": "https://canadiandimension.com/articles/view/the-little-known-ontario-tribunal-standing-in-the-way-of-defunding-the-police"
+          }
+        },
+        {
+          "text": "The wage engine runs on provincial rails either way: policing is an essential service with no right to strike, so disputes go to mandatory interest arbitration. Salaries and benefits are about 77% of Ontario police spending, and Ontario per-person police spending runs $362, $34 above the national average. This is why efficiency reviews keep finding the protective-services envelope, about 20% of London's operating budget, the least movable line in the book.",
+          "source": {
+            "label": "Open Council",
+            "url": "https://opencouncil.ca/police-budgets-ontario/"
+          }
+        }
+      ],
+      "costElsewhere": [
+        {
+          "text": "Guelph 1999: the board substantially won at adjudication ($187,750 of $252,000). Hamilton 2011: council backed down under threat of referral. Peterborough 2025: negotiation produced 7.8% instead of 8.8%. That is the entire adjudicated-and-leverage record located for Ontario.",
+          "source": {
+            "label": "Canadian Dimension",
+            "url": "https://canadiandimension.com/articles/view/the-little-known-ontario-tribunal-standing-in-the-way-of-defunding-the-police"
+          }
+        }
+      ],
+      "londonScale": {
+        "text": "The $672-million four-year police budget accounted for roughly 5 of the 8.7 points in 2024 and about 2 points of 2025's 7.3%, press-derived figures; no official city breakdown exists. Trim attempts failed: an ~$867,000 equipment cut lost 7–8 in 2024, and a $1.6-million-a-year attempt failed 4–11 in 2025. Note the overlap in who runs what: the seven-member police board includes the mayor and two sitting councillors.",
+        "derivable": true,
+        "source": {
+          "label": "Global News",
+          "url": "https://globalnews.ca/news/10332316/london-ont-council-approves-budget-tax-increase-2024/"
+        }
+      },
+      "whoDecides": {
+        "jurisdiction": "shared-province",
+        "note": "Shared by design: council votes the total only, the board controls line items, the provincial commission (OPAAC) decides disputes, and the province wrote the statute."
+      }
+    }
+  ],
+  "askYourCandidates": [
+    "This year's smaller tax increase leaned on one-time money that runs out. When it's gone, do you hold taxes down by cutting something specific, or do you let the increase come back?",
+    "The city's own plan names a repair backlog approaching a billion dollars just to hold roads and pipes at today's condition. By what year would you have that gap shrinking instead of growing, and what would you point to as proof?",
+    "The approved plan sharply increases the city's debt over the next decade to build things now. Would you keep that pace, borrow faster, or slow it, and if you slow it, which project waits?",
+    "London already runs a standing group that's spent years hunting for savings. If your plan is to find more, which service would you send it into next, and what makes you think there's a lot left to find?",
+    "Some candidates say new factories and plants will grow revenue so the rate doesn't rise, but the biggest recent ones sit outside London and add nothing to our tax roll. What kind of building inside the city are you counting on, and do you really expect it to lower your taxes?",
+    "Council just brought in free two-hour parking downtown and in Old East Village, paid for out of the tax levy. Would you keep it, and if you're promising to hold taxes down, is that really where the money should go?"
+  ],
+  "notSourced": [
+    "Any city document restating 2024's 8.7% as \"7.3% after assessment growth\": not found; the city's two-row table (10.4% total levy / 8.7% from rates) is the sourced framing, and 7.3% is 2025's figure.",
+    "A \"Windsor 2020\" or \"Thunder Bay\" police-budget arbitration precedent: none exists in any loading source; the only adjudicated case located is Guelph, 1999.",
+    "An official city percentage-point decomposition of the 2024 increase by driver: police at ~5 points is press-sourced; no city points table exists for the rest.",
+    "London's current-year Canada Community-Building Fund allocation: the last verified per-municipality figure is 2021 ($24.3M base).",
+    "A primary-source dollar figure for 2026 assessment-growth revenue: the $20M rests on a CTV headline; the underlying report links did not load.",
+    "A single composite BMA \"relative taxes\" ranking for London: BMA ranks per table only; no composite exists and this page will not invent one.",
+    "London's Ministry-calculated Annual Repayment Limit dollar headroom: \"far inside the ceiling\" stays labelled as arithmetic, not a published number.",
+    "The dollar value of the Treasurer's internal debt cap: the policy confirms it exists; no figure is published.",
+    "\"48th\" or \"49th consecutive year\" of the Aaa rating as an official phrase: only 2023's \"47 consecutive years\" is a city claim.",
+    "The literal slogan \"zero means zero\" attributed to Fontana: the freeze promise and the 0% votes are Ombudsman-sourced; the slogan is not.",
+    "Any document directly attributing London's infrastructure gap to the 2011–2012 tax freezes: the chronology is sourced; the causation is not.",
+    "The Toronto KPMG core-service review's total potential-savings dollar figure.",
+    "A province-wide tally of Audit and Accountability Fund savings identified versus actually implemented: only consultant marketing exists.",
+    "Whether London's current DC rates sit at the calculated legal maximum from its background study.",
+    "The net levy contribution of the Maple Leaf Foods plant (or the industrial class generally) and any quantified London fiscal spillover from VW/PowerCo (St. Thomas) or Amazon (Talbotville)."
+  ]
+}

@@ -1,0 +1,780 @@
+{
+  "members": [
+    {
+      "slug": "morgan",
+      "name": "Josh Morgan",
+      "label": "Mayor race"
+    },
+    {
+      "slug": "stevenson",
+      "name": "Susan Stevenson",
+      "label": "Mayor race"
+    },
+    {
+      "slug": "mcalister",
+      "name": "Hadleigh McAlister",
+      "label": "W1"
+    },
+    {
+      "slug": "lewis",
+      "name": "Shawn Lewis",
+      "label": "W2"
+    },
+    {
+      "slug": "cuddy",
+      "name": "Peter Cuddy",
+      "label": "W3"
+    },
+    {
+      "slug": "rahman",
+      "name": "Corrine Rahman",
+      "label": "W5"
+    },
+    {
+      "slug": "trosow",
+      "name": "Sam Trosow",
+      "label": "W6"
+    },
+    {
+      "slug": "s-lehman",
+      "name": "Steve Lehman",
+      "label": "W8"
+    },
+    {
+      "slug": "hopkins",
+      "name": "Anna Hopkins",
+      "label": "W9"
+    },
+    {
+      "slug": "franke",
+      "name": "Skylar Franke",
+      "label": "W11"
+    },
+    {
+      "slug": "peloza",
+      "name": "Elizabeth Peloza",
+      "label": "W12"
+    },
+    {
+      "slug": "ferreira",
+      "name": "David Ferreira",
+      "label": "W13"
+    }
+  ],
+  "votes": [
+    {
+      "id": 1,
+      "date": "Oct 17, 2023",
+      "summary": "Council dissolved the volunteer Urban Design Peer Review Panel, which reviewed new-development design, after sponsors argued it added delay/cost during the housing crisis.",
+      "result": "Passed 10-4 (1 absent)",
+      "source": {
+        "label": "eSCRIBE minutes",
+        "url": "https://pub-london.escribemeetings.com/Meeting.aspx?Id=555beee4-82d2-484c-8f61-4b4b15d29063&Agenda=PostMinutes&lang=English"
+      },
+      "sourceQuality": "primary",
+      "cells": {
+        "morgan": {
+          "position": "for"
+        },
+        "stevenson": {
+          "position": "for"
+        },
+        "mcalister": {
+          "position": "for"
+        },
+        "lewis": {
+          "position": "for"
+        },
+        "cuddy": {
+          "position": "for"
+        },
+        "rahman": {
+          "position": "for"
+        },
+        "trosow": {
+          "position": "against"
+        },
+        "s-lehman": {
+          "position": "for"
+        },
+        "hopkins": {
+          "position": "against"
+        },
+        "franke": {
+          "position": "against"
+        },
+        "peloza": {
+          "position": "for"
+        },
+        "ferreira": {
+          "position": "against"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "date": "Dec 19, 2023",
+      "summary": "Council formally reprimanded Ward 4 Coun. Susan Stevenson after the Integrity Commissioner found her September 2023 social-media posts breached the Code of Conduct.",
+      "result": "Passed 9-6",
+      "source": {
+        "label": "eSCRIBE minutes",
+        "url": "https://pub-london.escribemeetings.com/Meeting.aspx?Id=b029de50-a4bc-4bfa-b72b-1be8dba26a2c&Agenda=PostMinutes&lang=English"
+      },
+      "sourceQuality": "primary",
+      "cells": {
+        "morgan": {
+          "position": "for"
+        },
+        "stevenson": {
+          "position": "against"
+        },
+        "mcalister": {
+          "position": "for"
+        },
+        "lewis": {
+          "position": "for"
+        },
+        "cuddy": {
+          "position": "for"
+        },
+        "rahman": {
+          "position": "for"
+        },
+        "trosow": {
+          "position": "against"
+        },
+        "s-lehman": {
+          "position": "against"
+        },
+        "hopkins": {
+          "position": "for"
+        },
+        "franke": {
+          "position": "for"
+        },
+        "peloza": {
+          "position": "for"
+        },
+        "ferreira": {
+          "position": "for"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "date": "Feb 29, 2024",
+      "summary": "A councillor motion to cut roughly $867,000 from London Police Service's four-year vehicle/equipment funding, as part of the 2024-2027 Multi-Year Budget debate.",
+      "result": "Motion failed, 7-8",
+      "source": {
+        "label": "Secondary-sourced only, see footnote 2",
+        "url": ""
+      },
+      "sourceQuality": "secondary",
+      "cells": {
+        "morgan": {
+          "position": "against",
+          "arithmetic": true,
+          "footnote": 2
+        },
+        "stevenson": {
+          "position": "against",
+          "arithmetic": true,
+          "footnote": 2
+        },
+        "mcalister": {
+          "position": "for",
+          "footnote": 2
+        },
+        "lewis": {
+          "position": "against",
+          "arithmetic": true,
+          "footnote": 2
+        },
+        "cuddy": {
+          "position": "against",
+          "arithmetic": true,
+          "footnote": 2
+        },
+        "rahman": {
+          "position": "for",
+          "footnote": 2
+        },
+        "trosow": {
+          "position": "for",
+          "footnote": 2
+        },
+        "s-lehman": {
+          "position": "against",
+          "arithmetic": true,
+          "footnote": 2
+        },
+        "hopkins": {
+          "position": "for",
+          "footnote": 2
+        },
+        "franke": {
+          "position": "for",
+          "footnote": 2
+        },
+        "peloza": {
+          "position": "for",
+          "footnote": 2
+        },
+        "ferreira": {
+          "position": "for",
+          "footnote": 2
+        }
+      }
+    },
+    {
+      "id": 4,
+      "date": "Sept 24, 2024",
+      "summary": "Council introduced a \"Rental Unit Repair Licence\" requiring landlords issuing renoviction (N-13) notices to obtain a licence, permit, and certified report, with escalating fines.",
+      "result": "Passed 14-0 (1 absent)",
+      "source": {
+        "label": "eSCRIBE minutes (PDF)",
+        "url": "https://pub-london.escribemeetings.com/FileStream.ashx?DocumentId=112076"
+      },
+      "sourceQuality": "primary",
+      "cells": {
+        "morgan": {
+          "position": "for"
+        },
+        "stevenson": {
+          "position": "for"
+        },
+        "mcalister": {
+          "position": "for"
+        },
+        "lewis": {
+          "position": "for"
+        },
+        "cuddy": {
+          "position": "for"
+        },
+        "rahman": {
+          "position": "for"
+        },
+        "trosow": {
+          "position": "for"
+        },
+        "s-lehman": {
+          "position": "absent"
+        },
+        "hopkins": {
+          "position": "for"
+        },
+        "franke": {
+          "position": "for"
+        },
+        "peloza": {
+          "position": "for"
+        },
+        "ferreira": {
+          "position": "for"
+        }
+      }
+    },
+    {
+      "id": 5,
+      "date": "Sept 24, 2024",
+      "summary": "A referral motion (same meeting as #4) to add temporary-accommodation requirements strengthening the renoviction bylaw's tenant protections.",
+      "result": "Motion failed, 5-9 (1 absent)",
+      "source": {
+        "label": "eSCRIBE minutes (PDF)",
+        "url": "https://pub-london.escribemeetings.com/FileStream.ashx?DocumentId=112076"
+      },
+      "sourceQuality": "primary",
+      "cells": {
+        "morgan": {
+          "position": "against"
+        },
+        "stevenson": {
+          "position": "against"
+        },
+        "mcalister": {
+          "position": "for"
+        },
+        "lewis": {
+          "position": "against"
+        },
+        "cuddy": {
+          "position": "against"
+        },
+        "rahman": {
+          "position": "for"
+        },
+        "trosow": {
+          "position": "for"
+        },
+        "s-lehman": {
+          "position": "absent"
+        },
+        "hopkins": {
+          "position": "for"
+        },
+        "franke": {
+          "position": "for"
+        },
+        "peloza": {
+          "position": "against"
+        },
+        "ferreira": {
+          "position": "against"
+        }
+      }
+    },
+    {
+      "id": 6,
+      "date": "Nov 5, 2024",
+      "summary": "As part of its homeless-encampment response plan, Council barred new overnight/daytime resting spaces for people experiencing homelessness from the main street of any of London's five Business Improvement Areas.",
+      "result": "Passed 9-6",
+      "source": {
+        "label": "eSCRIBE minutes",
+        "url": "https://pub-london.escribemeetings.com/Meeting.aspx?Id=7a596f32-2a13-424f-a990-c28c025000b7&Agenda=PostMinutes&lang=English"
+      },
+      "sourceQuality": "primary",
+      "cells": {
+        "morgan": {
+          "position": "for"
+        },
+        "stevenson": {
+          "position": "for"
+        },
+        "mcalister": {
+          "position": "for"
+        },
+        "lewis": {
+          "position": "for"
+        },
+        "cuddy": {
+          "position": "for"
+        },
+        "rahman": {
+          "position": "against"
+        },
+        "trosow": {
+          "position": "against"
+        },
+        "s-lehman": {
+          "position": "for"
+        },
+        "hopkins": {
+          "position": "against"
+        },
+        "franke": {
+          "position": "against"
+        },
+        "peloza": {
+          "position": "against"
+        },
+        "ferreira": {
+          "position": "against"
+        }
+      }
+    },
+    {
+      "id": 7,
+      "date": "Dec 17, 2024",
+      "summary": "Council approved new boundaries for all 14 wards (Final Option 1, as amended), effective for the Oct. 26, 2026 election.",
+      "result": "Passed 14-1",
+      "source": {
+        "label": "eSCRIBE minutes",
+        "url": "https://pub-london.escribemeetings.com/Meeting.aspx?Id=4abd8ab1-7fc8-4b92-80fc-0086554133b8&Agenda=PostMinutes&lang=English"
+      },
+      "sourceQuality": "primary",
+      "cells": {
+        "morgan": {
+          "position": "for"
+        },
+        "stevenson": {
+          "position": "for"
+        },
+        "mcalister": {
+          "position": "for"
+        },
+        "lewis": {
+          "position": "for"
+        },
+        "cuddy": {
+          "position": "for"
+        },
+        "rahman": {
+          "position": "against"
+        },
+        "trosow": {
+          "position": "for"
+        },
+        "s-lehman": {
+          "position": "for"
+        },
+        "hopkins": {
+          "position": "for"
+        },
+        "franke": {
+          "position": "for"
+        },
+        "peloza": {
+          "position": "for"
+        },
+        "ferreira": {
+          "position": "for"
+        }
+      }
+    },
+    {
+      "id": 8,
+      "date": "Dec 17, 2024",
+      "summary": "Council suspended Stevenson's pay for 30 days after the Integrity Commissioner found a pattern of bullying/harassment of Deputy City Manager Kevin Dickins. A prior amendment to reduce the sanction to 5 days failed.",
+      "result": "Passed 8-6, Stevenson recused (5-day amendment failed 5-9)",
+      "source": {
+        "label": "eSCRIBE minutes",
+        "url": "https://pub-london.escribemeetings.com/Meeting.aspx?Id=4abd8ab1-7fc8-4b92-80fc-0086554133b8&Agenda=PostMinutes&lang=English"
+      },
+      "sourceQuality": "primary",
+      "cells": {
+        "morgan": {
+          "position": "for"
+        },
+        "stevenson": {
+          "position": "recused"
+        },
+        "mcalister": {
+          "position": "for"
+        },
+        "lewis": {
+          "position": "against"
+        },
+        "cuddy": {
+          "position": "for"
+        },
+        "rahman": {
+          "position": "against"
+        },
+        "trosow": {
+          "position": "for"
+        },
+        "s-lehman": {
+          "position": "against"
+        },
+        "hopkins": {
+          "position": "for"
+        },
+        "franke": {
+          "position": "for"
+        },
+        "peloza": {
+          "position": "for"
+        },
+        "ferreira": {
+          "position": "for"
+        }
+      }
+    },
+    {
+      "id": 9,
+      "date": "Apr 1, 2025",
+      "summary": "Council restored $610,577 in daytime drop-in funding for Ark Aid Street Mission's 696 Dundas St. location, after a March 2025 committee vote had rejected it.",
+      "result": "Passed 11-3 (1 absent)",
+      "source": {
+        "label": "eSCRIBE minutes",
+        "url": "https://pub-london.escribemeetings.com/Meeting.aspx?Id=b4e4a4d9-7c35-4803-8a11-a266aa5c4172&Agenda=PostMinutes&lang=English"
+      },
+      "sourceQuality": "primary",
+      "cells": {
+        "morgan": {
+          "position": "for"
+        },
+        "stevenson": {
+          "position": "against",
+          "footnote": 1
+        },
+        "mcalister": {
+          "position": "for"
+        },
+        "lewis": {
+          "position": "for"
+        },
+        "cuddy": {
+          "position": "for"
+        },
+        "rahman": {
+          "position": "for"
+        },
+        "trosow": {
+          "position": "for"
+        },
+        "s-lehman": {
+          "position": "against"
+        },
+        "hopkins": {
+          "position": "for"
+        },
+        "franke": {
+          "position": "for"
+        },
+        "peloza": {
+          "position": "for"
+        },
+        "ferreira": {
+          "position": "for"
+        }
+      }
+    },
+    {
+      "id": 10,
+      "date": "Nov 4, 2025",
+      "summary": "Council approved a councillor pay raise (base pay ~$67,420 → ~$94,000, effective for the term starting after the Oct. 2026 election), following an external compensation review; declined to add severance pay.",
+      "result": "Passed 9-6",
+      "source": {
+        "label": "CBC, primary eSCRIBE division not retrieved",
+        "url": "https://www.cbc.ca/news/canada/london/london-council-pay-raise-9.6966731"
+      },
+      "sourceQuality": "secondary",
+      "cells": {
+        "morgan": {
+          "position": "for",
+          "footnote": 3
+        },
+        "stevenson": {
+          "position": "against",
+          "footnote": 3
+        },
+        "mcalister": {
+          "position": "for",
+          "arithmetic": true,
+          "footnote": 3
+        },
+        "lewis": {
+          "position": "for",
+          "arithmetic": true,
+          "footnote": 3
+        },
+        "cuddy": {
+          "position": "for",
+          "arithmetic": true,
+          "footnote": 3
+        },
+        "rahman": {
+          "position": "against",
+          "footnote": 3
+        },
+        "trosow": {
+          "position": "against",
+          "footnote": 3
+        },
+        "s-lehman": {
+          "position": "for",
+          "arithmetic": true,
+          "footnote": 3
+        },
+        "hopkins": {
+          "position": "against",
+          "footnote": 3
+        },
+        "franke": {
+          "position": "for",
+          "arithmetic": true,
+          "footnote": 3
+        },
+        "peloza": {
+          "position": "for",
+          "arithmetic": true,
+          "footnote": 3
+        },
+        "ferreira": {
+          "position": "against",
+          "footnote": 3
+        }
+      }
+    },
+    {
+      "id": 11,
+      "date": "Nov 18-20, 2025",
+      "summary": "Budget Committee shaved the Mayor's proposed 2026 property-tax increase from 3.6% to 3.4% (part of the 2026 Annual Budget Update, see \"How to read this\").",
+      "result": "Passed 12-3",
+      "source": {
+        "label": "News coverage, primary eSCRIBE division not retrieved",
+        "url": ""
+      },
+      "sourceQuality": "secondary",
+      "cells": {
+        "morgan": {
+          "position": "for",
+          "arithmetic": true,
+          "footnote": 4
+        },
+        "stevenson": {
+          "position": "for",
+          "arithmetic": true,
+          "footnote": 4
+        },
+        "mcalister": {
+          "position": "for",
+          "arithmetic": true,
+          "footnote": 4
+        },
+        "lewis": {
+          "position": "for",
+          "arithmetic": true,
+          "footnote": 4
+        },
+        "cuddy": {
+          "position": "for",
+          "arithmetic": true,
+          "footnote": 4
+        },
+        "rahman": {
+          "position": "for",
+          "arithmetic": true,
+          "footnote": 4
+        },
+        "trosow": {
+          "position": "against",
+          "footnote": 4
+        },
+        "s-lehman": {
+          "position": "for",
+          "arithmetic": true,
+          "footnote": 4
+        },
+        "hopkins": {
+          "position": "against",
+          "footnote": 4
+        },
+        "franke": {
+          "position": "for",
+          "arithmetic": true,
+          "footnote": 4
+        },
+        "peloza": {
+          "position": "for",
+          "arithmetic": true,
+          "footnote": 4
+        },
+        "ferreira": {
+          "position": "against",
+          "footnote": 4
+        }
+      }
+    },
+    {
+      "id": 12,
+      "date": "Jun 16 / 23, 2026",
+      "summary": "Committee endorsed \"Downtown Reimagined,\" a 10-year, 58-action, $48M (unallocated) downtown plan; Council ratified it a week later.",
+      "result": "Passed 11-2 at committee (2 absent); full-Council minutes not yet published. eSCRIBE shows agenda only for June 23 (item 4.2, 8th SPPC Report); minutes appear once adopted at the next Council meeting (~mid-July 2026)",
+      "source": {
+        "label": "eSCRIBE committee minutes",
+        "url": "https://pub-london.escribemeetings.com/Meeting.aspx?Id=a1f160a0-0ce3-4a5a-8c16-928242b55c4d&Agenda=PostMinutes&lang=English"
+      },
+      "sourceQuality": "primary",
+      "cells": {
+        "morgan": {
+          "position": "for"
+        },
+        "stevenson": {
+          "position": "against",
+          "footnote": 5
+        },
+        "mcalister": {
+          "position": "for"
+        },
+        "lewis": {
+          "position": "absent",
+          "footnote": 5
+        },
+        "cuddy": {
+          "position": "for"
+        },
+        "rahman": {
+          "position": "for"
+        },
+        "trosow": {
+          "position": "for",
+          "footnote": 5
+        },
+        "s-lehman": {
+          "position": "for"
+        },
+        "hopkins": {
+          "position": "for"
+        },
+        "franke": {
+          "position": "for"
+        },
+        "peloza": {
+          "position": "absent"
+        },
+        "ferreira": {
+          "position": "for"
+        }
+      }
+    },
+    {
+      "id": 13,
+      "date": "Oct 17, 2023",
+      "summary": "A councillor motion directing staff to study the feasibility and cost of a mandatory lobbyist registry for London, a public log of who lobbies city hall, which Ontario cities may create but London does not have.",
+      "result": "Motion failed, 6-8 (1 absent)",
+      "source": {
+        "label": "eSCRIBE minutes",
+        "url": "https://pub-london.escribemeetings.com/Meeting.aspx?Id=555beee4-82d2-484c-8f61-4b4b15d29063&Agenda=PostMinutes&lang=English"
+      },
+      "sourceQuality": "primary",
+      "cells": {
+        "morgan": {
+          "position": "against"
+        },
+        "stevenson": {
+          "position": "against"
+        },
+        "mcalister": {
+          "position": "for"
+        },
+        "lewis": {
+          "position": "against"
+        },
+        "cuddy": {
+          "position": "against"
+        },
+        "rahman": {
+          "position": "for"
+        },
+        "trosow": {
+          "position": "for"
+        },
+        "s-lehman": {
+          "position": "against"
+        },
+        "hopkins": {
+          "position": "for"
+        },
+        "franke": {
+          "position": "for",
+          "footnote": 6
+        },
+        "peloza": {
+          "position": "against"
+        },
+        "ferreira": {
+          "position": "for",
+          "footnote": 6
+        }
+      }
+    }
+  ],
+  "footnotes": [
+    "Row 9 (Ark Aid): Full roll call now confirmed from the primary eSCRIBE minutes (Apr 1, 2025 Council). Final motion (moved Hopkins, seconded Ferreira: continue the limited day drop-in at 696 Dundas, $610,577): Passed 11-3. Yeas: Morgan, Hopkins, Lewis, Hillier, Peloza, McAlister, Cuddy, Trosow, Franke, Ferreira, Rahman. Nays: S. Lehman, Stevenson, Pribil. Absent: Van Meerbergen. The same minutes record three preceding divisions worth knowing: a Stevenson/Hillier amendment to relocate services away from 696 Dundas immediately failed 5-9 (Yeas: Hillier, Lehman, Cuddy, Stevenson, Pribil); a Lehman/Lewis compromise to fund only until Aug 31 failed 5-9 (Yeas: Morgan, Hillier, Peloza, Lehman, Franke); a Ferreira/Peloza amendment passed 9-5 (Nays: Hillier, Lehman, Cuddy, Stevenson, Pribil); a challenge to the chair's ruling was sustained 11-3 (Nays: Hillier, Lehman, Stevenson). Note the Cuddy nuance: he sided with the Stevenson bloc on the relocate and Ferreira/Peloza amendments but voted For the final funding motion. Morgan voted For final funding but had supported the until-Aug-31 time limit. The same minutes also record the companion shelter-bed division (432 William St. “Cronyn Warner,” $3,078,130 for 70 emergency shelter spaces, plus $511,293 to Salvation Army Centre of Hope): passed 13-1, sole Nay Hillier, Van Meerbergen absent, meaning Stevenson, S. Lehman, and Pribil voted For the shelter-bed funding while voting Against the drop-in funding. The two votes together are the full picture of each member's Ark Aid position.",
+    "Row 3 (police-budget trim): The 7 \"For\" (voted to cut) (McAlister, Rahman, Trosow, Hopkins, Franke, Peloza, Ferreira) come from a single AI-summarized secondary-news account, not independently corroborated by a second outlet or by primary eSCRIBE minutes. The 5 \"Against*\" cells are filled by arithmetic only (7 For + 8 Against = 15, matching the reported 7-8 result) and inherit the same single-source caveat as the named list they're built on.",
+    "Row 10 (pay raise): The 6 \"Against\" (Stevenson, Trosow, Rahman, Hopkins, Van Meerbergen, Ferreira) and Morgan's \"For\" are individually named and corroborated across two outlets (CBC, Western Gazette). The 8 \"For*\" cells are the only mathematically possible position given the confirmed 9-6-0 tally, but no source names any of them individually.",
+    "Row 11 (2026 Budget tax-relief amendment): The 3 \"Against\" (Ferreira, Trosow, Hopkins) are named in news coverage of the Nov 18-20, 2025 Budget Committee meeting. The 9 \"For*\" cells are arithmetic-only (3 Against + 12 For = 15, matching 12-3). No source names any of them individually, and the primary eSCRIBE division for this item was not retrieved this pass.",
+    "Row 12 (Downtown Reimagined, committee stage): the 11-2 division was specifically on part b), implementing actions within existing approved budgets. Parts a/c/d passed 13-0 with Stevenson voting Yea: her Against is against implementing the plan, not against receiving the report. A Trosow/Stevenson referral for more consultation failed 3-11 (Trosow moved the referral but voted For part b). Lewis was present earlier in the same item and left before this division. “Absent” is correct for the recorded endorsement vote, but he was not absent from the meeting; Peloza was absent throughout the item.",
+    "Row 13 (lobbyist registry study): Ferreira and Franke moved the motion. Contemporaneous CBC coverage reported the tally as 5-9; the official minutes record 6-8 (Yeas: Hopkins, McAlister, Trosow, Franke, Ferreira, Rahman). The minutes govern here. The vote was on studying a registry, not creating one; it failed, and London has no lobbyist registry."
+  ],
+  "howToRead": [
+    "Recorded divisions only. Every row below comes from an actual named or roll-call vote at Council or a standing committee. Some decisions never get one (a voice vote, a consent-agenda item, or a strong-mayor \"deemed adopted\" outcome); where that's the case, we say so plainly instead of guessing.",
+    "Why some budgets were \"never voted on.\" London has run under Ontario's strong-mayor system since the 2022-2026 term began. Here's how a budget passes now: the Mayor alone writes the budget and puts it on the table. Council can't vote the whole thing up or down; it can only pass amendments, by ordinary vote, within a set window. The Mayor then has 10 days to veto any amendment, and Council can override a veto with a 2/3 vote. If the Mayor doesn't veto, the budget (his document plus the surviving amendments) is \"deemed adopted.\" It becomes law without any single final vote. Josh Morgan has not vetoed a single amendment this term. So for the 2024-2027 Multi-Year Budget and its Annual Updates, the individual amendment votes are the record. That's why you'll see rows like \"2026 Budget Update tax-relief amendment\" below instead of one \"budget\" row.",
+    "Cell values: For / Against / Absent / Recused / Unconf (the tally is confirmed but this member's individual position is not: see the vote's footnote) / — (not on Council for this vote, or not a 2026 candidate with a council record).",
+    "An asterisk (*) marks a cell filled by complete, explicit arithmetic: every other named position plus the confirmed tally leaves only one possible position for this member. It is never inference from silence. Each asterisked row has a footnote naming the source of the confirmed positions it's built on.",
+    "Every vote line and every matrix row links to the underlying minutes. Where the primary eSCRIBE minutes couldn't be surfaced, it links to the best available secondary source, marked as such."
+  ]
+}

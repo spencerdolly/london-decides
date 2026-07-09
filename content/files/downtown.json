@@ -1,0 +1,679 @@
+{
+  "slug": "downtown",
+  "title": "The Downtown File",
+  "kicker": "31.5% office vacancy · ~130 empty storefronts · a $48M plan with no money attached",
+  "researchedDate": "July 4, 2026",
+  "ruler": "The whole plan to fix downtown costs about $48M, and has no money attached until at least the 2028 budget, so the first real dollar belongs to the council elected this October.",
+  "intro": [
+    "This page is an options brief. It walks through the main ways cities try to revive a struggling downtown: the best evidence for and against each one, what it cost where it was actually tried, and what a London-sized version would likely cost, with the math shown, or honestly marked as not derivable. It exists so voters can demand costed answers instead of slogans.",
+    "It is not a plan, and it recommends nothing. Every option gets the same treatment: evidence for, evidence against, real costs, and who actually holds the power to decide. Where a tool is legally outside council's reach (like a storefront vacancy tax) or outside its control (like police deployment), the page says so.",
+    "Research was completed July 4, 2026, and every claim links to a source that loads and says what's claimed."
+  ],
+  "baseline": [
+    {
+      "title": "The headline number: empty offices",
+      "body": [
+        {
+          "text": "Downtown office vacancy was 13.6% in 2019. It hit 31.4% in Q3 2024 (roughly 1.3 million sq ft empty) and stood at 31.5% in Q4 2025, the highest downtown office vacancy of any major Canadian city CBRE tracks.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/london/london-s-downtown-office-vacancy-rate-is-still-the-highest-in-canada-here-s-what-could-turn-it-around-9.7038953"
+          }
+        },
+        {
+          "text": "Q1 2026: still 31.5%, with more space emptying than filling (negative absorption, in industry terms), while the national downtown average fell to 18.2%. London is moving against the national tide.",
+          "source": {
+            "label": "CBRE Q1 2026",
+            "url": "https://www.cbre.ca/insights/figures/london-ontario-office-figures-q1-2026"
+          }
+        },
+        {
+          "text": "The pain sits in the older Class B and C buildings. Class A downtown is 19.8% vacant. Downtown holds just over 4.5 million sq ft, more than 75% of the city's office space, so what happens here is the citywide office story.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/london/london-s-core-has-more-vacant-office-space-than-any-other-canadian-city-cbre-1.7338759"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Storefronts and who lives downtown",
+      "body": [
+        {
+          "text": "17% of downtown commercial retail spaces sat empty as of mid-2025: about 350,000 sq ft and roughly 130 empty storefronts out of 660-plus, mostly on Richmond, Dundas and Wellington.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/london/reimagine-downtown-report-9.7233781"
+          }
+        },
+        {
+          "text": "A 2023 staff report measured ground-floor retail vacancy at 18% using a different counting method, so \"roughly flat\" is the honest trend, not \"improved.\" The same report found one owner, Farhi Holdings, held 59% of vacant downtown properties.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/london/downtown-london-s-commercial-vacancy-is-25-per-cent-with-few-easy-or-cheap-solutions-report-says-1.6854344"
+          }
+        },
+        {
+          "text": "The number running the other way: downtown's residential population grew to 11,700-plus in 2025 from about 9,000 in 2021, up 29% in five years versus 18% citywide. And 1,500-plus housing units were permitted downtown over 2021–2025, roughly 375 a year (derived from that total).",
+          "source": {
+            "label": "Downtown Reimagined plan (PDF)",
+            "url": "https://getinvolved.london.ca/download_file/1816/656"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Downtown Reimagined: $48M, no money attached",
+      "body": [
+        {
+          "text": "The city's new 10-year downtown plan (June 2026) contains 58 actions and four \"Big Moves\": a dedicated Downtown Office with a permits-and-events concierge, upgraded public spaces, a \"River District\" connecting downtown to the Thames, and building on the UNESCO City of Music designation.",
+          "source": {
+            "label": "Downtown Reimagined plan (PDF)",
+            "url": "https://getinvolved.london.ca/download_file/1816/656"
+          }
+        },
+        {
+          "text": "The staff report's own words: implementing all actions costs \"approximately $48 million,\" and \"there are no immediate operating or capital budget impacts associated with this report.\" Funding is expected through the 2028, 2032 and 2036 budget cycles, so the $48M has no money attached yet, and the first real money decision belongs to the council elected this October.",
+          "source": {
+            "label": "SPPC staff report (PDF)",
+            "url": "https://getinvolved.london.ca/download_file/1815/656"
+          }
+        },
+        {
+          "text": "What actually got voted: committee received the plan, moved ahead only on actions that fit inside existing budgets, and pushed everything needing new money to the 2028–2031 budget. Skeptics on council said drug use and homelessness had to be addressed first; the development industry and downtown BIA backed the plan.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/london/downtown-london-report-9.7237442"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Feeling safe versus reported crime",
+      "body": [
+        {
+          "text": "Official reported crime is falling: the London area (CMA) Crime Severity Index was 61.2 in 2024, down 6% from 2023, against a national index of 77.9 (down 4%). The decline is driven by non-violent crime, now 29% below 2019; violent crime severity (76.17 in 2024) is still about 19% above 2019. London police recorded shootings down 48% (27 to 14) in 2024.",
+          "source": {
+            "label": "StatCan",
+            "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/250722/t004a-eng.htm"
+          }
+        },
+        {
+          "text": "Perception hasn't moved with it: the Nanos-run Community Voices survey scored \"London as a safe place to live\" at 6.4/10, unchanged from 2023, with 44% naming homelessness the top issue. The downtown plan's engagement found safety and visible drug use coming up again and again as reasons people avoid the core.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/london/survey-finds-londoners-quality-of-life-ratings-up-but-concerns-remain-over-homelessness-housing-and-safety-9.6941555"
+          }
+        },
+        {
+          "text": "No downtown-specific public crime numbers exist. Neither London police nor Statistics Canada publishes a downtown-level breakdown, so any candidate claim about \"downtown crime rates\" has no official public source. A candidate quoting only perception, or only the falling index, is giving half the picture.",
+          "source": {
+            "label": "LPS annual report",
+            "url": "https://www.lpsannualreport.ca/safety/crime-analysis"
+          }
+        }
+      ]
+    },
+    {
+      "title": "What London already runs and built",
+      "body": [
+        {
+          "text": "London already runs a full menu of downtown incentives through its Community Improvement Plan: façade loans (50% up to $50,000), building-code upgrade loans (up to $200,000), a redevelopment tax grant, 100% rebates on residential development charges, an office-to-residential grant of up to $35,000 per unit, and a fit-out grant for vacant storefronts (50% up to $50,000, about $975,000 a year).",
+          "source": {
+            "label": "city incentives page",
+            "url": "https://london.ca/business-development/community-improvement-incentives"
+          }
+        },
+        {
+          "text": "On transit: the BRT Downtown Loop was completed in 2024 (King, Queens, Wellington, Ridout, four stops). What council killed in 2019 were the north ($147M, failed 5–8) and west ($72M) legs.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/london/brt-london-transit-1.5070330"
+          }
+        },
+        {
+          "text": "The East London Link and Wellington Gateway are still under construction, with full service expected late 2027 (East London Link) and late 2028 (Wellington Gateway), per the city's rapid-transit page.",
+          "source": {
+            "label": "london.ca/rapidtransit",
+            "url": "https://london.ca/rapidtransit"
+          }
+        },
+        {
+          "text": "The last big public-space bet: Dundas Place cost the city about $16M (roughly $27M all-in with utility work) and opened December 2019, with 2017 projections of over $1M a year to operate. Businesses reported sales down 25–30% during construction. No formal evaluation of what it delivered was ever published, and the current budget for programming the street isn't public either.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/london/london-ontario-flex-street-downtown-dundas-1.4412135"
+          }
+        }
+      ]
+    }
+  ],
+  "bothTrue": [
+    {
+      "afterSection": "Storefronts and who lives downtown",
+      "left": {
+        "fig": "31.5%",
+        "text": "of downtown offices sit empty, the highest of any major Canadian city"
+      },
+      "right": {
+        "fig": "+29%",
+        "text": "downtown residents since 2021, to 11,700-plus, outpacing the 18% citywide"
+      }
+    }
+  ],
+  "bars": [
+    {
+      "title": "Downtown office vacancy",
+      "note": "One axis: office vacancy %. London figures 2019–Q4 2025 via CBC; Q1 2026 and the Canada-downtowns row via CBRE Q1 2026. The national row is a benchmark, not London.",
+      "rows": [
+        {
+          "label": "2019",
+          "value": 13.6,
+          "display": "13.6%"
+        },
+        {
+          "label": "Q3 2024",
+          "value": 31.4,
+          "display": "31.4%"
+        },
+        {
+          "label": "Q4 2025",
+          "value": 31.5,
+          "display": "31.5%"
+        },
+        {
+          "label": "Q1 2026",
+          "value": 31.5,
+          "display": "31.5%"
+        },
+        {
+          "label": "Canada downtowns, Q1 2026",
+          "value": 18.2,
+          "display": "18.2%"
+        }
+      ],
+      "source": {
+        "label": "CBC",
+        "url": "https://www.cbc.ca/news/canada/london/london-s-downtown-office-vacancy-rate-is-still-the-highest-in-canada-here-s-what-could-turn-it-around-9.7038953"
+      },
+      "afterSection": "The headline number: empty offices"
+    },
+    {
+      "title": "Empty, by type",
+      "afterSection": "Storefronts and who lives downtown",
+      "note": "Office space and street-level storefronts are different problems with different fixes.",
+      "rows": [
+        {
+          "label": "Offices",
+          "value": 31.5,
+          "display": "31.5%"
+        },
+        {
+          "label": "Storefronts",
+          "value": 17,
+          "display": "17%"
+        }
+      ],
+      "source": {
+        "label": "CBC",
+        "url": "https://www.cbc.ca/news/canada/london/reimagine-downtown-report-9.7233781"
+      }
+    }
+  ],
+  "options": [
+    {
+      "name": "Pay to turn offices into homes",
+      "whatItIs": "Grants per unit or per square foot that make converting empty offices into apartments financially worth a developer's while. London already runs one; Calgary runs the country's biggest.",
+      "evidenceFor": [
+        {
+          "text": "In Calgary, developer demand beat the money: intake was paused in 2023 because applications outran the fund, and the program counts 21 projects, 2.68 million sq ft converting, and 2,667 homes in the pipeline.",
+          "source": {
+            "label": "City of Calgary",
+            "url": "https://www.calgary.ca/development/downtown-calgary-incentive-program.html"
+          }
+        },
+        {
+          "text": "The trend is national: a record seven conversion projects removed roughly 1.5 million sq ft of office space in Q1 2026 alone, including one London project.",
+          "source": {
+            "label": "CBRE",
+            "url": "https://www.cbre.ca/press-releases/strong-toronto-office-leasing-momentum-drops-national-downtown-vacancy-rate"
+          }
+        },
+        {
+          "text": "London's program has real uptake: about $3.8M of its $10M committed across 109 approved units, including 195 Dufferin (94 units, 40% affordable), with the first completed conversion at 376 Richmond St.",
+          "source": {
+            "label": "city release",
+            "url": "https://london.ca/newsroom/second-office-residential-conversion-project-receives-cip-incentive-program-funding"
+          }
+        }
+      ],
+      "evidenceAgainst": [
+        {
+          "text": "The vacancy math is humbling: CBRE's own analysis found Calgary's downtown vacancy \"would only be a percentage point higher if the program didn't exist,\" after more than $200M of city money. CBRE's Alberta chair: \"If you gauge... the success of the program today, no, it hasn't been good.\"",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/calgary/downtown-calgary-office-conversions-1.7497519"
+          }
+        },
+        {
+          "text": "Only a minority of buildings physically work: Gensler, after scoring 1,300-plus North American buildings, found only about 25% suitable for conversion. Cost overruns are real. One Calgary heritage conversion roughly doubled in cost, and three early projects pulled out.",
+          "source": {
+            "label": "Gensler",
+            "url": "https://www.gensler.com/blog/what-we-learned-assessing-office-to-residential-conversions"
+          }
+        },
+        {
+          "text": "London's own caveats: as of June 2025, none of the grant-funded units had opened; funded units are not required to be affordable; and downtown vacancy kept climbing after the program launched (27.3% to 31.5%). Whether the subsidy works is genuinely contested.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/london/farhi-plans-more-downtown-office-to-housing-conversions-using-city-incentive-1.7551034"
+          }
+        }
+      ],
+      "costElsewhere": [
+        {
+          "text": "Calgary: up to $75/sq ft (max $15M per property); over $200M of city money invested to date per the mayor, about $67,000–$70,000 of public money per pipeline home (derived: $200M ÷ ~3,000 homes).",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/calgary/more-calgary-downtown-office-conversion-projects-9.6986824"
+          }
+        },
+        {
+          "text": "London: $35,000 per unit base (raised from $28,000 in July 2024), stackable to about $50,000 with a separate ~$45,000-per-affordable-unit incentive; the $10M pot is carved out of London's $74M federal Housing Accelerator money.",
+          "source": {
+            "label": "city release",
+            "url": "https://london.ca/newsroom/city-london-approves-first-application-new-office-residential-cip-incentive-program"
+          }
+        }
+      ],
+      "londonScale": {
+        "text": "London's current pot: $10M ÷ $35,000 per unit ≈ 285 units, the city's stated target. A Calgary-style program on all ~1.3 million vacant sq ft at $75/sq ft ≈ $97.5M; applying Gensler's 25%-convertible finding, ~325,000 sq ft × $75 ≈ $24.4M, yielding roughly 325 homes at Calgary's observed ~1,000 sq ft of office per home. Caveat: the vacant-square-footage figure dates from Q3 2024; nothing newer is published.",
+        "derivable": true,
+        "source": {
+          "label": "city release",
+          "url": "https://london.ca/newsroom/second-office-residential-conversion-project-receives-cip-incentive-program-funding"
+        }
+      },
+      "whoDecides": {
+        "jurisdiction": "city",
+        "note": "Council designs and votes the incentive through its Community Improvement Plan; the current $10M is federal money, but going beyond it means property-tax dollars or new senior-government funds."
+      }
+    },
+    {
+      "name": "Foot patrols, cameras, and clean teams",
+      "whatItIs": "Four different tools with very different evidence behind them: dedicated police foot patrols (London has a 22-member downtown unit), police-plus-health co-response teams (COAST), surveillance cameras (17 downtown as of 2018), and BIA clean-team or ambassador programs.",
+      "evidenceFor": [
+        {
+          "text": "The best foot-patrol evidence is real: the Philadelphia Foot Patrol Experiment (a randomized trial across 120 violent-crime hotspots) found a 23% relative reduction in reported violent crime while officers were out walking.",
+          "source": {
+            "label": "DOJ CrimeSolutions",
+            "url": "https://crimesolutions.ojp.gov/ratedprograms/police-foot-patrol-philadelphia-2009"
+          }
+        },
+        {
+          "text": "Co-response teams clearly divert calls: COAST handles 100–150 client calls a month that would otherwise need a patrol response, per Carleton University's early evaluation; Toronto's crisis service resolved 78% of 911-sourced calls with no police involvement in its first six months.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/london/as-a-tool-to-help-those-in-crisis-coast-program-gets-positive-early-review-1.6584569"
+          }
+        },
+        {
+          "text": "CCTV works in the right settings: a 40-year systematic review of 80 evaluations found a ~13% overall crime reduction, strongest in parking lots and property crime, and only for actively monitored systems.",
+          "source": {
+            "label": "systematic review",
+            "url": "https://ericpiza.net/2020/12/02/cctv-review/"
+          }
+        }
+      ],
+      "evidenceAgainst": [
+        {
+          "text": "Foot-patrol effects fade: the same registry records no significant difference once officers withdrew, with deterrence decaying during deployment and crime measurably pushed to nearby blocks. London's own unit supervisor conceded displacement \"could very well happen.\"",
+          "source": {
+            "label": "DOJ CrimeSolutions",
+            "url": "https://crimesolutions.ojp.gov/ratedprograms/police-foot-patrol-philadelphia-2009"
+          }
+        },
+        {
+          "text": "For co-response, the systematic-review literature (26 studies) finds a \"lack of evidence to evaluate effectiveness\" beyond call diversion, no rigorous evidence that it reduces downtown reported crime or how safe people say they feel.",
+          "source": {
+            "label": "academic review",
+            "url": "https://link.springer.com/article/10.1186/s12888-018-1836-2"
+          }
+        },
+        {
+          "text": "CCTV's effects on violent street crime are weak, passive systems show no significant effect, and no verified evidence was found that cameras make people feel safer. Clean-team and ambassador claims are almost entirely self-reported. No rigorous Canadian evaluation exists.",
+          "source": {
+            "label": "systematic review",
+            "url": "https://onlinelibrary.wiley.com/doi/10.1111/1745-9133.12419"
+          }
+        }
+      ],
+      "costElsewhere": [
+        {
+          "text": "Winnipeg's downtown ambassador partnership took a $5M initial provincial investment plus $3.6M more in 2022. A serious 24/7 operation in a mid-size downtown runs millions a year, not hundreds of thousands.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/manitoba/downtown-safety-partnership-winnipeg-1.5629045"
+          }
+        },
+        {
+          "text": "London's own anchors: 17 cameras cost about $70,000 a year to run as of 2018 (~$4,000 per camera, derived); no line-item cost for the 22-member foot patrol unit or COAST's total budget has ever been published. Nearby: the Old East Village BIA spends about $60,000 a year on graffiti cleanup, a third of its whole budget.",
+          "source": {
+            "label": "Global News",
+            "url": "https://globalnews.ca/news/4118163/how-surveillance-cameras-help-police-respond-to-crime-in-downtown-london/"
+          }
+        }
+      ],
+      "londonScale": {
+        "text": "Salary floor only: an LPS first-class constable makes $120,445 base, so ten additional dedicated core officers ≈ 10 × $120,445 ≈ $1.2M a year minimum, before benefits, supervision and equipment, which have no citable figure. The harder limit: under Ontario's policing law, council sets only the total police budget and cannot direct deployment; the board and chief decide where officers go.",
+        "derivable": true,
+        "source": {
+          "label": "LPS salary grid",
+          "url": "https://www.londonpolice.ca/en/careers/Salary-and-Benefits.aspx"
+        }
+      },
+      "whoDecides": {
+        "jurisdiction": "city",
+        "note": "Council votes the global police budget, CCTV, and BIA top-ups, but it legally cannot direct police deployment, so \"more foot patrols\" is a promise council can fund, not order."
+      }
+    },
+    {
+      "name": "Tax or fill the empty buildings",
+      "whatItIs": "Tools aimed at the empty buildings themselves: a residential vacant-home tax (now legal for London to adopt), a storefront vacancy tax (not legal without provincial change), the existing vacant-building registry, and pop-up programs in empty storefronts.",
+      "evidenceFor": [
+        {
+          "text": "Since March 27, 2024, Ontario lets every single- and upper-tier municipality adopt a vacant-home tax. It is now purely a council choice, and Toronto, Ottawa, Hamilton, Windsor and Sault Ste. Marie already run programs.",
+          "source": {
+            "label": "Ontario",
+            "url": "https://www.ontario.ca/page/municipal-vacant-home-tax"
+          }
+        },
+        {
+          "text": "London has history with the reverse incentive: until 2019 the city actually paid commercial landlords a 30% tax rebate on vacant space (about $1.8M a year), and council phased it out over the downtown business association's objection.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/london/vacancy-rebate-london-1.4956457"
+          }
+        },
+        {
+          "text": "The registry lever already exists: By-law A-35 puts risky buildings vacant 30-plus days on an inspection registry with owner-paid fees and fines, and the fire department's monthly list ran to 100-plus vacant buildings citywide in 2020.",
+          "source": {
+            "label": "city bylaw",
+            "url": "https://london.ca/by-laws/vacant-buildings-law-35"
+          }
+        },
+        {
+          "text": "One more lever council already holds, usable now without a new by-law, a provincial change, or a fresh staff report: the Property Standards By-law (CP-24) lets by-law officers order an owner to repair, maintain, or secure a neglected or vacant building to a minimum standard, enforced through Building Code Act offences and administrative fines, running alongside the A-35 registry above. The honest limit: it bites on a building's condition and security, not on whether it sits empty, so it reaches a derelict or unsecured vacant building today, but not a well-kept one.",
+          "source": {
+            "label": "city bylaw",
+            "url": "https://london.ca/by-laws/property-standards-law-cp-24"
+          }
+        }
+      ],
+      "evidenceAgainst": [
+        {
+          "text": "The tool most candidates reach for is one council doesn't have: a storefront vacancy tax has no legal basis in Ontario law. Toronto's own study concluded it would need a change in provincial law, and London councillors have said the same on the record.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/toronto/vacant-storefront-tax-proposal-1.5485846"
+          }
+        },
+        {
+          "text": "A residential vacant-home tax taxes empty homes. It does not touch empty offices or storefronts, which are downtown's actual problem. And pop-up programs need landlords to say yes: one owner held 59% of vacant downtown properties in 2023, and the international model (Renew Newcastle) is self-reported advocacy with no independent evaluation.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/london/downtown-london-s-commercial-vacancy-is-25-per-cent-with-few-easy-or-cheap-solutions-report-says-1.6854344"
+          }
+        }
+      ],
+      "costElsewhere": [
+        {
+          "text": "Toronto's residential vacant-home tax raises revenue and puts modest pressure on owners to rent or sell; the commercial version is untested in Ontario because it isn't legal. London's nearest costed storefront tool is the fit-out grant at roughly $975,000 a year.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/london/city-storefront-grant-a-bid-to-boost-business-fill-london-downtown-vacancies-1.7501251"
+          }
+        }
+      ],
+      "londonScale": {
+        "text": "Not derivable. Vacant-home-tax revenue depends on the rate and uptake council would set, no current registry count is published, and a bigger pop-up program has no published unit costs. What is certain: the only storefront tools council holds today are the registry, fines, fit-out grants, and the expired-rebate history. A storefront vacancy tax requires Queen's Park first.",
+        "derivable": false
+      },
+      "whoDecides": {
+        "jurisdiction": "shared-province",
+        "note": "A residential vacant-home tax is council's alone to adopt since March 2024; a storefront vacancy tax requires provincial legislation, so a candidate promising one is really promising a lobbying campaign. Council also already holds condition-and-safety levers it can use now: the Property Standards By-law, the A-35 vacant-building registry, and the upkeep clauses in the Business Licensing By-law, though these govern how a building is kept, not whether it sits empty."
+      }
+    },
+    {
+      "name": "More events and street life",
+      "whatItIs": "Filling the core with markets, music, festivals and street events to drive foot traffic and change perception. Dundas Place was built as the stage; the BIA reports 800-plus events a year drawing about 2 million visitors (BIA-sourced figures).",
+      "evidenceFor": [
+        {
+          "text": "Events are the core's strongest existing asset on the available data: 800-plus events a year and roughly 2 million visitors (BIA-reported), with a daytime population around 43,000.",
+          "source": {
+            "label": "Downtown Reimagined plan (PDF)",
+            "url": "https://getinvolved.london.ca/download_file/1816/656"
+          }
+        },
+        {
+          "text": "The city already runs weekly summer programming on Dundas Place (salsa, jazz, art walks), and the downtown plan's Big Move 4 doubles down through the UNESCO City of Music designation.",
+          "source": {
+            "label": "city release",
+            "url": "https://london.ca/newsroom/additional-weekly-programming-begins-dundas-place-support-dining-shopping-core"
+          }
+        }
+      ],
+      "evidenceAgainst": [
+        {
+          "text": "This is the weakest evidence base of all six options: no attendance figures for any Dundas Place event are published, and no evaluation links London's event spending to fuller storefronts or safety outcomes. The claims are mostly organizers reporting their own vibrancy.",
+          "source": {
+            "label": "Downtown Reimagined plan (PDF)",
+            "url": "https://getinvolved.london.ca/download_file/1816/656"
+          }
+        },
+        {
+          "text": "Events don't touch the structural problem, which is empty offices; the plan itself pairs events with conversion and housing for that reason. And the cautionary tale is local: Dundas Place businesses reported sales down 25–30% during construction, and six years after opening the core still needed a rescue plan.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/london/dundas-street-businesses-compensation-1.5207421"
+          }
+        }
+      ],
+      "costElsewhere": [
+        {
+          "text": "Hamilton's downtown placemaking grant pays $500–$5,000 per one-day event and up to $15,000 per series, a rare published price list. London's only public figures are the 2017 Dundas Place projections: over $1M a year all-in ($850,000 operations, $200,000 security).",
+          "source": {
+            "label": "City of Hamilton",
+            "url": "https://www.hamilton.ca/people-programs/community-funding-grant-programs/downtown-hamilton-creative-placemaking-grant"
+          }
+        }
+      ],
+      "londonScale": {
+        "text": "A Hamilton-style micro-grant stream funding 50 events a year at the $5,000 cap ≈ $250,000 a year (derived from Hamilton's posted rates). A full events strategy's cost is not derivable. The essential missing number is London's own current spend, which no candidate or voter can currently look up.",
+        "derivable": true,
+        "source": {
+          "label": "City of Hamilton",
+          "url": "https://www.hamilton.ca/people-programs/community-funding-grant-programs/downtown-hamilton-creative-placemaking-grant"
+        }
+      },
+      "whoDecides": {
+        "jurisdiction": "city",
+        "note": "Council votes city programming budgets and Dundas Place operations directly; the BIA levy and sponsors carry the rest."
+      }
+    },
+    {
+      "name": "Bring in a big institution",
+      "whatItIs": "Using a university or college campus, civic building, or health facility to guarantee daily foot traffic that has to show up, the strategy behind Fanshawe's three downtown buildings.",
+      "evidenceFor": [
+        {
+          "text": "Brantford is the strongest documented Canadian downtown turnaround built on an anchor: from 39 Wilfrid Laurier students in 1999 to about 2,700 by 2012 across 20-plus downtown buildings, with the city's opening move costing just $1.4M.",
+          "source": {
+            "label": "Globe and Mail",
+            "url": "https://www.theglobeandmail.com/report-on-business/industry-news/property-report/how-brantford-renewed-interest-and-activity-downtown/article4229561/"
+          }
+        },
+        {
+          "text": "London's own precedent delivered bodies: 130 Dundas opened in 2018 with 1,600 students after the city committed $9M over 10 years, a vote that failed 7–7 before passing 8–7.",
+          "source": {
+            "label": "Global News",
+            "url": "https://globalnews.ca/news/4412394/kingsmill-department-store-new-fanshawe-college-campus/"
+          }
+        },
+        {
+          "text": "Anchors create daily foot traffic that events can't: Hamilton's $84.6M McMaster downtown health campus (city share $20M) puts roughly 4,000 students a year through the core.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/hamilton/headlines/mcmaster-shows-off-its-new-84m-downtown-health-campus-1.3075961"
+          }
+        }
+      ],
+      "evidenceAgainst": [
+        {
+          "text": "It takes a decade-plus to reach critical mass, with heritage-demolition and displacement fights along the way. Brantford levelled a historic block, and Kitchener's $65.1M downtown city hall sent displaced tenants to the OMB.",
+          "source": {
+            "label": "Globe and Mail",
+            "url": "https://www.theglobeandmail.com/report-on-business/industry-news/property-report/how-brantford-renewed-interest-and-activity-downtown/article4229561/"
+          }
+        },
+        {
+          "text": "London has already played this card twice, with Fanshawe and the arena/market cluster: over $100M of city money into the core across two decades, per a sitting councillor, and vacancy still hit records. An anchor strategy now means naming a new tenant of scale. None is proposed in any public document.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/london/is-the-city-doing-enough-to-deal-with-downtown-s-vacant-buildings-1.5960786"
+          }
+        }
+      ],
+      "costElsewhere": [
+        {
+          "text": "The verified range of city contributions in comparable moves: $1.4M (Brantford's library renovation) to $29M (London's 2011 Fanshawe grant), with Hamilton's $20M McMaster share between. London's one verified per-seat number: $9M ÷ 1,600 students = $5,625 of city money per student seat at 130 Dundas.",
+          "source": {
+            "label": "Globe and Mail",
+            "url": "https://www.theglobeandmail.com/report-on-business/industry-news/property-report/how-brantford-renewed-interest-and-activity-downtown/article4229561/"
+          }
+        }
+      ],
+      "londonScale": {
+        "text": "Not derivable. The cost depends entirely on which anchor, and no public document currently names one. The verified comparables run $1.4M to $29M in city money. The honest question is not \"do anchors work\" but \"which institution, what ceiling, and what happens if no anchor says yes.\"",
+        "derivable": false
+      },
+      "whoDecides": {
+        "jurisdiction": "city",
+        "note": "Council votes the capital grants (lawful only through the Community Improvement Plan or economic-development powers), but the institution itself, and usually the province, decides whether to come."
+      }
+    },
+    {
+      "name": "Aim for more people living downtown",
+      "whatItIs": "Making downtown population, not office occupancy, the explicit goal, on the theory that residents keep the core busy 18 hours a day in a way offices no longer do. Downtown Reimagined floats 5,000 new units and 20,000 residents.",
+      "evidenceFor": [
+        {
+          "text": "Downtown population is already the core's best-performing number: up 29% in five years versus 18% citywide, reaching 11,700-plus residents.",
+          "source": {
+            "label": "Downtown Reimagined plan (PDF)",
+            "url": "https://getinvolved.london.ca/download_file/1816/656"
+          }
+        },
+        {
+          "text": "The existing tools all push the same direction (conversion grants, 100% development-charge rebates, federal Housing Accelerator money), and every office floor converted also subtracts vacant square footage.",
+          "source": {
+            "label": "city incentives page",
+            "url": "https://london.ca/business-development/community-improvement-incentives"
+          }
+        }
+      ],
+      "evidenceAgainst": [
+        {
+          "text": "Permitted is not built, and built is not occupied: none of the conversion-grant units had opened as of June 2025, and the funded units carry no affordability requirement.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/london/farhi-plans-more-downtown-office-to-housing-conversions-using-city-incentive-1.7551034"
+          }
+        },
+        {
+          "text": "The plan's numbers are targets to set targets, with no dates and no interim milestones, and the housing push leans on the same contested subsidy math as the conversion option.",
+          "source": {
+            "label": "Downtown Reimagined plan (PDF)",
+            "url": "https://getinvolved.london.ca/download_file/1816/656"
+          }
+        }
+      ],
+      "costElsewhere": [
+        {
+          "text": "The plan's whole $48M is the ceiling of what's currently on the table, and it is unallocated, waiting on the 2028 budget cycle. Per-unit subsidy at current rates: $35,000 city grant plus a 10-year 100% development-charge rebate whose value varies per unit.",
+          "source": {
+            "label": "SPPC staff report (PDF)",
+            "url": "https://getinvolved.london.ca/download_file/1815/656"
+          }
+        }
+      ],
+      "londonScale": {
+        "text": "The pace arithmetic voters should see: 1,500-plus units permitted over 2021–2025 ≈ 375 a year. At that pace, 5,000 units takes about 13 years, longer than the plan's 10-year horizon. Reaching 20,000 residents means adding roughly 8,300 people; at the downtown average of 1.7 persons per household, that's about 4,900 occupied units, consistent with the 5,000-unit target. All inputs from the plan; the division is ours.",
+        "derivable": true,
+        "source": {
+          "label": "Downtown Reimagined plan (PDF)",
+          "url": "https://getinvolved.london.ca/download_file/1816/656"
+        }
+      },
+      "whoDecides": {
+        "jurisdiction": "city",
+        "note": "Council sets the targets, the CIP money, and the zoning; the private market decides whether the units actually get built."
+      }
+    }
+  ],
+  "interfaceNote": {
+    "title": "Where this file meets the Homelessness File",
+    "body": [
+      {
+        "text": "The loop, stated neutrally: the plan's engagement found visible drug use and fear of crime keep people from spending time downtown, which directly affects leasing decisions and foot traffic, while official reported crime is falling. Perception of disorder chokes off the foot traffic every option above is trying to create, which is why candidates will be tempted to promise downtown revival through homelessness policy. The two files connect; they are not the same file. The full picture is at /files/homelessness/.",
+        "source": {
+          "label": "Downtown Reimagined plan (PDF)",
+          "url": "https://getinvolved.london.ca/download_file/1816/656"
+        }
+      },
+      {
+        "text": "The fight over where services go runs through both files: on November 5, 2024, council voted 9–6 that resting spaces for people experiencing homelessness not be located on the main street of any of London's five BIAs, understood to target Ark Aid's 696 Dundas space in Old East Village.",
+        "source": {
+          "label": "CBC",
+          "url": "https://www.cbc.ca/news/canada/london/council-approves-encampment-response-but-wants-services-kept-away-from-bias-1.7374701"
+        }
+      },
+      {
+        "text": "Business associations are meanwhile buying safety themselves: London BIAs have hired private security and say they can't keep absorbing the cost. Argyle used $125,000 in two-year city funding for a safety director, and Old East Village runs its own safety grants.",
+        "source": {
+          "label": "CBC",
+          "url": "https://www.cbc.ca/news/canada/london/london-businesses-bias-take-safety-into-their-own-hands-to-hire-more-security-1.7165087"
+        }
+      },
+      {
+        "text": "One attribution caution: the BIA voice in the resting-space coverage is the Old East Village BIA, not Downtown London. No direct on-record Downtown London BIA statement on the November 2024 motion was found. Its strategic plan names \"safety and social challenges\" as top member concerns while noting the BIA controls none of policing, housing, or health policy.",
+        "source": {
+          "label": "Downtown London BIA plan (PDF)",
+          "url": "https://www.downtownlondon.ca/wp-content/uploads/2025/11/Interim-Strategic-Plan-2026.pdf"
+        }
+      }
+    ]
+  },
+  "askYourCandidates": [
+    "One owner holds most of the vacant downtown properties, and council can't force anyone to fill a building. What would you actually do to get those buildings back into use?",
+    "The grant to turn empty offices into apartments has approved plenty of units but opened none, while downtown office vacancy kept climbing. Would you keep funding it as is, change the terms, or stop it, and how would you know it's working?",
+    "You might want more police downtown, but council can't tell the police where to go. How would you actually get more officers onto those blocks?",
+    "The $48-million downtown plan isn't funded yet. What's the first piece you would pay for, and what would you cut or raise to cover it?",
+    "Dundas Place has been open for years and the city never published an evaluation of what it delivered. Would you commit to publishing one, by when, and what would it have to show for you to call it money well spent?",
+    "Council voted to keep homelessness services off business-district main streets. Would you keep that, drop it, or change it, and if not there, where should they go?"
+  ],
+  "notSourced": [
+    "Crime Severity Index \"64.3 (2023) → 56.2 (2024)\" and \"largest drop in Ontario\": commercial-blog-only, partly contradicted by Statistics Canada; replaced site-wide with the official 61.2 / down 6% figures.",
+    "Annual cost of the LPS 22-member downtown foot patrol unit: no published figure; only base-salary arithmetic is possible.",
+    "A \"fully loaded\" per-officer cost (~$130,000–$150,000): estimate only; the verified base salary is $120,445–$131,285.",
+    "Downtown-specific reported-crime statistics: no public core-level dataset exists from LPS or StatCan.",
+    "Current downtown CCTV camera count and cost after the 2024 expansion: the 17-camera/$70,000 figures are 2018-vintage.",
+    "Downtown London BIA clean-team dollar spend: the BIA publishes a levy chart without numbers.",
+    "The actual current annual city spend animating Dundas Place, and attendance for any Dundas Place event: only 2017 projections are public.",
+    "Covent Garden Market operating deficit or bailout figure: none published; only a $5.7M capital repair is verified.",
+    "Core Area Action Plan \"~$22M\" total: the best-sourced figure is $18.9M, and no formal outcome evaluation of the plan exists.",
+    "\"$10M city grant per Fanshawe campus\": wrong as framed; verified: $9M over 10 years for 130 Dundas, plus a $29M 2011 grant resting on a single source.",
+    "Fanshawe student counts at 137 Dundas and 431 Richmond: never published, so no per-seat cost beyond 130 Dundas.",
+    "The 685 Richmond St conversion grant amount: the unit count (41) is verified; the dollar figure was never published.",
+    "Brantford \"$130M institutional investment including $21M city\": appears only in unverifiable search snippets.",
+    "Current count of buildings on the A-35 vacant-building registry and its fee schedule: the bylaw is verified; counts and fees are not published."
+  ]
+}

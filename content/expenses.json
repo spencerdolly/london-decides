@@ -1,0 +1,211 @@
+{
+  "researchedDate": "July 5, 2026",
+  "note": "Office expenses councillors billed to the city, from the city's own quarterly reports. These are office budgets (travel, conferences, tech, constituency costs), not salaries.",
+  "years": [
+    "2023",
+    "2024",
+    "2025",
+    "2026 (Q1)"
+  ],
+  "councillors": [
+    {
+      "name": "Hadleigh McAlister",
+      "ward": 1,
+      "runningIn2026": "Ward 1",
+      "byYear": {
+        "2023": 12051.46,
+        "2024": 18142.38,
+        "2025": 16034.94,
+        "2026 (Q1)": 4630.06
+      },
+      "total": 50858.84
+    },
+    {
+      "name": "Shawn Lewis",
+      "ward": 2,
+      "runningIn2026": "Ward 2",
+      "byYear": {
+        "2023": 18485.84,
+        "2024": 17074.42,
+        "2025": 15512.14,
+        "2026 (Q1)": 3812.84
+      },
+      "total": 54885.24
+    },
+    {
+      "name": "Peter Cuddy",
+      "ward": 3,
+      "runningIn2026": "Ward 3",
+      "byYear": {
+        "2023": 16922.68,
+        "2024": 15834.65,
+        "2025": 13332.77,
+        "2026 (Q1)": 5732.14
+      },
+      "total": 51822.24
+    },
+    {
+      "name": "Susan Stevenson",
+      "ward": 4,
+      "runningIn2026": "Mayor",
+      "byYear": {
+        "2023": 17817.83,
+        "2024": 19534.38,
+        "2025": 15664.17,
+        "2026 (Q1)": 2714.97
+      },
+      "total": 55731.35
+    },
+    {
+      "name": "Jerry Pribil",
+      "ward": 5,
+      "runningIn2026": null,
+      "byYear": {
+        "2023": 14116.61,
+        "2024": 19813.19,
+        "2025": 18000.01,
+        "2026 (Q1)": 2756.2
+      },
+      "total": 54686.01
+    },
+    {
+      "name": "Sam Trosow",
+      "ward": 6,
+      "runningIn2026": "Ward 6",
+      "byYear": {
+        "2023": 10630.72,
+        "2024": 14336.1,
+        "2025": 13396.13,
+        "2026 (Q1)": 812.14
+      },
+      "total": 39175.09
+    },
+    {
+      "name": "Corrine Rahman",
+      "ward": 7,
+      "runningIn2026": "Ward 5",
+      "byYear": {
+        "2023": 15783.9,
+        "2024": 19819.15,
+        "2025": 15717.52,
+        "2026 (Q1)": 4975.35
+      },
+      "total": 56295.92
+    },
+    {
+      "name": "Steve Lehman",
+      "ward": 8,
+      "runningIn2026": "Ward 8",
+      "byYear": {
+        "2023": 9579.69,
+        "2024": 10828.92,
+        "2025": 14333.97,
+        "2026 (Q1)": 1700.56
+      },
+      "total": 36443.14
+    },
+    {
+      "name": "Anna Hopkins",
+      "ward": 9,
+      "runningIn2026": "Ward 9",
+      "byYear": {
+        "2023": 15912.1,
+        "2024": 13398.3,
+        "2025": 19234.57,
+        "2026 (Q1)": 3115.32
+      },
+      "total": 51660.29
+    },
+    {
+      "name": "Paul Van Meerbergen",
+      "ward": 10,
+      "runningIn2026": null,
+      "byYear": {
+        "2023": 264.66,
+        "2024": 2047.08,
+        "2025": 1416.32,
+        "2026 (Q1)": 550.36
+      },
+      "total": 4278.42
+    },
+    {
+      "name": "Skylar Franke",
+      "ward": 11,
+      "runningIn2026": "Ward 11",
+      "byYear": {
+        "2023": 22999.27,
+        "2024": 21238.96,
+        "2025": 11971.22,
+        "2026 (Q1)": 4491.96
+      },
+      "total": 60701.41
+    },
+    {
+      "name": "Elizabeth Peloza",
+      "ward": 12,
+      "runningIn2026": "Ward 12",
+      "byYear": {
+        "2023": 11610.13,
+        "2024": 16601.87,
+        "2025": 15808.59,
+        "2026 (Q1)": 4974.16
+      },
+      "total": 48994.75
+    },
+    {
+      "name": "David Ferreira",
+      "ward": 13,
+      "runningIn2026": "Ward 13",
+      "byYear": {
+        "2023": 11603.75,
+        "2024": 14874.19,
+        "2025": 17994.96,
+        "2026 (Q1)": 1557.86
+      },
+      "total": 46030.76
+    },
+    {
+      "name": "Steven Hillier",
+      "ward": 14,
+      "runningIn2026": null,
+      "byYear": {
+        "2023": 1892.72,
+        "2024": 2124.0,
+        "2025": 2290.81,
+        "2026 (Q1)": 531.0
+      },
+      "total": 6838.53
+    }
+  ],
+  "sources": [
+    {
+      "label": "2023 Councillors' Expenses (Q4 year-end posting)",
+      "url": "https://london.ca/sites/default/files/2024-01/2023%20-%204th%20Quarter%20Expense%20Posting.pdf"
+    },
+    {
+      "label": "2024 Councillors' Expenses (Q4 year-end posting)",
+      "url": "https://london.ca/sites/default/files/2025-03/4th%20Quarter%20Expense%20Posting-MARCH%20FINAL.pdf"
+    },
+    {
+      "label": "2025 Councillors' Expenses (Q4 year-end posting)",
+      "url": "https://london.ca/sites/default/files/2026-03/Q4%202025%20POSTING%20-%20FINAL-Updated%202.pdf"
+    },
+    {
+      "label": "2026 Councillors' Expenses (Q1 update)",
+      "url": "https://london.ca/sites/default/files/2026-04/2026%20Q1%20Expenses%20-%20Councillors.pdf"
+    },
+    {
+      "label": "City Council page (report index)",
+      "url": "https://london.ca/government/council-civic-administration/city-council"
+    }
+  ],
+  "caveats": [
+    "Annual figures come from the city's year-end (4th quarter) cumulative postings, which list every expense from January through December of that year; interim quarterly postings are superseded by these year-end documents. 2026 covers Q1 only.",
+    "Totals cover the councillor office accounts in each disclosure: General Expense Account, Subscriptions & Memberships, Councillors' Office Travel Account, and Councillors' Office Postage Account. Line items include event tickets, conference registration and travel, ward meetings, office supplies, contract assistant hours, newsletters/mailouts, advertising, and a transportation allowance.",
+    "Expenses billed through external board memberships appear in the same disclosures but are excluded from these totals: Susan Stevenson (London Police Services Board $8,616.15 in 2023; $12,965.28 in 2024; $6,071.08 in 2025; plus Middlesex-London Paramedic Services Authority Board $1,116.11 in 2024 and $1,134.27 in 2025; Western Fair Association $541.50 in 2024 and $299.72 in 2025), Steve Lehman (Police Services Board $127.20 in 2023), Elizabeth Peloza (Western Fair Association $273.00 in 2024).",
+    "The city's postings note that some 4th-quarter 2023, 4th-quarter 2024, and 1st-quarter 2026 items were pending reconciliation by Financial Services when published and are subject to change.",
+    "2022 is excluded: the city's 2022 posting covers the full calendar year, which mostly belongs to the previous council term (this council took office November 15, 2022), and December-only amounts are not separable.",
+    "The mayor is not included in these reports and no separate quarterly mayor's-office expense report is posted on the city-council page; the annual signed Statements of Remuneration and Expenses for Elected Officials (which include the mayor) are at https://london.ca/sites/default/files/2025-03/2024%20Statements%20signed.pdf.",
+    "runningIn2026 reflects the site's roster snapshot (June 30 / July 3, 2026); nominations remain open until August 21, 2026. Paul Van Meerbergen had not filed as of that snapshot but no source confirms retirement; Jerry Pribil is on leave from council to run provincially and has not filed municipally."
+  ]
+}

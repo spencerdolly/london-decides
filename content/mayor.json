@@ -1,0 +1,555 @@
+{
+  "researchedDate": "July 2, 2026 · updated July 3, 2026",
+  "glance": "Seven candidates are registered for mayor as of June 30, 2026, and the field can still grow. Nominations stay open until August 21. Media coverage treats it as a two-way race between incumbent Josh Morgan, who won in 2022 with 65.7% of the vote, and Ward 4 councillor Susan Stevenson; public-affairs consultant Kirsten Krose also drew dedicated launch coverage. Whoever wins holds Ontario's 'strong mayor' powers: propose the budget alone, veto council amendments, hire and fire the city manager.",
+  "issues": [
+    {
+      "jurisdiction": "shared-province",
+      "title": "Homelessness and the downtown core",
+      "situation": "A CBC-commissioned survey found homelessness and drugs topping voter concerns. Much of the city's response runs through money outside the tax-supported budget (the privately administered Fund for Change and provincial Homelessness Prevention Program dollars), so it does not appear line by line in the budget council reviews.",
+      "honestNumbers": {
+        "text": "The Fund for Change exceeded $37M in donations, with investments in two municipal homelessness hubs and capital funding for 100 units of highly-supportive housing, per the mayor's January 2025 State of the City address. Meanwhile core office vacancy (a proxy for downtown revitalization) rose from 27.3% (2023) to 31.7% (Q3 2024) and 31.5% (Q4 2025), the highest rate of any major Canadian downtown.",
+        "source": { "label": "CTV News (Jan. 2025)", "url": "https://www.ctvnews.ca/london/article/mayor-morgan-strikes-defiant-tone-in-state-of-the-city-address-and-pledges-5-cap-on-2026-property-taxes/" }
+      },
+      "ask": "How much of the homelessness response should run through the tax-supported budget, where council and the public can see it line by line?"
+    },
+    {
+      "jurisdiction": "city",
+      "title": "Roads, transit and getting around",
+      "situation": "Road conditions ranked alongside homelessness at the top of voter concerns in a CBC-commissioned survey. Most candidates name roads, transit, or congestion as priorities; only a few attach named projects or mechanisms, and none has published numbered targets.",
+      "ask": "Name one road, intersection, or transit route you would fix first, and what 'fixed' means in numbers."
+    },
+    {
+      "jurisdiction": "city",
+      "title": "Property taxes",
+      "situation": "The mayor alone proposes the budget under strong-mayor rules, and the incumbent authored all four budgets of the 2024–2027 Multi-Year Budget. Increases started well above comparable cities, then came down.",
+      "honestNumbers": {
+        "text": "Property-tax increases under the current Multi-Year Budget, from the city's own tables: a 10.4% total levy increase in 2024 (8.7% of it from rates, the figure the average bill reflects), 7.3% in 2025, and 3.4% in 2026 after a committee amendment trimmed the Mayor's proposed 3.6% (down from a mid-cycle 6.4% forecast; no veto). A 4.7% increase from rates is forecast for 2027 (a forecast, not adopted) for a four-year average from rates of 6.0%.",
+        "source": { "label": "2026 Annual Budget Update (Adopted), p. 6", "url": "https://hdp-ca-prod-app-ldnca-getinvolved-files.s3.ca-central-1.amazonaws.com/9517/7152/5388/2026_Annual_Budget_Update_-_Adopted_-_FINAL.pdf" }
+      },
+      "ask": "What annual property-tax increase would you consider acceptable, and what specifically would you cut, defer, or fund differently to hit it?"
+    },
+    {
+      "jurisdiction": "city",
+      "title": "Policing and community safety",
+      "situation": "The single largest recurring new spending item of the current term was the February 2024 police budget increase. The province has separately clarified that strong-mayor powers cannot be used on police budgets.",
+      "honestNumbers": {
+        "text": "The $672M four-year, 189-position police budget alone accounted for roughly 5 of the 8.7 percentage points of the 2024 tax hike."
+      },
+      "ask": "Would you support the police budget growing faster than the rest of the city budget again, and what measurable public-safety results would justify it?"
+    },
+    {
+      "jurisdiction": "shared-federal",
+      "title": "Housing supply and approvals",
+      "situation": "London landed Canada's first Housing Accelerator Fund agreement in September 2023, and the city runs an office-to-residential conversion incentive. Federal dollars come with unit targets the next mayor inherits.",
+      "honestNumbers": {
+        "text": "Housing Accelerator Fund agreement: $74M as signed, later amended to up to $81.5M for 2,371 additional units between 2024 and 2026. Office-to-residential Community Improvement Plan: $35,000/unit forgivable loan."
+      },
+      "ask": "What would you change about how fast London approves housing, and how would you measure whether it worked?"
+    },
+    {
+      "jurisdiction": "shared-province",
+      "title": "Strong-mayor powers",
+      "situation": "London's mayor has held Ontario's strong-mayor powers since 2023. They include sole authority to propose the budget (council amends within 30 days, the mayor can veto, two-thirds to override), a veto and one-third-support proposal power on bylaws tied to provincial priorities like housing targets, and the power to hire and fire the city manager and senior staff alone.",
+      "honestNumbers": {
+        "text": "London has invoked strong-mayor powers roughly 25 times as of mid-2025, mostly to direct staff work; the incumbent has vetoed zero council budget amendments in the 2024 and 2025 cycles. The ~25 figure comes from an aggregate reported in search results and has not been independently verified against a primary tally."
+      },
+      "ask": "Which strong-mayor powers would you actually use, which would you refuse to use, and on what?"
+    }
+  ],
+  "candidates": [
+    {
+      "slug": "john-feher",
+      "name": "John Feher",
+      "initials": "JF",
+      "bio": "A London business owner, born in St. Thomas, with several years' experience working with the Canadian Mental Health Association; no prior elected office in London.",
+      "specificity": { "kind": "counted", "concrete": 4, "aspirational": 5 },
+      "platform": [
+        {
+          "text": "Weekly public road/construction updates",
+          "kind": "concrete",
+          "source": { "label": "campaign site", "url": "https://www.feherformayor.ca/" }
+        },
+        {
+          "text": "Monthly housing-approval-timeline reports",
+          "kind": "concrete",
+          "source": { "label": "campaign site", "url": "https://www.feherformayor.ca/" }
+        },
+        {
+          "text": "Quarterly downtown/business reviews",
+          "kind": "concrete",
+          "source": { "label": "campaign site", "url": "https://www.feherformayor.ca/" }
+        },
+        {
+          "text": "Public service-response dashboards",
+          "kind": "concrete",
+          "source": { "label": "campaign site", "url": "https://www.feherformayor.ca/" }
+        },
+        {
+          "text": "Infrastructure: 'fix infrastructure without excuses': roads, construction disruption, transit reliability, snow response",
+          "kind": "aspirational",
+          "source": { "label": "campaign site", "url": "https://www.feherformayor.ca/" },
+          "note": "priority area; underlying targets not numbered"
+        },
+        {
+          "text": "Housing and family support: faster approvals, neighbourhood planning balancing affordability and quality of life",
+          "kind": "aspirational",
+          "source": { "label": "campaign site", "url": "https://www.feherformayor.ca/" },
+          "note": "no figure given for how much faster approvals should be"
+        },
+        {
+          "text": "Local business: reduce regulatory friction, improve commercial corridors, support downtown confidence",
+          "kind": "aspirational",
+          "source": { "label": "campaign site", "url": "https://www.feherformayor.ca/" }
+        },
+        {
+          "text": "Fiscal responsibility: connect spending to measurable results, publish progress 'in accessible language'",
+          "kind": "aspirational",
+          "source": { "label": "campaign site", "url": "https://www.feherformayor.ca/" },
+          "note": "no numeric tax target found"
+        },
+        {
+          "text": "Waste collection: modernize for efficiency and neighbourhood cleanliness",
+          "kind": "aspirational",
+          "source": { "label": "campaign site", "url": "https://www.feherformayor.ca/" }
+        }
+      ],
+      "questionnaire": { "kind": "not-sent" },
+      "links": [
+        { "label": "WEBSITE", "url": "https://www.feherformayor.ca/" },
+        { "label": "EMAIL", "url": "mailto:Feherformayor@gmail.com" },
+        { "label": "PHONE", "url": "tel:519-719-0276" }
+      ],
+      "cautions": [
+        "His site was re-read in full on July 3, 2026; it is a single-page site and the platform above reflects everything published on it."
+      ]
+    },
+    {
+      "slug": "lawrence-zachary-howe",
+      "name": "Lawrence-Zachary Howe",
+      "initials": "LH",
+      "bio": "A mayoral candidate campaigning on transparency, dignity, and hope whose site publishes an extensive self-told biography (including youth- and men's-shelter stays and transitional housing before moving to London at 28) which he frames as his qualification on homelessness and poverty; no prior elected office was found.",
+      "specificity": { "kind": "counted", "concrete": 9, "aspirational": 3 },
+      "platform": [
+        {
+          "text": "Pledges to explain the reasoning behind every vote if elected, citing the sources that informed each decision",
+          "kind": "concrete",
+          "source": { "label": "campaign site", "url": "https://lawrencezachary.ca/" },
+          "note": "a process commitment"
+        },
+        {
+          "text": "A municipal construction company: an in-house city service to deliver London's own construction projects, which he argues would end contractor markups, delays and cost overruns",
+          "kind": "concrete",
+          "source": { "label": "Major Positions page", "url": "https://lawrencezachary.ca/major.html" },
+          "note": "no cost estimate or implementation analysis published"
+        },
+        {
+          "text": "A trimodal inland port: a municipal short-rail corporation exploiting the 401/402 junction, airport cargo capacity and CN/CPKC mainlines, with the city charging handling, sorting, terminal and shipping fees as non-tax revenue",
+          "kind": "concrete",
+          "source": { "label": "Major Positions page", "url": "https://lawrencezachary.ca/major.html" },
+          "note": "no cost estimates, feasibility studies or timelines published"
+        },
+        {
+          "text": "Municipal vertical farms using French-intensive market-garden methods, staffed largely by volunteers, with on-site solar and wind offsetting electricity costs, aimed at food insecurity",
+          "kind": "concrete",
+          "source": { "label": "Major Positions page", "url": "https://lawrencezachary.ca/major.html" },
+          "note": "the 31.5% food-insecurity figure the site cites is the campaign's own"
+        },
+        {
+          "text": "License local tradespeople, engineers and construction workers to do minor side-road repairs at their own cost, verified afterward by city inspectors",
+          "kind": "concrete",
+          "source": { "label": "Major Positions page", "url": "https://lawrencezachary.ca/major.html" }
+        },
+        {
+          "text": "Reclaim recycling-collection routes for businesses, non-profits and places of worship excluded under the provincial producer-responsibility shift (the site says 535 properties lost service)",
+          "kind": "concrete",
+          "source": { "label": "Major Positions page", "url": "https://lawrencezachary.ca/major.html" },
+          "note": "the 535 figure and $3–4M savings account are the campaign's own"
+        },
+        {
+          "text": "Police accountability: respond to Priority 2 calls as fast as Priority 1, judge performance on cleared rather than closed cases, and give no institution added funding until it demonstrates competence with current resources",
+          "kind": "concrete",
+          "source": { "label": "Major Positions page", "url": "https://lawrencezachary.ca/major.html" },
+          "note": "the response-time figures cited (9m11s vs 9h27m) are the campaign's own"
+        },
+        {
+          "text": "A heritage-protection bylaw stripping municipal operation and business licences from contractors and companies participating in historic-building demolition without council approval; stop selling historic properties and buy them back at fair market value 'once the revenue engines make it feasible'",
+          "kind": "concrete",
+          "source": { "label": "Major Positions page", "url": "https://lawrencezachary.ca/major.html" }
+        },
+        {
+          "text": "Enforce the existing 15-storey height maximum for Urban Corridors and Major Shopping Areas with no exceptions",
+          "kind": "concrete",
+          "source": { "label": "Major Positions page", "url": "https://lawrencezachary.ca/major.html" }
+        },
+        {
+          "text": "A 'Triple-Core Model': transition London from a single-hub to a triple-hub city for transit, utilities and emergency services to lower service costs across the city",
+          "kind": "aspirational",
+          "source": { "label": "Major Positions page", "url": "https://lawrencezachary.ca/major.html" },
+          "note": "concept only; no locations, costs or mechanism published"
+        },
+        {
+          "text": "Stated primary policy focus: 'improving infrastructure and institutional reliability while maximizing prosperity'",
+          "kind": "aspirational",
+          "source": { "label": "campaign site", "url": "https://lawrencezachary.ca/" }
+        },
+        {
+          "text": "Campaign centered on three values: Transparency, Dignity, Hope",
+          "kind": "aspirational",
+          "source": { "label": "campaign site", "url": "https://lawrencezachary.ca/" }
+        }
+      ],
+      "questionnaire": { "kind": "not-sent" },
+      "links": [
+        { "label": "WEBSITE", "url": "https://lawrencezachary.ca/" },
+        { "label": "EMAIL", "url": "mailto:vote@lawrencezachary.ca" }
+      ],
+      "cautions": [
+        "His 'Major Positions' page (which returned only a placeholder when fetched July 2) was fully live by July 3, 2026 and is reflected above. A referenced minor-positions page was not located.",
+        "The site publishes many city-specific figures (31.5% food insecurity, 9h27m Priority 2 police response, $3–4M recycling savings, 535 properties losing collection, 84,000 residents without doctors) that are the campaign's own claims and were not independently verified here.",
+        "None of the major proposals carries a published cost estimate, revenue projection or implementation analysis; the port, construction-company and vertical-farm proposals are presented as self-funding or savings-positive without figures.",
+        "All biographical detail is self-published on his campaign site; no independent news coverage of his candidacy was located in this research."
+      ]
+    },
+    {
+      "slug": "kirsten-krose",
+      "name": "Kirsten Krose",
+      "initials": "KK",
+      "bio": "A 41-year-old London native, founder and president of government-relations firm SWON Public Affairs, with staff experience in the Prime Minister's Office under Stephen Harper and in federal ministerial and provincial government offices; no prior elected office.",
+      "specificity": { "kind": "counted", "concrete": 0, "aspirational": 8 },
+      "platform": [
+        {
+          "text": "'Traffic That Moves': reducing congestion, 'smarter transportation solutions'",
+          "kind": "aspirational",
+          "source": { "label": "campaign site", "url": "https://kirstenkrose.ca/" },
+          "note": "no specific traffic-flow metric found"
+        },
+        {
+          "text": "'A City That Feels Safe': stronger community supports, better infrastructure, 'visible enforcement', with particular attention to violence against women and girls and downtown-core safety",
+          "kind": "aspirational",
+          "source": { "label": "campaign site", "url": "https://kirstenkrose.ca/" }
+        },
+        {
+          "text": "'Services That Work': reliable road maintenance and snow removal",
+          "kind": "aspirational",
+          "source": { "label": "campaign site", "url": "https://kirstenkrose.ca/" }
+        },
+        {
+          "text": "'Respect for Taxpayers': spending 'wisely, transparently, and responsibly'",
+          "kind": "aspirational",
+          "source": { "label": "campaign site", "url": "https://kirstenkrose.ca/" },
+          "note": "no numeric tax target found"
+        },
+        {
+          "text": "Housing/homelessness: 'assessing the reality' of housing and homelessness challenges and 'creating a viable plan'",
+          "kind": "aspirational",
+          "source": { "label": "campaign site", "url": "https://kirstenkrose.ca/" },
+          "note": "plan unspecified"
+        },
+        {
+          "text": "Reducing red tape for small businesses and attracting investment",
+          "kind": "aspirational",
+          "source": { "label": "campaign site", "url": "https://kirstenkrose.ca/" }
+        },
+        {
+          "text": "Healthcare and social services: strengthen London's community health infrastructure, mental-health supports, and access to social services",
+          "kind": "aspirational",
+          "source": { "label": "campaign site", "url": "https://kirstenkrose.ca/" },
+          "note": "pillar-level commitment citing her provincial social-services policy background; no program named"
+        },
+        {
+          "text": "Veterans and community support: honour commitments to veterans and invest in 'wraparound supports' for the most vulnerable, citing her involvement with Homes for Heroes, the Veterans Wellness Alliance and the Garrison Community Council",
+          "kind": "aspirational",
+          "source": { "label": "campaign site", "url": "https://kirstenkrose.ca/" }
+        }
+      ],
+      "questionnaire": { "kind": "not-sent" },
+      "links": [
+        { "label": "WEBSITE", "url": "https://kirstenkrose.ca/" },
+        { "label": "EMAIL", "url": "mailto:Kirsten@kirstenkrose.ca" },
+        { "label": "PHONE", "url": "tel:519-914-4704" }
+      ],
+      "cautions": [
+        "Her site was re-read in full on July 3, 2026, adding the healthcare and veterans pillars above; it also hosts campaign-trail blog posts (a London Cares facility tour, homelessness commentary) that signal focus areas but state no additional mechanisms."
+      ]
+    },
+    {
+      "slug": "bronagh-joyce-morgan",
+      "name": "Bronagh Joyce Morgan",
+      "initials": "BM",
+      "bio": "A registered mayoral candidate with no campaign website listed on the official candidate contact table; research located a London legal writer and former Green Party of Ontario provincial candidate of the same uncommon name, but could not confirm they are the same person.",
+      "specificity": { "kind": "no-platform", "checkedDate": "July 3, 2026" },
+      "platform": [],
+      "questionnaire": { "kind": "not-sent" },
+      "links": [
+        { "label": "EMAIL", "url": "mailto:bronaghjoycemorgan@gmail.com" }
+      ],
+      "cautions": [
+        "Identity match unconfirmed: a Queen's Law graduate, legal writer/editor, and former Green Party of Ontario candidate (London North Centre 2003, later Elgin–Middlesex–London) shares this uncommon name and London residency with the mayoral candidate, but no source directly ties the two together as certainly the same person. That biography is not attributed here; verify via the campaign's own contact before publication.",
+        "No 2026 mayoral platform statement was located in this research pass or in repeat searches on July 3, 2026. No campaign site, social account or news coverage of her platform surfaced. This is a genuine research gap, not a judgment on the candidate."
+      ]
+    },
+    {
+      "slug": "josh-morgan",
+      "name": "Josh Morgan",
+      "initials": "JM",
+      "bio": "Incumbent mayor since 2022 (elected with 65.7% of the vote), previously Ward 7 councillor 2014–2022, budget chair, and deputy mayor; he chairs the Federation of Canadian Municipalities' Big City Mayors' Caucus and is the first London mayor to seek re-election since 2010.",
+      "currentRole": "Incumbent mayor",
+      "recordChip": { "label": "RECORD · 2022–2026", "href": "/votes/", "member": "morgan" },
+      "specificity": { "kind": "counted", "concrete": 1, "aspirational": 1 },
+      "platform": [
+        {
+          "text": "Pledged to keep the 2026 increase under 5%; the proposed 3.6% was trimmed to 3.4% by a committee amendment that stood (per CTV News, Nov. 26, 2025, see record)",
+          "kind": "concrete",
+          "source": { "label": "CTV News", "url": "https://www.ctvnews.ca/london/article/mayor-morgan-strikes-defiant-tone-in-state-of-the-city-address-and-pledges-5-cap-on-2026-property-taxes/" },
+          "note": "the planned 4.7% for 2027 is a forecast, not adopted; mechanism is strong-mayor budget direction"
+        },
+        {
+          "text": "'Practical leadership' framing: affordability, safety, and progress reaching 'every neighbourhood and every Londoner', citing record housing starts, parks/community-space revitalization, office-to-residential conversions, and micro-modular shelters",
+          "kind": "aspirational",
+          "source": { "label": "campaign site", "url": "https://www.joshmorgan.ca/" },
+          "note": "the campaign site offers theme-level messaging; re-checked July 3, 2026: still no consolidated platform page with numbers or timelines"
+        }
+      ],
+      "questionnaire": { "kind": "not-sent" },
+      "links": [
+        { "label": "WEBSITE", "url": "https://www.joshmorgan.ca/" }
+      ],
+      "cautions": [
+        {
+          "text": "Two specific commitments listed on this page's July 2 version, finalizing a Master Mobility Plan within the first year, and calling an emergency provincial meeting on mental health and addictions (with alternate ambulance/police drop-off locations, a local paramedic dispatch system, and permanent COAST funding), were traced on July 3 to coverage of his September 2022 platform, not 2026 campaign material, and have been removed from his 2026 platform list.",
+          "source": {
+            "label": "BlackburnNews (Sept. 14, 2022)",
+            "url": "https://blackburnnews.com/london/london-news/2022/09/14/morgan-unveils-mayoral-platform-pledges-safety-inclusion/"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "susan-stevenson",
+      "name": "Susan Stevenson",
+      "initials": "SS",
+      "bio": "A 59-year-old accountant and Ward 4 councillor since 2022 who built her council profile around Old East Village (which she calls 'ground zero for our city's drug crisis') and demands for line-by-line accountability on homelessness spending; she is not seeking re-election in Ward 4.",
+      "currentRole": "Sitting Ward 4 councillor",
+      "recordChip": { "label": "RECORD · 2022–2026", "href": "/votes/", "member": "stevenson" },
+      "specificity": { "kind": "counted", "concrete": 0, "aspirational": 3 },
+      "platform": [
+        {
+          "text": "'More and more Londoners have been calling out for greater transparency and accountability, lower taxes and a safer downtown'",
+          "kind": "aspirational",
+          "note": "campaign statement on entering the race; no tax-rate target, homelessness-spending figure, or housing-unit target was found on her campaign site or in coverage as of July 3, 2026"
+        },
+        {
+          "text": "Mission: 'ensure the accountability and transparency of the municipality's operations', involving 'reassessing goals, openly engaging the public, and rebuilding a realistic, evidence-based plan'",
+          "kind": "aspirational",
+          "note": "the plan itself is not specified"
+        },
+        {
+          "text": "Calls for 'leadership that is clear and accountable to the taxpayers who are funding this $1.4 billion corporation'",
+          "kind": "aspirational",
+          "note": "re-checked July 3, 2026: her campaign site still displays branding and donate/lawn-sign/volunteer calls-to-action with no itemized platform page; her positions must currently be pieced together from her council record and public statements"
+        }
+      ],
+      "questionnaire": { "kind": "not-sent" },
+      "links": [
+        { "label": "WEBSITE", "url": "https://www.votesusanstevenson.ca/" },
+        { "label": "EMAIL", "url": "mailto:info@votesusanstevenson.ca" },
+        { "label": "PHONE", "url": "tel:519-900-0082" },
+        { "label": "X", "url": "https://x.com/StevensonLDN" },
+        { "label": "INSTAGRAM", "url": "https://www.instagram.com/susanstevenson.ca/" }
+      ],
+      "cautions": [
+        {
+          "text": "Integrity Commissioner misconduct finding (1 of 2): a December 2023 reprimand (council vote 9–6) over X/Twitter posts that photographed recognizable unhoused people.",
+          "source": {
+            "label": "council minutes (Dec. 19, 2023)",
+            "url": "https://pub-london.escribemeetings.com/Meeting.aspx?Id=b029de50-a4bc-4bfa-b72b-1be8dba26a2c&Agenda=PostMinutes&lang=English"
+          }
+        },
+        {
+          "text": "Integrity Commissioner misconduct finding (2 of 2): a December 2024 finding of 'harassment, bullying and targeting' of Deputy City Manager Kevin Dickins via social media, resulting in a 30-day pay dock of roughly $5,400 (council vote 8–6). Her response: she rejected both findings ('I disagree with the findings'), characterized the IC process as procedurally unfair, said a 'small group continues to weaponize investigations because they cannot win arguments on their merits', and pursued a judicial review of one finding at an estimated $20,000–$30,000 in legal costs, which council declined to fund publicly.",
+          "source": {
+            "label": "council minutes (Dec. 17, 2024)",
+            "url": "https://pub-london.escribemeetings.com/Meeting.aspx?Id=4abd8ab1-7fc8-4b92-80fc-0086554133b8&Agenda=PostMinutes&lang=English"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "mustafa-zeboon",
+      "name": "Mustafa Zeboon",
+      "initials": "MZ",
+      "bio": "A mayoral candidate who says he recently returned to London after time overseas (including study in Japan, which he credits for his transit views) running on housing, transit, walkability, and fiscal priorities; no prior elected office in London was found. (The official candidate list spells his surname 'Zeboon'; his campaign domain and site use 'Zebuun'.)",
+      "specificity": { "kind": "counted", "concrete": 1, "aspirational": 6 },
+      "platform": [
+        {
+          "text": "An 'immediate, top to bottom independent audit' of City Hall spending to eliminate waste and keep property taxes 'fair and predictable'",
+          "kind": "concrete",
+          "source": { "label": "campaign site", "url": "https://zebuunformayor.ca/" },
+          "note": "no numeric tax target found"
+        },
+        {
+          "text": "Housing action: streamline approval processes, reduce red tape, and improve coordination between City Hall, developers and community stakeholders to increase supply across housing types",
+          "kind": "aspirational",
+          "source": { "label": "Zebuun Plan", "url": "https://zebuunformayor.ca/plan" },
+          "note": "no dollar figure or unit target found"
+        },
+        {
+          "text": "Homelessness and recovery: partner with healthcare providers, community organizations and the province to expand recovery-focused programs (treatment, counselling, life-skills, employment pathways), measuring success by how many people regain stability and employment",
+          "kind": "aspirational",
+          "source": { "label": "Zebuun Plan", "url": "https://zebuunformayor.ca/plan" }
+        },
+        {
+          "text": "Walkable streets: resurface damaged roads, repair sidewalks, improve pedestrian crossings, upgrade aging intersections, and shift to proactive maintenance",
+          "kind": "aspirational",
+          "source": { "label": "Zebuun Plan", "url": "https://zebuunformayor.ca/plan" }
+        },
+        {
+          "text": "Rapid transit: review routes for inefficiencies, improve connections to employment hubs, and support dedicated transit corridors 'where appropriate' to cut commute times",
+          "kind": "aspirational",
+          "source": { "label": "Zebuun Plan", "url": "https://zebuunformayor.ca/plan" }
+        },
+        {
+          "text": "Fiscal focus: cut 'wasteful municipal spending', maximize tax efficiency, and pursue lower taxes 'where fiscally responsible'",
+          "kind": "aspirational",
+          "source": { "label": "Zebuun Plan", "url": "https://zebuunformayor.ca/plan" }
+        },
+        {
+          "text": "'Zebuun Plan' framing: infrastructure first (road repair, transit modernization, utility upgrades over 'vanity mega projects') and community-driven growth (removing bureaucratic obstacles for small businesses, streamlining affordable-housing approvals)",
+          "kind": "aspirational",
+          "source": { "label": "campaign site", "url": "https://zebuunformayor.ca/" }
+        }
+      ],
+      "questionnaire": { "kind": "not-sent" },
+      "links": [
+        { "label": "WEBSITE", "url": "https://zebuunformayor.ca/" },
+        { "label": "EMAIL", "url": "mailto:zebuunformayor@gmail.com" },
+        { "label": "INSTAGRAM", "url": "https://www.instagram.com/zebuunformayor/" },
+        { "label": "X", "url": "https://x.com/zebuunformayor" }
+      ],
+      "cautions": [
+        "His /plan and /about pages were read in full on July 3, 2026 and are reflected above; the plan is essay-style, directional commitments without dollar figures, timelines or named projects beyond the audit pledge."
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "label": "PROPERTY TAXES",
+      "values": [
+        "'Fiscal responsibility': tie spending to measurable, publicly reported results; no numeric target found",
+        "Proposes non-tax revenue engines (municipal trimodal port and rail fees) to ease the burden on homeowners; no tax-rate target",
+        "'Respect for Taxpayers' pillar: spend 'wisely, transparently, responsibly'; no numeric target found",
+        "No stated position found",
+        "Pledged sub-5% for 2026; proposed 3.6%, trimmed to 3.4% by a committee amendment that stood (per CTV News, Nov. 26, 2025); 2027 forecast 4.7%",
+        "Campaign says 'lower taxes'; no stated target or mechanism found",
+        "Independent audit of City Hall spending to 'stabilize' property taxes; no numeric target found"
+      ]
+    },
+    {
+      "label": "HOMELESSNESS / DOWNTOWN SAFETY",
+      "values": [
+        "Faster housing approvals; no specific homelessness mechanism found",
+        "No homelessness program published; cites lived shelter experience; municipal vertical farms aimed at food insecurity (campaign's own 31.5% figure)",
+        "'Assess the reality' and build a 'viable plan' (unspecified); names violence against women and girls and downtown safety specifically",
+        "No stated position found",
+        "Housing Accelerator Fund ($74M→~$81.5M), Fund for Change ($37M+ raised), hubs strategy; largely funded outside the tax levy",
+        "Opposed BIA-area resting spaces; demanded line-by-line shelter accountability; calls for a 'realistic, evidence-based plan' but no published plan",
+        "Recovery-focused strategy (treatment, counselling, employment pathways) with province and healthcare partners; streamline approvals; no dollar figure found"
+      ]
+    },
+    {
+      "label": "POLICING",
+      "values": [
+        "No stated position found",
+        "Respond to Priority 2 calls as fast as Priority 1; judge on cleared (not closed) cases; no added funding without demonstrated competence",
+        "'Visible enforcement' named under safety pillar; no budget position found",
+        "No stated position found",
+        "Authored the $672M four-year, 189-position police budget (2024)",
+        "Has demanded accountability on shelter/drop-in spending specifically, not the police budget directly; no stated police-budget position found",
+        "No stated position found"
+      ]
+    },
+    {
+      "label": "HOUSING SUPPLY / APPROVALS",
+      "values": [
+        "Faster approvals, neighbourhood planning balancing affordability and quality of life",
+        "Would strictly enforce the 15-storey height bylaw ('no exceptions'); no supply or approvals position published",
+        "'Assessing the reality' of housing/homelessness, viable plan (unspecified)",
+        "No stated position found",
+        "Office-to-residential CIP ($35K/unit), surface-parking-lot redevelopment directive, HAF-funded unit targets",
+        "No stated position found",
+        "Streamlined approvals for affordable housing; part of 'community-driven growth' plank"
+      ]
+    },
+    {
+      "label": "TRANSIT / MOBILITY",
+      "values": [
+        "Transit reliability under 'infrastructure' priority",
+        "'Triple-Core' three-hub model for transit/utilities/emergency services; municipal construction company to deliver infrastructure",
+        "'Traffic That Moves': reduce congestion, 'smarter transportation solutions'",
+        "No stated position found",
+        "No 2026 transit platform published; the year-one Mobility Plan pledge often cited traces to his 2022 platform (see profile)",
+        "No stated position found",
+        "'Rapid transit': route reviews, employment-hub connections, dedicated corridors 'where appropriate'"
+      ]
+    },
+    {
+      "label": "ACCOUNTABILITY / TRANSPARENCY",
+      "values": [
+        "Concrete: weekly/monthly/quarterly public reporting and service dashboards",
+        "Pledges to publicly explain sourcing/reasoning behind every vote; would make withholding documents from council oversight a fireable offence",
+        "Public reporting language under 'Respect for Taxpayers'; no specific mechanism found",
+        "No stated position found",
+        "Points to the strong-mayor process and his record of roughly 25 invocations with zero budget-amendment vetoes (2024–2025) as evidence of collaborative governance",
+        "Central campaign theme; cites her own record of demanding line-by-line accountability; two Integrity Commissioner misconduct findings against her personally, which she rejects (see her profile)",
+        "Independent audit of City Hall spending"
+      ]
+    },
+    {
+      "label": "STRONG-MAYOR POWER USE",
+      "values": [
+        "No stated position found",
+        "No stated position found",
+        "No stated position found",
+        "No stated position found",
+        "Used ~25 times total as of mid-2025, mostly to direct staff, not veto; says he could 'never contemplate' vetoing council",
+        "No stated position found on how she would use the powers herself",
+        "No stated position found"
+      ]
+    },
+    {
+      "label": "PRIOR ELECTED OFFICE",
+      "values": [
+        "None found",
+        "None found",
+        "None found",
+        "None found",
+        "Mayor since 2022; Ward 7 councillor 2014–2022; budget chair, deputy mayor",
+        "Ward 4 councillor since 2022",
+        "None found"
+      ]
+    }
+  ],
+  "race": [
+    "The contest is widely treated as a two-way race between incumbent Josh Morgan, seeking a second term after winning in 2022 with 65.7% of the vote over Khalil Ramal (22.6%), and Ward 4 councillor Susan Stevenson, who entered on May 11, 2026 after building a profile as City Hall's most vocal critic on homelessness, drug use, and downtown/Old East Village safety.",
+    "Kirsten Krose, a public-affairs consultant with federal and provincial political staff experience, entered May 1, 2026 (the day nominations opened) on a fiscal-accountability and public-safety platform, and also drew dedicated launch coverage from CBC and CTV. The remaining four candidates have no prior elected office in London and have not received sustained news coverage: John Feher, Lawrence-Zachary Howe, Bronagh Joyce Morgan, and Mustafa Zeboon run on varying mixes of infrastructure, fiscal-accountability, and transparency messaging.",
+    "The office itself is bigger than one vote among fifteen. Under Ontario's strong-mayor rules, in force in London since 2023, the mayor alone writes and proposes the budget, can veto council amendments (two-thirds needed to override), can veto or propose bylaws tied to provincial priorities like housing targets with just one-third council support, and can hire or fire the city manager alone.",
+    "Morgan has invoked the powers roughly 25 times as of mid-2025, mostly to direct staff work such as studying surface-parking-lot redevelopment, and has vetoed zero budget amendments across the 2024 and 2025 cycles, saying he could 'never contemplate' using the veto. No other candidate has stated how they would use the powers.",
+    "Platform depth shifted between the July 2 and July 3 research passes. Neither Morgan nor Stevenson has published a consolidated platform document. Morgan's site remains theme-level, and two specifics previously attributed to his current campaign (a year-one Master Mobility Plan; an emergency provincial meeting on mental health) turned out to trace to his 2022 platform coverage and were removed. Stevenson's messaging remains values language (transparency, lower taxes, safer downtown) with her documented council record standing in for a forward platform.",
+    "Among the challengers, Howe's 'Major Positions' page (a placeholder on July 2) was fully live by July 3 with roughly ten named proposals (a municipal construction company, an inland trimodal port, vertical farms, a heritage-demolition licensing bylaw), making it the platform with the most named mechanisms in the field, though without any costings. Feher's public-reporting cadences and Zeboon's independent-audit pledge remain the other concrete exceptions.",
+    "No debate, forum, or polling data was located as of July 3, 2026; the two-way (or three-way) framing reflects media coverage volume, not polls. With nominations open until August 21, this field will likely grow."
+  ],
+  "gaps": [
+    "The candidate list will grow: nominations remain open until August 21, 2026, and the list is not certified until before August 24. Re-check london.ca's official list immediately before publication.",
+    "No consolidated, numbered platform document exists for Morgan or Stevenson; the specifics attributed to them are pieced together from news coverage of speeches, State of the City addresses, and budget votes. If either campaign publishes a formal platform, re-run the specificity check.",
+    "Two commitments previously listed as Josh Morgan 2026 platform items (Master Mobility Plan finalized in year one; emergency provincial meeting on mental health/addictions including permanent COAST funding) were traced on July 3 to his September 2022 platform coverage (BlackburnNews, Sept. 14, 2022) and removed. Treat any Morgan 'specifics' found in secondary summaries with the same suspicion until a 2026 platform is published.",
+    "Bronagh Joyce Morgan's identity is not fully confirmed: the Green Party provincial candidate found in search shares an uncommon name and London residency with the mayoral candidate, but no source directly ties the two together. No platform, site, or coverage was found in repeat searches July 3. Verify via the campaign's own contact before attributing any biography.",
+    "Lawrence-Zachary Howe's 'Major Positions' page, a placeholder on July 2, was fully live by July 3 and is now reflected in his profile; a referenced minor-positions page was not located. All of his proposals lack costings, and the city statistics his site cites are the campaign's own.",
+    "CBC.ca blocked direct fetches on the July 2 pass; on July 3, CBC pages fetched normally (the May 1 nominations story was read in full). The two Integrity Commissioner findings are sourced directly to council minutes, which were re-verified as reachable on July 3.",
+    "No debate, forum, or polling data was located as of July 3, 2026; the 'marquee two-way (or three-way) race' framing reflects media treatment and coverage volume, not polling.",
+    "The strong-mayor use figure (~25 times) comes from an aggregate reported in search results, not independently verified against a primary tally; re-confirm the number as of a later date.",
+    "Kirsten Krose's positioning as a 'third notable candidate' is the researcher's synthesis from coverage patterns (dedicated CBC/CTV launch stories, structured four-pillar platform), not a claim any outlet made explicitly. Treat as informed framing, not verified fact.",
+    "Candidate-site coverage is now near-complete: Feher's single-page site, Krose's homepage and blog, Zeboon's /plan and /about, Howe's major-positions and background pages, Morgan's site, and Stevenson's site were all read in full on July 3, 2026. Stevenson's site still publishes no platform page.",
+    "Tax and budget figures for Morgan's record are drawn from the seed budget-accountability document, which flags several figures as multi-year cumulative totals presented for rhetorical effect and notes 2027 numbers are forecast, not adopted.",
+    "Some cautions and honest-numbers claims on this page are not yet tied to a linked primary source; they are pending primary-link verification before final publish."
+  ]
+}

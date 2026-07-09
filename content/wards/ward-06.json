@@ -1,0 +1,486 @@
+{
+  "number": 6,
+  "title": "Ward 6",
+  "region": "Central-north London: Old North · Western University · Gibbons Park",
+  "seatStatus": "incumbent",
+  "researchedDate": "July 2, 2026 · updated July 3, 2026",
+  "glance": "Incumbent Sam Trosow, first elected in 2022, faces three challengers: Ian Sterling Leishman, Stephanie Marentette, and Naomi Nadea. Nominations stay open until August 21, so this four-candidate field may grow. In a ward that takes in Western University's campus and Old North, the race turns on speeding and cut-through traffic, oversized infill builds, student rentals, and north rapid transit. Ward 6 appears to have kept largely the same lines in the December 2024 boundary redraw.",
+  "issues": [
+    {
+      "jurisdiction": "city",
+      "title": "Speeding and cut-through traffic in Old North",
+      "situation": "Residents have told the City about speeding, cut-through traffic, and streets that feel unsafe to walk or bike. The Central North London Traffic Study (the area bounded by Richmond Street, Oxford Street, the Thames River, and Adelaide Street, largely the Old North part of Ward 6) backed that input with traffic counts, speed studies, and collision history. Councillor Trosow has been directly involved in convening resident input on this file.",
+      "ask": "Which Old North street would you calm first, and what exactly would you put on it?"
+    },
+    {
+      "jurisdiction": "city",
+      "title": "Big new builds on old streets",
+      "situation": "Neighbours in Old North have fought large new-build infill homes they say clash with the streetscape of an established, partly heritage-character neighbourhood. These homes get approved by the City's Committee of Adjustment through zoning variances. The tension is citywide, but it has been reported specifically in Old North.",
+      "honestNumbers": {
+        "text": "In one Victoria Street case, the allowable floor area was increased from roughly 4,000 to 7,400 square feet by variance.",
+        "source": {
+          "label": "CBC News",
+          "url": "https://www.cbc.ca/news/canada/london/abominable-infill-old-north-neighbours-frustrated-by-approved-massive-home-1.7207695"
+        }
+      },
+      "ask": "When an infill proposal needs variances that neighbours oppose, what test would you apply before supporting it?"
+    },
+    {
+      "jurisdiction": "city",
+      "title": "Student rentals and nuisance party houses",
+      "situation": "Party houses are a recurring headache here: Old North, alongside Richmond Row and Downtown, is one of the areas most affected by unlicensed or poorly regulated short-term and student rentals. A City staff report tied nuisance party houses to unlimited-guest occupancy, called them a recurring enforcement challenge, and recommended tighter occupancy limits and higher fines.",
+      "honestNumbers": {
+        "text": "Staff recommended raising fines from $500 to as much as $1,500–$10,000 for repeat or company violators.",
+        "source": {
+          "label": "Western Gazette",
+          "url": "https://westerngazette.ca/news/city-officials-consider-changes-to-short-term-rental-bylaw/article_b81bca78-d302-46c8-837b-4ccdb4bdcfaf.html"
+        }
+      },
+      "ask": "Name one enforcement change you'd make for nuisance party houses that doesn't shrink student housing."
+    },
+    {
+      "jurisdiction": "shared-province",
+      "title": "Homelessness and encampments along the river",
+      "situation": "Encampments have concentrated along the Thames Valley Parkway and in Gibbons Park, both partly within Ward 6. Homelessness is a citywide issue, but the riverside is where it lands here. Council's 2024 Community Encampment Plan set buffer-zone rules, including no encampments within 100 metres of a residence with a habitable dwelling, which affect riverside areas like Old North.",
+      "ask": "What would you vote to fund for the encampment response in riverside parks like Gibbons Park?"
+    },
+    {
+      "jurisdiction": "shared-province",
+      "title": "Renovictions and tenant protections",
+      "situation": "Many Ward 6 residents rent, in purpose-built buildings and student housing, so landlord-tenant policy hits home here; the underlying tenancy law is provincial. Council passed a renoviction bylaw in 2024, but amendments pushed by councillors Trosow, Rahman, and McAlister for stronger tenant compensation and relocation requirements were voted down.",
+      "ask": "What specifically would you change about London's renoviction bylaw, if anything?"
+    },
+    {
+      "jurisdiction": "shared-province",
+      "title": "North rapid transit through the ward",
+      "situation": "London's 2050 Mobility Master Plan proposes a north Bus Rapid Transit leg along Wharncliffe Road and Western Road, through or next to the Western University campus, to a hub at Masonville Mall. It replaces an earlier Richmond Street alignment that council rejected. The City is now asking the province for capital funding for the leg.",
+      "honestNumbers": {
+        "text": "The City is seeking roughly $100 million in provincial capital funding for the north BRT leg.",
+        "source": {
+          "label": "CBC News",
+          "url": "https://www.cbc.ca/news/canada/london/brt-north-9.7052931"
+        }
+      },
+      "ask": "Do you support the Wharncliffe/Western routing for north rapid transit, and what happens if provincial funding doesn't come?"
+    }
+  ],
+  "candidates": [
+    {
+      "slug": "ian-sterling-leishman",
+      "name": "Ian Sterling Leishman",
+      "initials": "IL",
+      "bio": "Born-and-raised Londoner with a 15-year on-air career at Corus Entertainment, most recently as Program Director and morning show host for 103.1 Fresh Radio in London, and president of the revived Old South Business Association.",
+      "specificity": {
+        "kind": "counted",
+        "concrete": 0,
+        "aspirational": 6
+      },
+      "platform": [
+        {
+          "text": "Neighbourhood safety.",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site",
+            "url": "https://www.ianleishman.ca/"
+          },
+          "note": "theme, no mechanism given"
+        },
+        {
+          "text": "\"Responsible growth management\": smart planning as London expands.",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site",
+            "url": "https://www.ianleishman.ca/"
+          },
+          "note": "theme, no mechanism given"
+        },
+        {
+          "text": "Infrastructure and green space investment.",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site",
+            "url": "https://www.ianleishman.ca/"
+          },
+          "note": "theme, no mechanism given"
+        },
+        {
+          "text": "Local business support.",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site",
+            "url": "https://www.ianleishman.ca/"
+          },
+          "note": "theme, no mechanism given"
+        },
+        {
+          "text": "Transparent, accountable governance focused on \"everyday concerns people talk about at home.\"",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site",
+            "url": "https://www.ianleishman.ca/"
+          },
+          "note": "theme, no mechanism given"
+        },
+        {
+          "text": "Support for businesses disrupted by major city construction, pressing the city to plan around and support businesses affected by Bus Rapid Transit work (raised via the Wellington Gateway project).",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site (media page)",
+            "url": "https://www.ianleishman.ca/media/2026/5/6/fighting-for-businesses-during-brt-construction"
+          },
+          "note": "advocacy stance; no specific city measure proposed"
+        }
+      ],
+      "questionnaire": {
+        "kind": "not-sent"
+      },
+      "links": [
+        {
+          "label": "WEBSITE",
+          "url": "https://www.ianleishman.ca/"
+        },
+        {
+          "label": "EMAIL",
+          "url": "mailto:Ian@ianleishman.ca"
+        },
+        {
+          "label": "PHONE",
+          "url": "tel:226-270-3988"
+        },
+        {
+          "label": "FACEBOOK",
+          "url": "https://facebook.com/leishman.ian"
+        },
+        {
+          "label": "INSTAGRAM",
+          "url": "https://instagram.com/iansterlingleishman"
+        }
+      ],
+      "cautions": [
+        "A Royal LePage real estate broker listing exists under the same name; it was not confirmed whether that is a current role, a past role, or a different person with the same name. His campaign site details his radio and business-association background but does not mention real estate.",
+        "As of July 3, 2026 his campaign site still shows template placeholder text in its header and footer blocks (e.g., \"Street Address / Your Custom Text Here\" and sample Latin text), though the main pages now carry real campaign content."
+      ]
+    },
+    {
+      "slug": "stephanie-marentette",
+      "name": "Stephanie Marentette",
+      "initials": "SM",
+      "bio": "Commercial litigator and associate senior counsel at Co-operators General Insurance Company who chairs the London Transit Commission, serves on the St. Joseph's Healthcare Board of Directors, and was profiled in London Inc. Magazine's \"20 Under 40\" (2025).",
+      "specificity": {
+        "kind": "no-platform",
+        "checkedDate": "July 3, 2026"
+      },
+      "platform": [],
+      "questionnaire": {
+        "kind": "not-sent"
+      },
+      "links": [
+        {
+          "label": "EMAIL",
+          "url": "mailto:Steph4ward6@gmail.com"
+        }
+      ],
+      "cautions": [
+        "No campaign website or platform statement was found as of July 3, 2026 (searched July 2 and again July 3), despite a substantive professional and civic-board background; this may change before the August 21, 2026 nomination deadline. The City's candidate list shows an email contact only.",
+        "An X/Twitter account exists under her name but was not confirmed as a campaign account rather than a personal or professional one.",
+        {
+          "text": "A \"Stephanie Marentette Di Battista\" appears on CBC's 2018 London municipal candidate list as a Ward 5 council candidate; whether this is the same person was not confirmed in this research pass.",
+          "source": {
+            "label": "CBC News (2018 candidate list)",
+            "url": "https://www.cbc.ca/news/canada/london/london-candidates-list-1.4815080"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "naomi-nadea",
+      "name": "Naomi Nadea",
+      "initials": "NN",
+      "bio": "Describes herself as a public safety advocate with grassroots and community involvement; her campaign site provides limited biographical or professional detail.",
+      "specificity": {
+        "kind": "counted",
+        "concrete": 0,
+        "aspirational": 7
+      },
+      "platform": [
+        {
+          "text": "Community safety and neighbourhood security: a \"zero-tolerance, no-nonsense approach to crime and community disorder,\" with stronger crime-prevention and community-patrol initiatives, neighbourhood watch programs, and increased visibility in high-concern areas.",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site (community safety page)",
+            "url": "https://naominadea.ca/community-safety"
+          },
+          "note": "elaborated priority list; no costs, timelines, or specific city measures"
+        },
+        {
+          "text": "Local business support and economic growth.",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site",
+            "url": "https://naominadea.ca/"
+          },
+          "note": "theme, no mechanism given"
+        },
+        {
+          "text": "Public accountability and law-enforcement collaboration, including \"trust-based relationships between residents and law enforcement\" and transparency at City Hall.",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site (community safety page)",
+            "url": "https://naominadea.ca/community-safety"
+          },
+          "note": "theme, no mechanism given"
+        },
+        {
+          "text": "Support for 2SLGBTQIA+ rights, including a \"2SLGBTQIA+ partnership with law enforcement,\" and protections for abuse survivors.",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site",
+            "url": "https://naominadea.ca/"
+          },
+          "note": "named commitment area, not costed or scheduled"
+        },
+        {
+          "text": "Youth outreach initiatives, mentorship, and mental-health resources, framed as crime prevention (\"reduce crime before it starts\").",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site (community safety page)",
+            "url": "https://naominadea.ca/community-safety"
+          },
+          "note": "named commitment area, not costed or scheduled"
+        },
+        {
+          "text": "Services for newcomers and immigrant integration, including immigrant support services.",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site",
+            "url": "https://naominadea.ca/"
+          },
+          "note": "named commitment area, not costed or scheduled"
+        },
+        {
+          "text": "\"Restoring pride in the Forest City\": public-space enhancements and advocacy for safer parks, streets, and transit, tied to tourism and local-business appeal.",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site (community safety page)",
+            "url": "https://naominadea.ca/community-safety"
+          },
+          "note": "named commitment area, not costed or scheduled"
+        }
+      ],
+      "questionnaire": {
+        "kind": "not-sent"
+      },
+      "links": [
+        {
+          "label": "WEBSITE",
+          "url": "https://naominadea.ca/"
+        },
+        {
+          "label": "EMAIL",
+          "url": "mailto:info@naominadea.ca"
+        },
+        {
+          "label": "PHONE",
+          "url": "tel:519-813-4247"
+        }
+      ],
+      "cautions": [
+        "Her stated community-safety advocacy history could not be independently verified: her site (including its expanded \"why I am running\" page, re-read July 3, 2026) describes decades of advocacy but does not name specific organizations, employers, or prior campaigns.",
+        "No social media links were found on her site as of July 3, 2026."
+      ]
+    },
+    {
+      "slug": "sam-trosow",
+      "name": "Sam Trosow",
+      "initials": "ST",
+      "bio": "Incumbent Ward 6 councillor, first elected in 2022, and Emeritus professor at Western University, where he held a joint appointment in the Faculty of Law and the Faculty of Information and Media Studies and served on Western's Board of Governors (2019–2023).",
+      "recordChip": {
+        "label": "RECORD · 2022–2026",
+        "href": "/votes/",
+        "member": "trosow"
+      },
+      "specificity": {
+        "kind": "counted",
+        "concrete": 2,
+        "aspirational": 6
+      },
+      "platform": [
+        {
+          "text": "Street racing and traffic noise: enhance the Noise By-Law to cover vehicle modifications designed to increase noise, push London Police to publish aggregate location data on complaints and violations, and add traffic-calming and redesigns on speed-prone arterials (Wonderland, Oxford, Highbury, Richmond).",
+          "kind": "concrete",
+          "source": {
+            "label": "campaign site",
+            "url": "https://www.votetrosow.ca/"
+          },
+          "note": "named bylaw change and data commitment; no timeline given"
+        },
+        {
+          "text": "Housing conditions and affordability: tighten code enforcement \"through programs such as RentSafe\" and negotiate the maximum number of set-aside below-market units in development deals.",
+          "kind": "concrete",
+          "source": {
+            "label": "campaign site",
+            "url": "https://www.votetrosow.ca/"
+          },
+          "note": "names a program model (RentSafe); no unit targets given"
+        },
+        {
+          "text": "Stabilizing the homelessness response, with more weight on civilian front-line workers alongside police.",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site",
+            "url": "https://www.votetrosow.ca/"
+          },
+          "note": "direction stated, no mechanism given"
+        },
+        {
+          "text": "Public transit improvements.",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site",
+            "url": "https://www.votetrosow.ca/"
+          },
+          "note": "priority area, no mechanism given"
+        },
+        {
+          "text": "Enforcement of property-standards and vacant-building rules.",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site",
+            "url": "https://www.votetrosow.ca/"
+          },
+          "note": "priority area, no mechanism given"
+        },
+        {
+          "text": "Core-first sustainable development: build on underutilized core spaces (vacant offices, storefronts, surface parking lots) rather than expanding into greenspace, and respect existing area plans, zoning, heritage policies, and growth boundaries.",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site",
+            "url": "https://www.votetrosow.ca/"
+          },
+          "note": "directional planning position, no specific projects named"
+        },
+        {
+          "text": "Year-round \"town and gown\" coordination between the city, Western University, student groups, residents' associations, and rental property owners in near-campus neighbourhoods.",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site",
+            "url": "https://www.votetrosow.ca/"
+          },
+          "note": "theme, no mechanism given"
+        },
+        {
+          "text": "Supporting music, culture, arts, civic engagement, age-friendly programming, and animal-welfare programs.",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site",
+            "url": "https://www.votetrosow.ca/"
+          },
+          "note": "priority areas, no mechanisms given"
+        }
+      ],
+      "questionnaire": {
+        "kind": "not-sent"
+      },
+      "links": [
+        {
+          "label": "WEBSITE",
+          "url": "https://www.votetrosow.ca/"
+        },
+        {
+          "label": "COUNCIL SITE",
+          "url": "https://samtrosow.com/bio/"
+        },
+        {
+          "label": "FACEBOOK",
+          "url": "https://facebook.com/VoteTrosow"
+        },
+        {
+          "label": "EMAIL",
+          "url": "mailto:Trosow4council@gmail.com"
+        },
+        {
+          "label": "COUNCIL EMAIL",
+          "url": "mailto:strosow@london.ca"
+        },
+        {
+          "label": "PHONE",
+          "url": "tel:519-661-2489"
+        }
+      ],
+      "cautions": [
+        {
+          "text": "In September 2024, Trosow was seen on a livestream drinking what appeared to be a beer while attending a council meeting virtually from out of town. He told Global News he could not be certain whether it was alcoholic or a \"zero beer,\" called it poor judgment, said he expected integrity commissioner complaints and would accept any resulting consequences, and expressed regret that the incident distracted from the debate underway.",
+          "source": {
+            "label": "Global News",
+            "url": "https://globalnews.ca/news/10795199/london-councillor-beer-sam-trosow/"
+          }
+        },
+        "His personal bio site and the City's official bio differ slightly on which committees are current; both list Community and Protective Services and Strategic Priorities and Policy."
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "label": "SPECIFICITY",
+      "values": [
+        "0 concrete · 6 aspirational",
+        "No platform published",
+        "0 concrete · 7 aspirational",
+        "2 concrete · 6 aspirational"
+      ]
+    },
+    {
+      "label": "HELD OFFICE / CIVIC ROLES",
+      "values": [
+        "None found",
+        "No elected office; chairs the London Transit Commission (appointed), St. Joseph's Healthcare board",
+        "None found",
+        "Ward 6 councillor, 2022–2026; Western University Board of Governors, 2019–2023"
+      ]
+    },
+    {
+      "label": "ON TRANSIT & BRT",
+      "values": [
+        "No position published",
+        "No platform published; chairs the London Transit Commission",
+        "No position published",
+        "Supported Wharncliffe/Western routing for north BRT; lists transit improvements as a 2026 priority"
+      ]
+    },
+    {
+      "label": "ON TENANT PROTECTIONS",
+      "values": [
+        "No position published",
+        "No platform published",
+        "No position published",
+        "Pushed for stronger renoviction-bylaw amendments (voted down); voted for the bylaw while calling its penalties \"weak\"; 2026 platform adds RentSafe-style enforcement and below-market set-aside units"
+      ]
+    },
+    {
+      "label": "QUESTIONNAIRE",
+      "values": [
+        "Not yet sent",
+        "Not yet sent",
+        "Not yet sent",
+        "Not yet sent"
+      ]
+    }
+  ],
+  "race": [
+    "This is a four-candidate race with a contested incumbent, per the June 30, 2026 roster snapshot. Nominations stay open until August 21, 2026, so the field may grow.",
+    "Trosow enters with the clearest track record of the four. His documented four-year term includes tenant-protection advocacy in the renoviction bylaw debate and support for the Wharncliffe/Western BRT routing. He voted with council's majority to suspend councillor Susan Stevenson's pay for 30 days after an Integrity Commissioner harassment finding (December 2024), having voted against the separate December 2023 reprimand. He also has his own code-of-conduct-adjacent incident: the September 2024 beer-on-livestream video, for which he expressed regret.",
+    "Trosow's campaign site listed only priority areas in early July. Re-read on July 3, 2026, it now carries issue-by-issue positions, including a named Noise By-Law change and a RentSafe-style enforcement program.",
+    "None of the three challengers has held elected office. Leishman brings a media and communications background and possibly real estate experience. Nadea presents the most itemized, if uncosted, list of community-safety initiatives. Marentette brings the strongest adjacent civic credential, chairing the London Transit Commission, but currently has no public platform to evaluate. The ward's live local issues (Old North traffic safety, infill tension, renovictions, student-rental enforcement, BRT routing) give voters concrete questions to put to all four candidates, but as of this research date, only Trosow has a documented public record responding to most of them."
+  ],
+  "gaps": [
+    "New Ward 6 boundary not independently confirmed from a primary map or PDF: the boundary description (Adelaide/Oxford/Wonderland/Thames) and the \"kept largely the same lines\" conclusion come from search-result summaries of City materials, not a direct read of the Final Report PDF or the interactive ArcGIS ward map.",
+    "CBC.ca articles returned HTTP 403 on direct fetch in the July 2 pass; on July 3, 2026 both CBC articles cited on this page were fetched in full and the quoted figures (4,000-to-7,400-sq-ft Victoria Street variance; ~$100M provincial ask for the north BRT leg via Wharncliffe/Western Road to Masonville) were verified against the article text. The Western Gazette and Global News sources were also fetched in full and verified.",
+    "The Central North London Traffic Study timeline was internally inconsistent in sources retrieved (a town hall date after the stated feedback deadline); current dates need a direct check of the project page.",
+    "Trosow's current committee list has a minor discrepancy between his personal bio site and the City's official bio page; not resolved here.",
+    "Ian Sterling Leishman's radio career is now detailed on his campaign site (15 years with Corus Entertainment; Program Director and morning host at 103.1 Fresh Radio; Fanshawe broadcasting professor 2011–2014), as is his presidency of the revived Old South Business Association, but the Royal LePage broker listing under the same name remains unresolved. His site's claims about his own career were not independently verified.",
+    "Stephanie Marentette has a substantial, verifiable professional and civic profile but no campaign website, platform statement, or confirmed campaign social media was located (re-searched July 3, 2026); revisit as her campaign develops.",
+    "Naomi Nadea's claimed community-safety advocacy history could not be independently verified in this pass.",
+    "Nominations remain open until August 21, 2026, and certification is not until August 24, 2026; additional Ward 6 candidates may file.",
+    "Some cautions and honest-numbers claims on this page are not yet tied to a linked primary source; they are pending primary-link verification before final publish."
+  ]
+}

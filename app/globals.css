@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+/*
+  London Decides design tokens — from "Design System.dc.html" v2, Direction B (bold civic poster).
+  Hard rules: teal is the accent (river, never a party colour); marigold is marks/hovers only,
+  never body text; For/Against = teal/ochre with shape + word redundancy; AA contrast on warm paper.
+*/
+@theme {
+  --color-ink: #23201c;
+  --color-paper: #faf7f2;
+  --color-card: #ffffff;
+  --color-teal: #14595f;
+  --color-teal-deep: #0c3f44;
+  --color-teal-tint: #e1edec;
+  --color-teal-soft: #7fb3b8;
+  --color-marigold: #e9a83e;
+  --color-marigold-tint: #fbf1dc;
+  --color-marigold-dark: #7a5510;
+  --color-marigold-hover: #f3d9a8;
+  --color-ochre: #8a5a2b;
+  --color-ochre-bg: #f3e7d8;
+  --color-ochre-dark: #6e4517;
+  --color-grey-warm: #857e72;
+  --color-grey-bg: #ece8e0;
+  --color-grey-dark: #4a453c;
+  --color-subink: #5f594e;
+  --color-line: #e6e0d4;
+  --color-line-soft: #f1ede4;
+  --color-cream-dim: #d8d2c6;
+  --color-tile: #efeae0;
+
+  --font-display: var(--font-bricolage), sans-serif;
+  --font-body: var(--font-atkinson), sans-serif;
+  --font-mono: var(--font-bricolage), sans-serif;
+}
+
+/* Everything below lives in the base layer so Tailwind utilities always win.
+   (An unlayered `a { color: inherit }` once overrode every link-colour utility
+   sitewide — cream and marigold header links rendered ink-on-ink.) */
+@layer base {
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    background: var(--color-paper);
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+
+  /* Anchor targets land below the sticky section nav */
+  section[id],
+  [id="compare"],
+  [id^="vote-"] {
+    scroll-margin-top: 64px;
+  }
+
+  /* Keyboard focus — marigold ring, everywhere */
+  :focus-visible {
+    outline: 2px solid var(--color-marigold);
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+}
+
+@layer base {
+  body {
+    -webkit-font-smoothing: antialiased;
+    font-family: var(--font-body);
+    color: var(--color-ink);
+    font-size: 17px;
+    line-height: 1.6;
+  }
+
+  summary::-webkit-details-marker {
+    display: none;
+  }
+}
+
+/* Evidence chrome — small caps labels for sources, dates, meters.
+   Now Bricolage like everything else (one typeface, weight does the work).
+   font-weight 600 floor: the smallest text on the site is never thin. */
+@layer components {
+  .chrome {
+    font-family: var(--font-display);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    font-weight: 700;
+  }
+
+  /* House heading style: ALL CAPS. */
+  .hd {
+    text-transform: uppercase;
+  }
+
+  /* Section kickers — the smallest headings. Display font, not mono:
+     mono stays reserved for evidence (sources, dates, meters). */
+  .kicker {
+    font-family: var(--font-display);
+    font-size: 13.5px;
+    font-weight: 700;
+    letter-spacing: 0.045em;
+    text-transform: uppercase;
+  }
+}

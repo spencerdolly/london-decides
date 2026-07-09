@@ -1,0 +1,650 @@
+{
+  "slug": "homelessness",
+  "title": "The Homelessness File",
+  "kicker": "1,595 people on the by-name list · 396 shelter beds, all full · what each option actually costs",
+  "researchedDate": "July 4, 2026",
+  "intro": [
+    "This page is an options brief. It walks through the main ways cities tackle homelessness: the best evidence for and against each one, what it cost where it was actually tried, and what a London-sized version would likely cost, with the math shown, or honestly marked as not derivable. It exists so voters can demand costed answers instead of vibes.",
+    "It is not a plan, and it recommends nothing. Every option gets the same treatment: evidence for, evidence against, real costs, and who actually holds the power to decide. Where a decision belongs to the province or Ottawa rather than council, the page says so.",
+    "Research was completed July 4, 2026, and every claim links to a source that loads and says what's claimed. The eight questions at the bottom go to every candidate in the race, equally, through the site's questionnaire, and their verbatim answers will appear here as they come in."
+  ],
+  "ruler": "One emergency shelter bed ≈ $44,000 a year, the city's own contracted rate ($3,078,130 ÷ 70 beds), and the yardstick every other cost on this page is measured against.",
+  "baseline": [
+    {
+      "title": "How London counts, and what the count says",
+      "body": [
+        {
+          "text": "London runs a By-Name List (a continuously updated list of every person actively homeless who consents to a file) and publishes quarterly snapshots. As of December 31, 2024: 1,595 people actively homeless; 15.53% chronic; 19.69% identifying as Indigenous (a figure the city itself flags as an undercount); about 44% of those assessed scoring high acuity, meaning the most complex needs.",
+          "source": {
+            "label": "city snapshot (PDF)",
+            "url": "https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=115685"
+          }
+        },
+        {
+          "text": "195 people were living unsheltered, meaning they used no emergency shelter at all, again flagged by the city as an undercount. The same quarter saw 107 active deferred encampment sites and 947 encampment responses. Average one-bedroom rent: $1,765 a month.",
+          "source": {
+            "label": "city snapshot (PDF)",
+            "url": "https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=115685"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Shelter beds and the winter response",
+      "body": [
+        {
+          "text": "London has 396 emergency shelter beds, and they run consistently full, per city figures reported in January 2025.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/london/how-london-s-homeless-are-surviving-the-snow-as-shelters-at-capacity-1.7426247"
+          }
+        },
+        {
+          "text": "The approved winter plan: shelters add beds November 15 to April 15, Ark Aid's 70-bed Cronyn-Warner site keeps its funding, and warming centres open at −15°C. Up to $3.6 million from a reserve fund covers 2026–27.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/london/new-plan-to-help-homeless-people-during-winter-approved-by-politicians-1.7647017"
+          }
+        },
+        {
+          "text": "A micro-modular shelter site (70 small individual units, not one big shared shelter) began move-ins in February 2026 and is nearing capacity.",
+          "source": {
+            "label": "city project page",
+            "url": "https://getinvolved.london.ca/microshelters"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Where the money comes from",
+      "body": [
+        {
+          "text": "London spends about $46 million a year on homelessness services: roughly $16 million from the city, almost $22 million from the province, and just under $10 million from two federal programs. The federal share is shrinking.",
+          "source": {
+            "label": "CBC (Dec 2025)",
+            "url": "https://www.cbc.ca/news/canada/london/london-homeless-response-9.6999273"
+          }
+        },
+        {
+          "text": "The Health & Homelessness Fund for Change (private donations, not tax dollars) started with a $25 million anonymous commitment and has grown to $37.6 million.",
+          "source": {
+            "label": "London Community Foundation",
+            "url": "https://www.lcf.on.ca/health-and-homelessness-fund-for-change/"
+          }
+        },
+        {
+          "text": "A federal encampment agreement (December 2024) adds $5,018,492 in federal money and $6,425,000 in city money over two years for outreach and 30–35 temporary low-barrier beds, beds with few rules about who can come in.",
+          "source": {
+            "label": "federal release",
+            "url": "https://www.newswire.ca/news-releases/the-government-of-canada-and-the-city-of-london-sign-agreement-to-address-unsheltered-homelessness-847337104.html"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Promised versus delivered",
+      "body": [
+        {
+          "text": "Promised in July 2023: 12 to 15 service hubs, with 3 to 5 open by end of 2023. Delivered: two. A third was dropped after motel residents faced displacement, and the mayor now says he is \"not fixated\" on reaching 15.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/london/remember-homeless-hubs-london-s-mayor-no-longer-fixated-on-meeting-goal-of-opening-15-1.7386469"
+          }
+        },
+        {
+          "text": "Council endorsed 600 highly supportive housing units within roughly three years (April 2024). Status per the city's own 2026 release: 169 open, and 422 open, in development, or in endorsed proposals still seeking funding. That leaves just over a quarter of the target open with the deadline approaching.",
+          "source": {
+            "label": "city release",
+            "url": "https://london.ca/newsroom/city-council-approves-next-steps-new-50-unit-highly-supportive-housing-project-46-elmwood"
+          }
+        }
+      ]
+    },
+    {
+      "title": "What only the province controls",
+      "body": [
+        {
+          "text": "Health, addiction, and mental-health treatment are the province's job. Ontario committed almost $550 million to 28 HART hubs; London's provincially run hub opened in late October 2025 with 33 beds, building toward 60 plus 60 supportive housing units in its first year, and filled immediately.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/london/hart-hub-ontario-homelessness-9.7022873"
+          }
+        },
+        {
+          "text": "The same provincial policy closes London's supervised consumption site: Carepoint at 446 York St. (15,000-plus visits and 218 overdoses prevented in its last year, per its operators) loses funding June 13, 2026. Council cannot vote to keep it open; it can only advocate.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/london/why-the-people-running-london-s-soon-to-close-supervised-consumption-site-say-it-works-9.7129527"
+          }
+        },
+        {
+          "text": "Income supports are provincial too: a single person on Ontario Works gets $733 a month total, unchanged since 2018. Against London's own $1,765 average one-bedroom rent, the entire cheque covers less than half the rent.",
+          "source": {
+            "label": "Income Security Advocacy Centre",
+            "url": "https://incomesecurity.org/ow-and-odsp-rates-and-ocb-as-of-july-2026-social-assistance-is-stuck-in-time/"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Two votes about where services can go",
+      "body": [
+        {
+          "text": "November 5, 2024 (9–6): council directed that resting spaces not be located on the main street of any of London's five business improvement areas (BIAs), widely understood to target Ark Aid's 696 Dundas St. space in Old East Village.",
+          "source": {
+            "label": "council minutes",
+            "url": "https://pub-london.escribemeetings.com/Meeting.aspx?Id=7a596f32-2a13-424f-a990-c28c025000b7&Agenda=PostMinutes&lang=English"
+          }
+        },
+        {
+          "text": "April 1, 2025 (11–3): five months later, council funded that same 696 Dundas drop-in ($610,577) and Ark Aid's 70 beds at 432 William St. ($3,078,130, passed 13–1). The ban and the funding sit awkwardly together. The real fight is not help versus don't help, but where services may exist and on what terms.",
+          "source": {
+            "label": "council minutes",
+            "url": "https://pub-london.escribemeetings.com/Meeting.aspx?Id=b4e4a4d9-7c35-4803-8a11-a266aa5c4172&Agenda=PostMinutes&lang=English"
+          }
+        }
+      ]
+    }
+  ],
+  "bothTrue": [
+    {
+      "afterSection": "Two votes about where services can go",
+      "left": {
+        "fig": "9–6",
+        "text": "council barred resting spaces from every BIA main street, widely read as targeting Ark Aid's 696 Dundas space"
+      },
+      "right": {
+        "fig": "$610,577",
+        "text": "five months later, council funded that same 696 Dundas drop-in (vote 11–3)"
+      },
+      "source": {
+        "label": "council minutes",
+        "url": "https://pub-london.escribemeetings.com/Meeting.aspx?Id=b4e4a4d9-7c35-4803-8a11-a266aa5c4172&Agenda=PostMinutes&lang=English"
+      }
+    }
+  ],
+  "options": [
+    {
+      "name": "Housing First at scale",
+      "whatItIs": "Permanent housing offered with no preconditions like sobriety or being in treatment, with supports attached to the person rather than the building; the question at scale is whether a whole system can be reorganized around it.",
+      "evidenceFor": [
+        {
+          "text": "Finland, the reference case since 2008, converted shelters into apartments; the OECD's review points to public savings of €9,600–€15,000 a year for each person no longer homeless.",
+          "source": {
+            "label": "OECD",
+            "url": "https://oecdecoscope.blog/2021/12/13/finlands-zero-homeless-strategy-lessons-from-a-success-story/"
+          }
+        },
+        {
+          "text": "Canada ran the world's largest Housing First randomized trial (At Home/Chez Soi, 950 adults with serious mental illness). Stable housing was gained at Can$41.73 per day; 69% of costs were offset by savings elsewhere, for a net cost of about Can$6,311 per person per year.",
+          "source": {
+            "label": "peer-reviewed (PubMed)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/32838679/"
+          }
+        },
+        {
+          "text": "Houston merged roughly 100 agencies into one coordinated system after 2012 and cut regional homelessness by roughly two-thirds since 2011.",
+          "source": {
+            "label": "Governing",
+            "url": "https://www.governing.com/housing/how-houston-cut-its-homeless-population-by-nearly-two-thirds"
+          }
+        }
+      ],
+      "evidenceAgainst": [
+        {
+          "text": "The evidence is strong for keeping people housed and weak-to-mixed for everything else: a peer-reviewed review finds effects on mental health, substance use, and quality of life inconsistent or absent. Housing First ends homelessness; it does not, by itself, treat addiction or illness.",
+          "source": {
+            "label": "peer-reviewed review",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7427255/"
+          }
+        },
+        {
+          "text": "Medicine Hat reached \"functional zero\" chronic homelessness in 2021, and the status lasted roughly five months. Functional zero is a condition you keep paying to maintain, not a finish line.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/calgary/homeless-medicine-hat-point-in-time-count-1.6600717"
+          }
+        },
+        {
+          "text": "Houston needs at least US$50 million a year beyond federal funding just to hold the line as pandemic-era money expires. Housing First at scale lasts only as long as its funding does.",
+          "source": {
+            "label": "Kinder Institute",
+            "url": "https://kinder.rice.edu/urbanedge/houston-progress-homelessness-jeopardy"
+          }
+        }
+      ],
+      "costElsewhere": [
+        {
+          "text": "Canadian trial (high-needs group): a net of about Can$6,311 per person per year after offsets. The gross cost before offsets is much higher, and the savings land mostly in provincial systems, not with the city fronting the money.",
+          "source": {
+            "label": "peer-reviewed (PubMed)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/32838679/"
+          }
+        }
+      ],
+      "londonScale": {
+        "text": "44.28% of people assessed scored high acuity: 44.28% × 1,595 on the by-name list ≈ 706 people. At the trial's net cost, 706 × $6,311 ≈ $4.5M a year net, but that \"net\" assumes the mostly-provincial savings actually show up and get reinvested, and no current mechanism guarantees that. The gross cost would be several times higher and can't be worked out from the verified source. Apply the same scrutiny to any candidate's Housing First price tag.",
+        "derivable": true,
+        "source": {
+          "label": "city snapshot (PDF)",
+          "url": "https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=115685"
+        }
+      },
+      "whoDecides": {
+        "jurisdiction": "shared-province",
+        "note": "Council can vote city land, zoning, and coordination; rent supplements and clinical supports are provincial and federal money a councillor can only ask for."
+      }
+    },
+    {
+      "name": "Track every person by name",
+      "whatItIs": "Knowing every homeless person by name, level of need, and history in real time, and running one shared front door for all agencies, so the system can be managed against monthly targets for people entering and leaving homelessness.",
+      "evidenceFor": [
+        {
+          "text": "The cheapest option on the list, and London already largely has it: the by-name list, quarterly public snapshots, and coordinated-access intake (2,968 calls, 2,250 support instances in Q4 2024).",
+          "source": {
+            "label": "city snapshot (PDF)",
+            "url": "https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=115685"
+          }
+        },
+        {
+          "text": "London is among the handful of Canadian communities credited with a quality veteran by-name list, and data quality is what made Medicine Hat's (temporary) functional zero measurable at all.",
+          "source": {
+            "label": "CAEH",
+            "url": "https://caeh.ca/bright-spot-33-built-for-zero-communities-celebrate-progress-towards-ending-chronic-and-veteran-homelessness/"
+          }
+        }
+      ],
+      "evidenceAgainst": [
+        {
+          "text": "A list houses no one. Built for Zero's own track record shows communities improving their data and shrinking the veteran and chronic groups while overall numbers rise with the housing market.",
+          "source": {
+            "label": "Built for Zero Canada",
+            "url": "https://bfzcanada.ca/by-name-lists/"
+          }
+        },
+        {
+          "text": "Measurable progress can slide into managing the metric (narrow groups like veterans) rather than the problem. And the evidence base is advocacy organizations measuring themselves, not independent evaluation.",
+          "source": {
+            "label": "Built for Zero Canada",
+            "url": "https://bfzcanada.ca/by-name-lists/"
+          }
+        }
+      ],
+      "costElsewhere": [
+        {
+          "text": "A small add-on everywhere it's tried: staff and data infrastructure inside existing systems, small next to every other option on this page.",
+          "source": {
+            "label": "Built for Zero Canada",
+            "url": "https://bfzcanada.ca/by-name-lists/"
+          }
+        }
+      ],
+      "londonScale": {
+        "text": "Not separately derivable. It runs inside the existing ~$46M system, and London already funds it. The voter question is not whether to have the list (London has it) but whether candidates will commit to being judged by its monthly numbers.",
+        "derivable": false
+      },
+      "whoDecides": {
+        "jurisdiction": "city",
+        "note": "Already funded and city-run. Council's real decision is whether to tie itself publicly to the list's monthly numbers."
+      }
+    },
+    {
+      "name": "Serviced camp sites, or clearing the camps",
+      "whatItIs": "One end: designated, serviced sites with toilets, water, waste pickup and staffing, up to tiny-cabin communities. The other: clearing encampments through by-law enforcement. London sits between, with a human-rights-based protocol, four daily service depots, and an informal cap of six tents per site.",
+      "evidenceFor": [
+        {
+          "text": "The law sets a floor under every promise: in Waterloo v. Persons Unknown (2023 ONSC 670), Ontario's Superior Court held that evicting an encampment when a region lacks enough accessible shelter space violates s. 7 of the Charter.",
+          "source": {
+            "label": "legal clinic summary",
+            "url": "https://www.wrcls.ca/region-of-waterloo-v-persons-unknown-january-27-2023/"
+          }
+        },
+        {
+          "text": "Serviced sites are the only model with a real Ontario price tag: Kitchener's A Better Tent City (about 50 residents in 42 cabins) ran for years as the province's best-known tiny-cabin community before the Region of Waterloo took it over in 2025.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/kitchener-waterloo/a-better-tent-city-kitchener-region-waterloo-take-over-report-costs-six-million-9.7246084"
+          }
+        },
+        {
+          "text": "London's middle path is documented and operating: 947 encampment responses in a single quarter under the Coordinated Informed Response, with service depots near sites 90 minutes a day.",
+          "source": {
+            "label": "Globe and Mail",
+            "url": "https://www.theglobeandmail.com/canada/article-london-ontario-homeless-encampment/"
+          }
+        }
+      ],
+      "evidenceAgainst": [
+        {
+          "text": "Against sanctioned sites, the Waterloo record itself: volunteer burnout, buildings wearing down, and fire, safety, and governance problems forced a public takeover at roughly $115,000 per person per year all-in. And residents remain on the by-name list. The site is not housing.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/kitchener-waterloo/a-better-tent-city-kitchener-region-waterloo-take-over-report-costs-six-million-9.7246084"
+          }
+        },
+        {
+          "text": "Against enforcement: the Charter ruling plus the arithmetic. With 396 beds consistently full and at least 195 people unsheltered, London would need hundreds of additional accessible beds before clearing camps at scale is even lawful, at about $44,000 a year each.",
+          "source": {
+            "label": "council minutes",
+            "url": "https://pub-london.escribemeetings.com/Meeting.aspx?Id=b4e4a4d9-7c35-4803-8a11-a266aa5c4172&Agenda=PostMinutes&lang=English"
+          }
+        }
+      ],
+      "costElsewhere": [
+        {
+          "text": "Waterloo's takeover produced the first real public price: $5.76 million a year ($2.9M site operations + $2.8M for housing options and staff) plus $2.5M one-time capital, for about 50 residents.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/kitchener-waterloo/a-better-tent-city-kitchener-region-waterloo-take-over-report-costs-six-million-9.7246084"
+          }
+        }
+      ],
+      "londonScale": {
+        "text": "Site operations alone: $2.9M ÷ 50 ≈ $58,000 per person per year; the full plan, $5.76M ÷ 50 ≈ $115,000. One ABTC-style 50-person site in London would plausibly run $3–6M a year at Waterloo's costed standard. Compare London's contracted shelter cost: $3,078,130 ÷ 70 beds ≈ $44,000 per bed per year. A serviced encampment run to institutional standard is not the cheap option it looks like. The volunteer-era version ran on donated labour and repairs put off.",
+        "derivable": true,
+        "source": {
+          "label": "CBC",
+          "url": "https://www.cbc.ca/news/canada/kitchener-waterloo/a-better-tent-city-kitchener-region-waterloo-take-over-report-costs-six-million-9.7246084"
+        }
+      },
+      "whoDecides": {
+        "jurisdiction": "city",
+        "note": "Almost entirely council's to vote (protocol, by-law, sites, city land), which also means almost entirely on the property-tax bill."
+      }
+    },
+    {
+      "name": "More shelter beds, or 24/7 hubs",
+      "whatItIs": "More overnight beds of the traditional kind, versus 24/7 low-barrier hubs (few rules to get in) that combine resting space, daytime services, and a pathway into housing, London's own hub model.",
+      "evidenceFor": [
+        {
+          "text": "Demand for 24/7 low-barrier space clearly exceeds supply: London's two open hubs are full, and the provincially run HART hub's first 33 beds (building toward 60, plus 60 supportive housing units) filled immediately on opening.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/london/hart-hub-ontario-homelessness-9.7022873"
+          }
+        },
+        {
+          "text": "Overnight-only shelter leaves people outside all day, which is exactly the street-disorder complaint downtown. Hubs exist to close that gap.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/london/what-you-need-to-know-about-london-s-proposed-homeless-hubs-1.6909797"
+          }
+        }
+      ],
+      "evidenceAgainst": [
+        {
+          "text": "London's own record is the strongest caution: two hubs opened of the twelve to fifteen promised. Hub announcements are cheap; hub locations are politically expensive.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/london/remember-homeless-hubs-london-s-mayor-no-longer-fixated-on-meeting-goal-of-opening-15-1.7386469"
+          }
+        },
+        {
+          "text": "What stalled the hubs was location fights as much as money: the 9–6 BIA main-street ban and a third hub dropped over displacement show the real limit is where council allows hubs to exist. Per-hub building and operating costs have never been published, a fair question, since the city has two years of real numbers.",
+          "source": {
+            "label": "council minutes",
+            "url": "https://pub-london.escribemeetings.com/Meeting.aspx?Id=7a596f32-2a13-424f-a990-c28c025000b7&Agenda=PostMinutes&lang=English"
+          }
+        }
+      ],
+      "costElsewhere": [
+        {
+          "text": "London's own verified unit costs are the comparison points: about $44,000 per shelter bed per year (Ark Aid's $3,078,130 contract ÷ 70 beds) and $610,577 a year for a funded daytime drop-in at 696 Dundas.",
+          "source": {
+            "label": "council minutes",
+            "url": "https://pub-london.escribemeetings.com/Meeting.aspx?Id=b4e4a4d9-7c35-4803-8a11-a266aa5c4172&Agenda=PostMinutes&lang=English"
+          }
+        }
+      ],
+      "londonScale": {
+        "text": "Every 100 additional permanent beds ≈ 100 × $44,000 ≈ $4.4M a year to operate, before construction. Closing the end-2024 unsheltered gap with beds alone: at least 195 × $44,000 ≈ $8.6M a year, assuming the contracted rate scales, which it may not, and knowing 195 is itself an undercount.",
+        "derivable": true,
+        "source": {
+          "label": "council minutes",
+          "url": "https://pub-london.escribemeetings.com/Meeting.aspx?Id=b4e4a4d9-7c35-4803-8a11-a266aa5c4172&Agenda=PostMinutes&lang=English"
+        }
+      },
+      "whoDecides": {
+        "jurisdiction": "shared-province",
+        "note": "Council votes the contracts and, decisively and on the record, the locations; operating money is a blend of city, provincial, federal, and philanthropic dollars."
+      }
+    },
+    {
+      "name": "Build housing with supports attached",
+      "whatItIs": "Permanent apartments with supports built in, the \"highly supportive housing\" in London's 600-unit target; the structural difference from shelter is that people exit the homelessness system instead of cycling in it.",
+      "evidenceFor": [
+        {
+          "text": "The local cost ladder holds up in checkable numbers: Indwell reports its supportive-housing cost below $75 per person per day (roughly $27,000 a year), against London's contracted $44,000-a-year shelter bed, with institutional alternatives (hospital, jail) far higher again.",
+          "source": {
+            "label": "Indwell (self-reported)",
+            "url": "https://indwell.ca/2025/08/28/who-pays-for-homelessness/"
+          }
+        },
+        {
+          "text": "The city reports a 74% drop in emergency-department visit volumes for House of Hope residents in their first three months, reported by the program itself over a short window, but pointing the same direction as the trial evidence.",
+          "source": {
+            "label": "city release",
+            "url": "https://london.ca/newsroom/feature/city-london-builds-early-success-house-hope-adding-24-more-units-highly-supportive"
+          }
+        }
+      ],
+      "evidenceAgainst": [
+        {
+          "text": "The delivery gap: 169 units open of 600 promised by roughly 2027, with the fuller 422 figure padded by proposals that do not yet have funding.",
+          "source": {
+            "label": "city release",
+            "url": "https://london.ca/newsroom/city-council-approves-next-steps-new-50-unit-highly-supportive-housing-project-46-elmwood"
+          }
+        },
+        {
+          "text": "Building is the easy half; operating money is the choke point, because ongoing supports are health-system work the province funds unevenly. And it is slow. Embassy Commons took over two years from groundbreaking to move-in. The strongest-evidence option is also the slowest one.",
+          "source": {
+            "label": "CBC",
+            "url": "https://www.cbc.ca/news/canada/london/construction-embassy-commons-1.5668216"
+          }
+        }
+      ],
+      "costElsewhere": [
+        {
+          "text": "Embassy Commons (72 units): verified contributions of $13.2M federal plus $4M city. At least $17.2M ÷ 72 ≈ $240,000-plus per unit in construction money, with provincial and donor money on top.",
+          "source": {
+            "label": "Global News",
+            "url": "https://globalnews.ca/news/8692826/federal-government-investment-affordable-housing-london/"
+          }
+        }
+      ],
+      "londonScale": {
+        "text": "Finishing the 600-unit target needs 431 more units. Construction: 431 × ~$240,000–$300,000 ≈ $103M–$130M, mostly federal, provincial, and philanthropic by the Embassy Commons pattern. Operating: 600 × ~$27,000 ≈ $16M a year, most of it properly a provincial health cost. Both stretch verified single-project numbers across the whole target, not a costed plan, and exactly the gap candidates should be asked to fill.",
+        "derivable": true,
+        "source": {
+          "label": "Global News",
+          "url": "https://globalnews.ca/news/8692826/federal-government-investment-affordable-housing-london/"
+        }
+      },
+      "whoDecides": {
+        "jurisdiction": "shared-federal",
+        "note": "Council votes land, zoning, and incentives; construction money follows the federal-provincial-philanthropic pattern and operating supports are provincial. A councillor has to ask for most of the money."
+      }
+    },
+    {
+      "name": "Ask the province and Ottawa",
+      "whatItIs": "Much of the machinery is not council's, so this option is a councillor's posture toward other governments plus the levers council genuinely votes: the city's ~$16M share, locations and zoning, the encampment protocol, city land, service contracts, and accepting federal agreements.",
+      "evidenceFor": [
+        {
+          "text": "The asks are concrete: HART hub capacity and rules are provincial, a ~$550M, 28-hub program whose first 33 London beds filled immediately, while the same policy closes Carepoint on June 13, 2026.",
+          "source": {
+            "label": "Canadian Affairs",
+            "url": "https://www.canadianaffairs.news/2026/03/01/ontarios-hart-hubs-a-year-in-the-wins-and-failures/"
+          }
+        },
+        {
+          "text": "Ontario Works rates are provincial ($733 a month, frozen since 2018), a structural driver no city program can offset at scale. And London has already tapped the federal $250M encampment stream for $5M, proof the channel can deliver when pursued.",
+          "source": {
+            "label": "Income Security Advocacy Centre",
+            "url": "https://incomesecurity.org/ow-and-odsp-rates-and-ocb-as-of-july-2026-social-assistance-is-stuck-in-time/"
+          }
+        }
+      ],
+      "evidenceAgainst": [
+        {
+          "text": "This option has no outcome evidence of its own. It is a funding channel, not a program. Its honest test is a candidate's specificity: which program, what dollar figure, requested from whom, and what the fallback is when the answer is no.",
+          "source": {
+            "label": "CBC (Dec 2025)",
+            "url": "https://www.cbc.ca/news/canada/london/london-homeless-response-9.6999273"
+          }
+        },
+        {
+          "text": "Portable rent supplements have hard limits: Toronto's Canada-Ontario Housing Benefit allocation is fully committed and closed to new referrals, an honest preview of what happens when a fixed pot of money meets demand.",
+          "source": {
+            "label": "City of Toronto",
+            "url": "https://www.toronto.ca/community-people/employment-social-support/housing-support/rent-geared-to-income-subsidy/canada-ontario-housing-benefit/"
+          }
+        }
+      ],
+      "costElsewhere": [
+        {
+          "text": "Reference amounts: ~$550M provincial HART program; $250M federal encampment stream (Budget 2024), of which London's agreement drew $5,018,492 federal against $6,425,000 city.",
+          "source": {
+            "label": "federal release",
+            "url": "https://www.newswire.ca/news-releases/the-government-of-canada-and-the-city-of-london-sign-agreement-to-address-unsheltered-homelessness-847337104.html"
+          }
+        }
+      ],
+      "londonScale": {
+        "text": "Not derivable. A funding channel has no unit cost. What can be judged is the ask itself: a specific program, a dollar figure, a named person or ministry to ask, and a stated fallback beat a promise to \"fight for London's fair share.\"",
+        "derivable": false
+      },
+      "whoDecides": {
+        "jurisdiction": "province",
+        "note": "Council can pass resolutions and send asks. It votes none of these outcomes; treatment, income supports, and most of the money sit with Queen's Park and Ottawa."
+      }
+    }
+  ],
+  "interfaceNote": {
+    "title": "Where this file meets the Downtown File",
+    "body": [
+      {
+        "text": "The services are concentrated downtown and in Old East Village: Ark Aid at 696 Dundas, the 70-bed shelter at 432 William, the Salvation Army Centre of Hope, and the soon-to-close Carepoint site at 446 York.",
+        "source": {
+          "label": "council minutes",
+          "url": "https://pub-london.escribemeetings.com/Meeting.aspx?Id=b4e4a4d9-7c35-4803-8a11-a266aa5c4172&Agenda=PostMinutes&lang=English"
+        }
+      },
+      {
+        "text": "Council has restricted exactly where such services may exist: the November 2024 motion (9–6) bans new resting spaces from the main street of all five BIAs. Then council funded the 696 Dundas drop-in 11–3 five months later. The 2026–27 council inherits that contradiction.",
+        "source": {
+          "label": "council minutes",
+          "url": "https://pub-london.escribemeetings.com/Meeting.aspx?Id=7a596f32-2a13-424f-a990-c28c025000b7&Agenda=PostMinutes&lang=English"
+        }
+      },
+      {
+        "text": "Downtown's economics make every location fight harder: downtown office vacancy is 31.5%, and a May 2026 CBC reader survey put homelessness and open drug use at the top of voter concerns, especially downtown and in Old East Village. The full picture is in the Downtown File at /files/downtown/.",
+        "source": {
+          "label": "CBC survey",
+          "url": "https://www.cbc.ca/news/canada/london/voters-in-london-ont-zero-in-on-homelessness-drugs-roads-as-top-election-issues-survey-9.7188378"
+        }
+      },
+      {
+        "text": "The newest moving piece: Carepoint closes June 13, 2026 by provincial decision. Wherever its 15,000-plus annual visits go next lands on the blocks city candidates answer for. Jurisdiction honesty cuts both ways. Candidates shouldn't be blamed for the closure, and shouldn't pretend the aftermath isn't theirs to manage.",
+        "source": {
+          "label": "CBC",
+          "url": "https://www.cbc.ca/news/canada/london/why-the-people-running-london-s-soon-to-close-supervised-consumption-site-say-it-works-9.7129527"
+        }
+      }
+    ]
+  },
+  "askYourCandidates": [
+    "The last council banned resting spaces from every business-improvement main street, then turned around and funded a drop-in on one of those same streets. Where in this city are you actually willing to see homelessness services go, and will you say it before the vote or only after?",
+    "The province, not council, is closing the Carepoint site on York Street, so you can't vote it back open. When the people who relied on it have nowhere to go, what's your actual plan for those blocks?",
+    "A shelter bed costs more to run each year than a supportive housing unit, but the housing takes years to build and the bed opens now. In your first budget, which one gets the next dollar, and what do you say to the people waiting on the slower one?",
+    "Council promised 600 supportive housing units by 2027, and only a fraction are open. Finishing them means paying to staff them every year, which is really a provincial health bill. Do you keep that deadline and say how you'd cover the running costs, or admit the target isn't real anymore?",
+    "Most of London's homelessness budget is provincial and federal money, not city money, and the federal share is shrinking. When a senior-government dollar disappears, is your rule to backfill it from property taxes, cut the service, or something else you can name at the door?",
+    "Most of the money and all the treatment beds are the province's and Ottawa's to give. When you say you'll fight for London's fair share, who exactly would you ask, for what, and what do you do when the answer is no?"
+  ],
+  "notSourced": [
+    "\"2,294 on the by-name list at end of 2025, up 124% from 2021\": search-summary only; the verified anchor is 1,595 (Dec 31, 2024).",
+    "\"More than 300 Londoners living unsheltered\" (fall 2025): not locatable in the cited article; verified alternative is 195 at end-2024, itself an undercount.",
+    "\"~200 people in 105 tents, plus 100 fully unsheltered\" (January 2025): unconfirmed; verified equivalent is 107 active encampment sites at end-2024.",
+    "Houston \"more than 30,000 people housed\": widely repeated, not verifiable on the fetched pages.",
+    "Embassy Commons total project cost \"$22 million\": only the $13.2M federal and $4M city components are verified.",
+    "London \"first in Canada to end veteran homelessness (2020)\": verified only that London is among five communities with quality veteran by-name lists.",
+    "Ontario HART \"$529M for 27 hubs\": Ontario's April 1, 2025 release says almost $550M for 28 new hubs; CBC has also printed $529M.",
+    "Exact current ODSP single maximum (~$1,435/month): unconfirmed; this page says only that ODSP is indexed and OW is not.",
+    "At Home/Chez Soi gross intervention cost (~$22,257/person/year): not in the verified abstract; only the net $6,311 and $41.73/day figures are used here.",
+    "Winter framework \"adds 20 shelter spaces\": verified only that shelters each add capacity by 5 beds seasonally, with no confirmed citywide total."
+  ],
+  "chart": {
+    "title": "Promised versus delivered",
+    "note": "Bar lengths are to scale. Promises from the July 2023 Whole of Community response and April 2024 council endorsement; delivery counts as of the research date.",
+    "rows": [
+      {
+        "label": "Service hubs",
+        "promised": 12,
+        "delivered": 2,
+        "promisedLabel": "12–15 promised (July 2023)",
+        "deliveredLabel": "2 open"
+      },
+      {
+        "label": "Highly supportive housing units",
+        "promised": 600,
+        "delivered": 169,
+        "promisedLabel": "600 endorsed (April 2024)",
+        "deliveredLabel": "169 open"
+      }
+    ],
+    "source": {
+      "label": "CBC / city release",
+      "url": "https://www.cbc.ca/news/canada/london/remember-homeless-hubs"
+    },
+    "afterSection": "Promised versus delivered"
+  },
+  "bars": [
+    {
+      "title": "Where the roughly $46M a year comes from",
+      "afterSection": "Where the money comes from",
+      "note": "The federal share is shrinking, per the same report.",
+      "rows": [
+        {
+          "label": "City",
+          "value": 16,
+          "display": "~$16M"
+        },
+        {
+          "label": "Province",
+          "value": 22,
+          "display": "~$22M"
+        },
+        {
+          "label": "Federal",
+          "value": 10,
+          "display": "~$10M"
+        }
+      ],
+      "source": {
+        "label": "CBC (Dec 2025)",
+        "url": "https://www.cbc.ca/news/canada/london/london-homeless-response-9.6999273"
+      }
+    },
+    {
+      "title": "What a year costs: shelter bed vs supportive housing",
+      "afterSection": "Shelter beds and the winter response",
+      "note": "Annual operating cost per bed/unit, same basis. Indwell's supportive-housing figure is self-reported (below $75 per person per day, roughly $27,000 a year); the $44,000 shelter bed is London's own contracted rate (Ark Aid's $3,078,130 contract ÷ 70 beds).",
+      "rows": [
+        {
+          "label": "Emergency shelter bed",
+          "value": 44000,
+          "display": "~$44,000/yr"
+        },
+        {
+          "label": "Indwell supportive housing",
+          "value": 27000,
+          "display": "~$27,000/yr"
+        }
+      ],
+      "source": {
+        "label": "Indwell (self-reported)",
+        "url": "https://indwell.ca/2025/08/28/who-pays-for-homelessness/"
+      }
+    }
+  ]
+}

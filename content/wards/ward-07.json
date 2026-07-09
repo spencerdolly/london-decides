@@ -1,0 +1,744 @@
+{
+  "number": 7,
+  "title": "Ward 7",
+  "region": "Northwest London: Hyde Park · Fox Hollow · Sunningdale · Medway",
+  "seatStatus": "open",
+  "researchedDate": "July 2, 2026 · updated July 3, 2026",
+  "glance": "Ward 7 is an open seat: the boundary redraw moved councillor Corrine Rahman's home into the new Ward 5, where she's running instead. Six candidates had filed by June 30, including former London Free Press investigative journalist Jonathan Sher; nominations stay open until August 21, so the field may grow. The race is about growth in the fast-building northwest (the old ward's size drove the boundary review) and whether roads, sewers, and services can keep up.",
+  "issues": [
+    {
+      "jurisdiction": "city",
+      "title": "Growth is beating the roads and sewers",
+      "situation": "Roads, water and sewer capacity, and community facilities are recurring worries in fast-growth suburban wards, and Ward 7's northwest neighbourhoods have been among London's fastest-growing for years, the reason the old ward grew big enough to trigger a citywide boundary review. No Ward 7-specific city report itemizing project backlogs was found in this research pass.",
+      "honestNumbers": {
+        "text": "City figures cited in CBC coverage put the old Ward 7 at roughly 22,000 residents more than Ward 2; no population figure was confirmed for the new Ward 7.",
+        "source": {
+          "label": "CBC News",
+          "url": "https://www.cbc.ca/news/canada/london/london-s-ward-boundaries-aren-t-keeping-up-with-population-growth-here-s-what-could-change-1.7344780"
+        }
+      },
+      "ask": "Which northwest infrastructure gap would you fund first: roads, sewers, or community facilities?"
+    },
+    {
+      "jurisdiction": "city",
+      "title": "Traffic is getting worse",
+      "situation": "Congestion is a consistent theme in northwest London's growth areas, and at least one candidate in this race names it explicitly as a platform issue.",
+      "ask": "Name one funded step you'd take on congestion in the Hyde Park and Sunningdale corridors."
+    },
+    {
+      "jurisdiction": "shared-province",
+      "title": "Keeping new homes affordable",
+      "situation": "Housing and cost of living rank among Londoners' top concerns for 2026 in a London-wide CBC reader survey, alongside homelessness and drug use, context, though not Ward 7-specific polling. Ward 7 campaign messaging talks directly about balancing continued suburban building against \"responsible development.\"",
+      "honestNumbers": {
+        "text": "The CBC reader survey drew 330+ respondents and was non-scientific; results were citywide, not broken out for Ward 7.",
+        "source": {
+          "label": "CBC News",
+          "url": "https://www.cbc.ca/news/canada/london/voters-in-london-ont-zero-in-on-homelessness-drugs-roads-as-top-election-issues-survey-9.7188378"
+        }
+      },
+      "ask": "Should new northwest subdivisions pay more of their own servicing costs, even if that raises new-home prices?"
+    },
+    {
+      "jurisdiction": "shared-province",
+      "title": "The big three: homelessness, safety, roads",
+      "situation": "Homelessness, open drug use, and public safety register as top-tier concerns citywide in the CBC reader survey. The most visible impact is concentrated downtown, but candidates in outer wards like Ward 7 may still hear these at the door.",
+      "ask": "What would you actually vote for on homelessness and downtown safety as a suburban ward's councillor?"
+    }
+  ],
+  "candidates": [
+    {
+      "slug": "kamrul-ahsan",
+      "name": "Kamrul Ahsan",
+      "initials": "KA",
+      "bio": "Mechanical engineer and business owner, currently Director of BCB Metal Inc. in London, with prior production and operations roles at BlackBerry and Catalent Pharma Solutions and membership in Lions Club International.",
+      "specificity": {
+        "kind": "counted",
+        "concrete": 8,
+        "aspirational": 0
+      },
+      "platform": [
+        {
+          "text": "Champion the North BRT route (Wharncliffe/Western Road to Masonville, a $100-million provincial capital ask) at every Strategic Priorities and Policy Committee meeting, and formally move to add status updates on the provincial application to the regular reporting cycle.",
+          "kind": "concrete",
+          "source": {
+            "label": "campaign site",
+            "url": "https://afmkamrulahsan.ca"
+          },
+          "note": "route and $100M figure match CBC News reporting of Jan. 21, 2026"
+        },
+        {
+          "text": "Development-charges reform through the DC bylaw review he cites as Budget Case #P-13, so new subdivisions fund roads, transit connections, school sites, and parkland upfront rather than shifting costs to existing taxpayers.",
+          "kind": "concrete",
+          "source": {
+            "label": "campaign site",
+            "url": "https://afmkamrulahsan.ca"
+          },
+          "note": "budget-case number is candidate-cited, not independently verified"
+        },
+        {
+          "text": "Hold the city to a 2027 completion for the Northwest library branch (cited as Budget Case #P-15: deferred to 2027 in the 2026 budget, $500,000 design funding retained, $6.9M total project), with a formal on-the-record staff question at each annual budget presentation.",
+          "kind": "concrete",
+          "source": {
+            "label": "campaign site",
+            "url": "https://afmkamrulahsan.ca"
+          },
+          "note": "deferral, deadline, and dollar figures are candidate-cited from City budget documents, not independently verified"
+        },
+        {
+          "text": "\"Complete streets\": concrete sidewalk, cycling, and transit-stub requirements as conditions of new subdivision approval, plus monitoring the Local Road Reconstruction Program cut he cites as Budget Case #P-6 (-$114,000 in 2026).",
+          "kind": "concrete",
+          "source": {
+            "label": "campaign site",
+            "url": "https://afmkamrulahsan.ca"
+          },
+          "note": "budget-case figure is candidate-cited, not independently verified"
+        },
+        {
+          "text": "Move a motion at the Planning and Environment Committee directing staff to report on a Community Improvement Project Area for the Ward 7 northwest corridor with grocery retail access as an eligible objective (a northwest public market, on the Covent Garden Market model).",
+          "kind": "concrete",
+          "source": {
+            "label": "campaign site",
+            "url": "https://afmkamrulahsan.ca"
+          }
+        },
+        {
+          "text": "Move motions to restore the Climate Change Reserve Fund contribution (cited as Budget Case #P-24, $384,000/yr) and urban-forestry tree-planting grants (cited as #P-22, $150,000/yr), arguing both unlock matching FCM federal dollars.",
+          "kind": "concrete",
+          "source": {
+            "label": "campaign site",
+            "url": "https://afmkamrulahsan.ca"
+          },
+          "note": "budget-case figures are candidate-cited, not independently verified"
+        },
+        {
+          "text": "Advocate for a London & Middlesex Community Housing funding formula tied to actual property-tax cost increases rather than a flat supplement (cited as Budget Case #P-1).",
+          "kind": "concrete",
+          "source": {
+            "label": "campaign site",
+            "url": "https://afmkamrulahsan.ca"
+          },
+          "note": "budget-case figures are candidate-cited, not independently verified"
+        },
+        {
+          "text": "Publish a plain-language quarterly ward report showing every budget vote and major planning decision.",
+          "kind": "concrete",
+          "source": {
+            "label": "campaign site",
+            "url": "https://afmkamrulahsan.ca"
+          }
+        }
+      ],
+      "questionnaire": {
+        "kind": "not-sent"
+      },
+      "links": [
+        {
+          "label": "WEBSITE",
+          "url": "https://afmkamrulahsan.ca"
+        },
+        {
+          "label": "EMAIL",
+          "url": "mailto:kamrul@afmkamrulahsan.ca"
+        },
+        {
+          "label": "PHONE",
+          "url": "tel:437-433-5172"
+        },
+        {
+          "label": "FACEBOOK",
+          "url": "https://facebook.com/afmkamrulahsan"
+        },
+        {
+          "label": "INSTAGRAM",
+          "url": "https://instagram.com/afmkamrulahsan"
+        }
+      ],
+      "cautions": [
+        {
+          "text": "His headline transit claim now checks out against independent reporting: CBC News (Jan. 21, 2026) confirms the City is seeking $100 million from the province for a north BRT route up Wharncliffe and Western Road to Masonville Mall, a route council voted down in 2019.",
+          "source": {
+            "label": "CBC News",
+            "url": "https://www.cbc.ca/news/canada/london/brt-north-9.7052931"
+          }
+        },
+        "His budget-case citations (#P-15 library deferral to 2027, #P-13 DC review, #P-1 LMCH, #P-24 climate fund, #P-22 tree grants, #P-6 road reconstruction) attribute specific figures to the City's 2026 Annual Budget Update; these were not independently verified against the budget documents in this pass.",
+        "His professional and community-board record (Lions Club, business leadership) was not independently verified beyond the campaign site."
+      ]
+    },
+    {
+      "slug": "german-gutierrez",
+      "name": "German Gutierrez",
+      "initials": "GG",
+      "bio": "Fanshawe College professor of 20+ years in the School of Arts and Language with a financial-sector background, Regional Vice-Chair for Canada of the Inter-American Press Association's Commission for Freedom of Speech and Liberty of the Press, and a deep civic-board record including the London Public Library board, Museum London, Reforest London, WIL Employment Connections, the London and Middlesex Local Immigration Partnership, and the City's Engagement, Diversity and Inclusion Committee.",
+      "specificity": {
+        "kind": "counted",
+        "concrete": 0,
+        "aspirational": 8
+      },
+      "platform": [
+        {
+          "text": "Affordable housing initiatives.",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site",
+            "url": "https://germangutierrez.ca"
+          },
+          "note": "theme, no mechanism given"
+        },
+        {
+          "text": "Better transit and safer roads.",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site",
+            "url": "https://germangutierrez.ca"
+          },
+          "note": "theme, no mechanism given"
+        },
+        {
+          "text": "Local business promotion.",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site",
+            "url": "https://germangutierrez.ca"
+          },
+          "note": "theme, no mechanism given"
+        },
+        {
+          "text": "Neighbourhood safety planning.",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site",
+            "url": "https://germangutierrez.ca"
+          },
+          "note": "theme, no mechanism given"
+        },
+        {
+          "text": "Property tax reduction.",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site",
+            "url": "https://germangutierrez.ca"
+          },
+          "note": "no target or mechanism given"
+        },
+        {
+          "text": "City services improvement, including parking and snow removal.",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site",
+            "url": "https://germangutierrez.ca"
+          },
+          "note": "theme, no mechanism given"
+        },
+        {
+          "text": "Job creation to reduce unemployment.",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site",
+            "url": "https://germangutierrez.ca"
+          },
+          "note": "theme, no mechanism given"
+        },
+        {
+          "text": "Homelessness prevention through community and mental-health services.",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site",
+            "url": "https://germangutierrez.ca"
+          },
+          "note": "theme, no mechanism given"
+        }
+      ],
+      "questionnaire": {
+        "kind": "not-sent"
+      },
+      "links": [
+        {
+          "label": "WEBSITE",
+          "url": "https://germangutierrez.ca"
+        },
+        {
+          "label": "PHONE",
+          "url": "tel:226-637-0774"
+        },
+        {
+          "label": "INSTAGRAM",
+          "url": "https://www.instagram.com/germanward7"
+        },
+        {
+          "label": "FACEBOOK",
+          "url": "https://www.facebook.com/profile.php?id=61590463346317"
+        }
+      ],
+      "cautions": [
+        "His two prior federal candidacies in London North Centre are mentioned on his own site; party affiliation, years, and results were not independently verified in this pass."
+      ]
+    },
+    {
+      "slug": "waseem-kazzah",
+      "name": "Waseem Kazzah",
+      "initials": "WK",
+      "bio": "Chartered Professional Accountant (CPA) and finance professional, a Western University graduate (BMOS and Political Science) who previously worked for the City of London supporting capital and operating budgets, and who co-founded the Youth Access Leadership Association after leading Huron University College's World University Service of Canada chapter.",
+      "specificity": {
+        "kind": "counted",
+        "concrete": 0,
+        "aspirational": 5
+      },
+      "platform": [
+        {
+          "text": "Responsible budgeting: essential services first, measurable outcomes per dollar, long-term capital planning, and \"open, line-item transparency.\"",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site (priorities)",
+            "url": "https://waseemkazzah.ca/priorities/"
+          },
+          "note": "principles listed, no specific cuts, targets, or programs named"
+        },
+        {
+          "text": "\"Smarter growth\": infrastructure ahead of approvals, a mix of housing types per area, protection of existing neighbourhoods, and walkable complete communities.",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site (priorities)",
+            "url": "https://waseemkazzah.ca/priorities/"
+          },
+          "note": "principles listed, no mechanism given"
+        },
+        {
+          "text": "Better roads and transit: \"fix the bottlenecks first,\" safer cycling and pedestrian routes, reliable frequent bus service, and coordinated construction scheduling.",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site (priorities)",
+            "url": "https://waseemkazzah.ca/priorities/"
+          },
+          "note": "no specific corridors, routes, or figures named"
+        },
+        {
+          "text": "Transparency and accountability: plain-language council reporting, public dashboards on spending, and independent performance reviews.",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site (priorities)",
+            "url": "https://waseemkazzah.ca/priorities/"
+          },
+          "note": "tools named in general terms, no scope or timeline given"
+        },
+        {
+          "text": "Housing and homelessness: more attainable and diverse housing, coordinated mental-health and addiction support, and \"pathways to stability and recovery.\"",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site (priorities)",
+            "url": "https://waseemkazzah.ca/priorities/"
+          },
+          "note": "theme, no mechanism given"
+        }
+      ],
+      "questionnaire": {
+        "kind": "not-sent"
+      },
+      "links": [
+        {
+          "label": "WEBSITE",
+          "url": "https://waseemkazzah.ca"
+        },
+        {
+          "label": "EMAIL",
+          "url": "mailto:campaign@waseemkazzah.ca"
+        },
+        {
+          "label": "PHONE",
+          "url": "tel:519-697-7278"
+        },
+        {
+          "label": "INSTAGRAM",
+          "url": "https://www.instagram.com/waseemkazzah4council"
+        },
+        {
+          "label": "LINKEDIN",
+          "url": "https://www.linkedin.com/in/waseemkazzah"
+        }
+      ],
+      "cautions": [
+        "His site's about page (re-read July 3, 2026) now details the earlier \"municipal operations\" claim: he says he previously worked for the City of London supporting capital and operating budget development and monitoring. No dates or job title are given, and the employment was not independently verified.",
+        "His community-leadership claims are now tied to named organizations on his site (WUSC chapter president at Huron University College; co-founder of the Youth Access Leadership Association) but were not independently verified.",
+        "His site's Facebook and X links use a share-wrapper URL and a personal-looking handle respectively; they are omitted here rather than presented as campaign accounts."
+      ]
+    },
+    {
+      "slug": "dan-meinen",
+      "name": "Dan Meinen",
+      "initials": "DM",
+      "bio": "City of London building inspector (on unpaid leave for the campaign, per his site), born and raised in London; served nearly ten years as a Canadian Armed Forces infanteer (2004–2014) including a deployment to Afghanistan, then worked as a finish carpenter and earned an Advanced Diploma in Architectural Technology at Fanshawe College.",
+      "specificity": {
+        "kind": "counted",
+        "concrete": 8,
+        "aspirational": 0
+      },
+      "platform": [
+        {
+          "text": "A public consultant-and-contract dashboard on london.ca: every external contract over $50,000 listed with dollar value, deliverable, commissioning department, and a one-line outcome statement filed within six months of completion.",
+          "kind": "concrete",
+          "source": {
+            "label": "campaign site (priority 1)",
+            "url": "https://danmeinen.ca/priority-1/"
+          }
+        },
+        {
+          "text": "A vacant commercial building registry charging fees on owners who leave commercial properties empty, with revenue earmarked for downtown revitalization, and half of it dedicated to a fund that buys distressed properties for non-profits to run as supportive housing (modelled on Toronto's MURA program).",
+          "kind": "concrete",
+          "source": {
+            "label": "campaign site (priority 1)",
+            "url": "https://danmeinen.ca/priority-1/"
+          }
+        },
+        {
+          "text": "A \"build it once\" rule: before council approves a new third-party study on a topic already studied within five years, staff must publish a memo explaining what has materially changed.",
+          "kind": "concrete",
+          "source": {
+            "label": "campaign site (priority 1)",
+            "url": "https://danmeinen.ca/priority-1/"
+          }
+        },
+        {
+          "text": "An infrastructure readiness test for major development applications on the Hyde Park and Sunningdale corridors, and phased, servicing-tied release of the 1,476-hectare urban growth boundary expansion rather than opening it all at once.",
+          "kind": "concrete",
+          "source": {
+            "label": "campaign site (priority 2)",
+            "url": "https://danmeinen.ca/priority-2/"
+          }
+        },
+        {
+          "text": "By-right zoning for medium-density housing along the Hyde Park, Sunningdale, and Wonderland corridors where water, sewer, and transit capacity is already built.",
+          "kind": "concrete",
+          "source": {
+            "label": "campaign site (priority 2)",
+            "url": "https://danmeinen.ca/priority-2/"
+          }
+        },
+        {
+          "text": "A minimum transit service standard for every Ward 7 neighbourhood (no worse than every 30 minutes weekday daytime, 60 minutes evenings/weekends), plus a motion within six months of taking office directing the LTC to report on restoring direct northwest–Western service (the Route 10/127 issue).",
+          "kind": "concrete",
+          "source": {
+            "label": "campaign site (priority 3)",
+            "url": "https://danmeinen.ca/priority-3/"
+          }
+        },
+        {
+          "text": "A motion directing staff to develop a phased commuter park-and-ride network anchored at the BRT termini, backed by a 10-page white paper published on his site, plus quarterly public BRT milestone reports showing cost and schedule variance.",
+          "kind": "concrete",
+          "source": {
+            "label": "campaign site (priority 3)",
+            "url": "https://danmeinen.ca/priority-3/"
+          }
+        },
+        {
+          "text": "Homelessness targets with quarterly public reporting: bring the active homeless list below 1,000, halve chronic homelessness from its 15.5% share (end of 2024), move the highest-acuity ~200 people into supportive housing within 90 days, and deliver at least 150 supportive units this term via nominal-cost sales of surplus city land and development-charge waivers for non-profit builds.",
+          "kind": "concrete",
+          "source": {
+            "label": "campaign site (priority 4)",
+            "url": "https://danmeinen.ca/priority-4/"
+          },
+          "note": "baseline figures are candidate-cited from the City's homelessness dashboard, not independently verified"
+        }
+      ],
+      "questionnaire": {
+        "kind": "not-sent"
+      },
+      "links": [
+        {
+          "label": "WEBSITE",
+          "url": "https://danmeinen.ca"
+        },
+        {
+          "label": "EMAIL",
+          "url": "mailto:campaign@danmeinen.ca"
+        },
+        {
+          "label": "PHONE",
+          "url": "tel:226-980-5028"
+        },
+        {
+          "label": "INSTAGRAM",
+          "url": "https://www.instagram.com/meinendaniel/"
+        },
+        {
+          "label": "FACEBOOK",
+          "url": "https://www.facebook.com/people/Dan-Meinen-Ward-7/61590874898337/"
+        }
+      ],
+      "cautions": [
+        "His biography (City of London building inspector on unpaid leave, CAF service 2004–2014 with an Afghanistan deployment and decorations including the Sacrifice Medal) comes from his campaign site (expanded since the July 2 pass) and was not independently verified.",
+        "His platform pages cite CBC News, London Free Press, LTC, and City documents for their factual claims; those underlying citations were not individually re-verified in this pass."
+      ]
+    },
+    {
+      "slug": "djuma-moise-sharifu",
+      "name": "Djuma Moïse Sharifu",
+      "initials": "DS",
+      "bio": "Canadian author and community advocate with an Associate Diploma in Civil Engineering Technology (Humber College), additional coursework in the University of Ottawa's civil engineering program, and published socio-political commentary, who describes direct community work supporting homeless individuals and newcomers.",
+      "specificity": {
+        "kind": "counted",
+        "concrete": 1,
+        "aspirational": 8
+      },
+      "platform": [
+        {
+          "text": "Up to two hours of free parking at city-owned lots for downtown customers who show proof of purchase from a local business.",
+          "kind": "concrete",
+          "source": {
+            "label": "campaign site",
+            "url": "https://djumaward7.com"
+          },
+          "note": "measurable commitment; no cost estimate given"
+        },
+        {
+          "text": "Community engagement and transparent public consultation on development, including regular public meetings.",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site",
+            "url": "https://djumaward7.com"
+          },
+          "note": "theme, no mechanism given"
+        },
+        {
+          "text": "Infrastructure-matched growth: aligning roads, transit, parks, schools, and services with population expansion.",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site",
+            "url": "https://djumaward7.com"
+          },
+          "note": "theme, no mechanism given"
+        },
+        {
+          "text": "Transportation: safer streets, improved transit, active transportation.",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site",
+            "url": "https://djumaward7.com"
+          },
+          "note": "theme, no mechanism given"
+        },
+        {
+          "text": "Housing: increase supply while addressing affordability and vacancy.",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site",
+            "url": "https://djumaward7.com"
+          },
+          "note": "theme, no mechanism given"
+        },
+        {
+          "text": "Downtown revitalization supporting local business.",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site",
+            "url": "https://djumaward7.com"
+          },
+          "note": "theme, no mechanism given"
+        },
+        {
+          "text": "Social services addressing homelessness through housing, mental health, and addiction supports.",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site",
+            "url": "https://djumaward7.com"
+          },
+          "note": "theme, no mechanism given"
+        },
+        {
+          "text": "Investment in parks, libraries, and recreation.",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site",
+            "url": "https://djumaward7.com"
+          },
+          "note": "theme, no mechanism given"
+        },
+        {
+          "text": "Encourage vacant residential and commercial properties to be rented, sold, redeveloped, or converted into housing and business opportunities.",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site",
+            "url": "https://djumaward7.com"
+          },
+          "note": "no bylaw, incentive, or enforcement tool named"
+        }
+      ],
+      "questionnaire": {
+        "kind": "not-sent"
+      },
+      "links": [
+        {
+          "label": "WEBSITE",
+          "url": "https://djumaward7.com"
+        },
+        {
+          "label": "EMAIL",
+          "url": "mailto:djumasharifu@outlook.com"
+        },
+        {
+          "label": "PHONE",
+          "url": "tel:548-468-0928"
+        },
+        {
+          "label": "FACEBOOK",
+          "url": "https://www.facebook.com/DjumaMoiseSharifuWard7"
+        },
+        {
+          "label": "INSTAGRAM",
+          "url": "https://www.instagram.com/djumamoisesharifuward7"
+        },
+        {
+          "label": "X",
+          "url": "https://www.x.com/DjumaWard7"
+        }
+      ],
+      "cautions": [
+        "His direct service work with homeless and newcomer populations is claimed on his site but not attached to a named organization or role; not verified in this pass."
+      ]
+    },
+    {
+      "slug": "jonathan-sher",
+      "name": "Jonathan Sher",
+      "initials": "JS",
+      "bio": "Former London Free Press investigative journalist of 21 years (leaving in 2018) who later worked with CBC's The Fifth Estate and received two Michener Award citations for Public Service Journalism; identity verified against independent sources.",
+      "specificity": {
+        "kind": "counted",
+        "concrete": 0,
+        "aspirational": 5
+      },
+      "platform": [
+        {
+          "text": "Property tax increases as a priority concern.",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site",
+            "url": "https://sherward7.ca"
+          },
+          "note": "priority area, no target or mechanism given"
+        },
+        {
+          "text": "Traffic congestion.",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site",
+            "url": "https://sherward7.ca"
+          },
+          "note": "priority area, no mechanism given"
+        },
+        {
+          "text": "Unemployment.",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site",
+            "url": "https://sherward7.ca"
+          },
+          "note": "priority area, no mechanism given"
+        },
+        {
+          "text": "The homelessness crisis and downtown safety.",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site",
+            "url": "https://sherward7.ca"
+          },
+          "note": "priority area, no mechanism given"
+        },
+        {
+          "text": "\"Responsible development\" that supports communities and businesses.",
+          "kind": "aspirational",
+          "source": {
+            "label": "campaign site",
+            "url": "https://sherward7.ca"
+          },
+          "note": "theme, no mechanism given"
+        }
+      ],
+      "questionnaire": {
+        "kind": "not-sent"
+      },
+      "links": [
+        {
+          "label": "WEBSITE",
+          "url": "https://sherward7.ca"
+        },
+        {
+          "label": "EMAIL",
+          "url": "mailto:jonathan@sherward7.ca"
+        },
+        {
+          "label": "PHONE",
+          "url": "tel:519-494-2437"
+        }
+      ],
+      "cautions": [
+        "His investigative-record highlights (compensation deals returned, police-cruiser pricing, water-testing protocol changes, Adelaide Street underpass advocacy) are drawn from his campaign site and independent coverage; the individual outcome claims were not re-verified in this pass."
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "label": "SPECIFICITY",
+      "values": [
+        "8 concrete · 0 aspirational",
+        "0 concrete · 8 aspirational",
+        "0 concrete · 5 aspirational",
+        "8 concrete · 0 aspirational",
+        "1 concrete · 8 aspirational",
+        "0 concrete · 5 aspirational"
+      ]
+    },
+    {
+      "label": "HELD OFFICE",
+      "values": [
+        "None found",
+        "None; deep civic-board record; two prior federal runs (details unverified)",
+        "None found",
+        "None found",
+        "None found",
+        "None; public profile from 21 years of investigative journalism"
+      ]
+    },
+    {
+      "label": "ON GROWTH & INFRASTRUCTURE",
+      "values": [
+        "Development-charges reform (DC bylaw review); complete-streets condition on subdivision approval; champion $100M North BRT via Wharncliffe/Western Road",
+        "Better transit and safer roads (theme)",
+        "\"Smarter growth\": infrastructure ahead of approvals (principles, no mechanism)",
+        "Infrastructure readiness test for major applications; phased release of the 1,476-ha growth-boundary expansion; by-right medium-density zoning on serviced corridors",
+        "Infrastructure-matched growth: align roads, transit, parks, schools with expansion (theme)",
+        "\"Responsible development\" supporting communities and businesses (theme)"
+      ]
+    },
+    {
+      "label": "QUESTIONNAIRE",
+      "values": [
+        "Not yet sent",
+        "Not yet sent",
+        "Not yet sent",
+        "Not yet sent",
+        "Not yet sent",
+        "Not yet sent"
+      ]
+    }
+  ],
+  "race": [
+    "Ward 7 is a genuine open-seat contest: the sitting councillor, Corrine Rahman, is on the ballot in the new Ward 5 because the boundary redraw moved her home there, so no candidate carries incumbency advantage. Six candidates had filed as of the June 30, 2026 city list. Nominations stay open until August 21, 2026, with certification due by August 24, 2026. The field could grow.",
+    "One candidate arrives with local name recognition from a prior, non-political career. Jonathan Sher spent 21 years as a London Free Press investigative reporter, with two Michener Award citations, a public profile none of the others matches, and none has prior elected office or a comparable public track record. His campaign site also credits two former councillors, campaign manager Nancy Branscombe and Sandy Levin, among its early volunteers.",
+    "Professional and technical backgrounds otherwise dominate: an engineer and business owner (Ahsan), a longtime college professor with a deep civic-board resume (Gutierrez), a CPA and former City of London budget staffer (Kazzah), a City of London building inspector and Armed Forces veteran (Meinen), and a self-described author and community advocate with an engineering-technology education (Sharifu).",
+    "Every candidate who has published a platform names some mix of growth-infrastructure balance, transit, housing affordability, and fiscal responsibility, a fit with the ward's fast-growth northwest character. Two candidates stand out on specificity as of the July 3, 2026 re-read: Ahsan, whose site cites named budget cases, dollar figures, and a dated library deadline, and Meinen, whose expanded priority pages commit to named motions, service standards, and measurable homelessness targets. The rest of the field states priorities in general terms.",
+    "No news coverage of candidate forums, debates, endorsements, or head-to-head polling for Ward 7 specifically was located in this research pass, consistent with an early-stage campaign period."
+  ],
+  "gaps": [
+    "New Ward 7 boundary detail could not be extracted from an authoritative primary source in this pass; the assumption that it remains anchored on Hyde Park/Fox Hollow/Sunningdale/Medway should be verified against the City's interactive ArcGIS ward map or the Ward Boundary Review final report before relying on it.",
+    "No population figure was confirmed for the new Ward 7; only the old-ward gap (~22,000 more residents than old Ward 2) was confirmed.",
+    "Whether Ward 7's lines include any of the later amendment-round tweaks (which touched Wards 1, 4, 11, and 13) is inferred, not confirmed against the City's official record.",
+    "CBC.ca articles returned HTTP 403 on direct fetch in the July 2 pass; on July 3, 2026 both CBC articles cited on this page were fetched in full and the quoted figures (old Ward 7 ~22,000 residents more than Ward 2; 330+-response non-scientific survey) were verified against the article text.",
+    "Dan Meinen's occupation and background are now stated in detail on his expanded campaign site (City of London building inspector on unpaid leave; CAF infanteer 2004–2014) but were not independently verified against any second source.",
+    "Ahsan's $100M north BRT funding figure and route were corroborated against CBC News (Jan. 21, 2026) on July 3; his budget-case citations (#P-15 library deferral to 2027, #P-13, #P-1, #P-24, #P-22, #P-6) attribute figures to the City's 2026 Annual Budget Update and were not independently verified against the budget documents. A general news search for the northwest library deferral found no coverage confirming or contradicting it.",
+    "Gutierrez's two federal election runs in London North Centre are self-reported; party, years, and results were not independently verified.",
+    "Transit access to Hyde Park and recreation/community-facility capacity are plausible pressure points given the growth pattern, but no sourced Ward 7-specific reporting confirmed them as active flashpoints; they are flagged here rather than asserted as issues.",
+    "No Ward 7-specific news coverage (forums, debates, local infrastructure fights) was located; all ward-specific content comes from official city sources and candidates' own campaign sites.",
+    "Social-media profile URLs were added on July 3, 2026 from links published on each candidate's own campaign site (Ahsan, Gutierrez, Kazzah, Meinen, Sharifu); Facebook URLs could not be machine-verified because Facebook blocks automated fetches, so they rest on the candidates' own site links. Sher's site links no social accounts. Kazzah's Facebook/X links were omitted (share-wrapper URL and personal-looking handle).",
+    "Nominations remain open until August 21, 2026; this profile should be re-verified against the certified candidate list before final publication.",
+    "Some cautions and honest-numbers claims on this page are not yet tied to a linked primary source; they are pending primary-link verification before final publish."
+  ]
+}
