@@ -71,14 +71,14 @@ const html = `<title>Post kit: Crime is down, crime is up — both are true</tit
   </header>
 
   <h1>Crime is down. Violent crime is up. Both are true</h1>
-  <p class="sub">7 slides, ready to post from your phone.</p>
+  <p class="sub">6 slides, ready to post from your phone.</p>
 
   <section class="block">
     <h2>How to post</h2>
     <ol class="steps">
-      <li><b>Long-press each slide</b> below &rarr; Save to Photos (all 7, in order).</li>
+      <li><b>Long-press each slide</b> below &rarr; Save to Photos (all 6, in order).</li>
       <li><b>Facebook:</b> multi-photo upload &rarr; paste the caption &rarr; publish &rarr; <b>then paste the first comment</b>.</li>
-      <li><b>TikTok:</b> Photo mode &rarr; slides 1&ndash;7 in order &rarr; paste title + caption.</li>
+      <li><b>TikTok:</b> Photo mode &rarr; slides 1&ndash;6 in order &rarr; paste title + caption.</li>
       <li><b>Instagram:</b> carousel &rarr; paste the IG caption. Link stays in bio.</li>
     </ol>
     <div class="flag"><b>The link never goes in a caption.</b> On Facebook it goes in the first comment; on TikTok and Instagram it lives in the bio only.</div>
@@ -115,19 +115,18 @@ const html = `<title>Post kit: Crime is down, crime is up — both are true</tit
   </section>
 
   <section class="block">
-    <h2>The 7 slides <span class="hint">in order</span></h2>
+    <h2>The 6 slides <span class="hint">in order</span></h2>
     <div class="grid">
       ${[
-        'The hook: both claims, same table',
-        'The two crime lines',
-        'The $672M budget',
-        'The catch: one number, no deployment',
-        'What safety promises cost',
-        '4 of 7 board seats',
-        'Ask your candidates + CTA',
+        'The hook: crime down, violent crime up',
+        '+19% — the same table, two stories',
+        '$672M — one number, no line items',
+        'So, the real question',
+        'When a candidate talks about safety, ask',
+        'CTA: Vote October 26',
       ].map((cap, i) => `<figure class="card">
-        <img src="${img(i + 1)}" alt="Slide ${i + 1}: ${cap}" width="1080" height="1350">
-        <figcaption><span class="num">Slide ${i + 1} of 7</span><span class="hint2">${cap}</span></figcaption>
+        <img src="${img(i + 1)}" alt="Slide ${i + 1}: ${cap}" width="1080" height="1080">
+        <figcaption><span class="num">Slide ${i + 1} of 6</span><span class="hint2">${cap}</span></figcaption>
       </figure>`).join('\n      ')}
     </div>
   </section>

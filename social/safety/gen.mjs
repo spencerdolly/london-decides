@@ -1,134 +1,87 @@
-// Generates 7 slide HTML files (1080x1350) for the Safety post kit.
+// Generates 6 square slides (1080x1080) for the Safety post kit,
+// matching the London Decides carousel template (housing kit reference):
+// hook -> big-number slides -> real-question quote -> ask bullets -> CTA.
 import { writeFileSync } from 'node:fs';
 
 const css = `
   *{box-sizing:border-box;margin:0;padding:0}
-  html,body{width:1080px;height:1350px;overflow:hidden}
-  body{background:#23201C;color:#FAF7F2;font-family:'Archivo',sans-serif;
-    display:flex;flex-direction:column;padding:84px 84px 64px}
-  .eyebrow{display:flex;align-items:center;gap:14px;font-weight:600;font-size:27px;
-    letter-spacing:.06em;text-transform:uppercase}
-  .eyebrow .dot{width:18px;height:18px;border-radius:50%;background:#E9A83E}
-  .eyebrow .file{margin-left:auto;color:#B7B0A4;font-size:24px}
+  html,body{width:1080px;height:1080px;overflow:hidden}
+  body{background:#1E1B18;color:#F5F2EC;font-family:'Archivo',sans-serif;
+    display:flex;flex-direction:column;padding:76px 80px 64px}
   .black{font-family:'Archivo Black',sans-serif;font-weight:400}
-  main{flex:1;display:flex;flex-direction:column;justify-content:center;gap:44px}
-  .head{color:#B7B0A4;font-weight:700;font-size:30px;letter-spacing:.14em;text-transform:uppercase}
-  .head::after{content:"";display:block;width:96px;height:6px;background:#E9A83E;margin-top:18px}
-  .marigold{color:#E9A83E}.teal{color:#7FB3B8}.dim{color:#B7B0A4}
-  .punch{font-weight:700;font-size:44px;line-height:1.25}
-  footer{display:flex;align-items:baseline;gap:18px;color:#B7B0A4;font-size:25px;font-weight:400}
-  footer .site{margin-left:auto;color:#E9A83E;font-weight:700}
-  .num{font-variant-numeric:tabular-nums}
+  .gold{color:#E3A44A}.grey{color:#A9A29A}
+  .micro{font-size:19px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#7E776E}
+  .bignum{font-family:'Archivo Black',sans-serif;font-size:300px;line-height:.95;
+    letter-spacing:-.03em;font-variant-numeric:tabular-nums;margin-left:-8px}
+  .subhead{font-weight:700;font-size:46px;line-height:1.22;margin-top:26px;letter-spacing:-.01em}
+  .body{font-weight:400;font-size:29px;line-height:1.45;color:#A9A29A;margin-top:28px;max-width:880px}
+  .body b{color:#F5F2EC;font-weight:600}
+  .src{margin-top:auto;font-size:17px;font-weight:600;letter-spacing:.1em;
+    text-transform:uppercase;color:#5E584F;line-height:1.5}
 `;
 
-const page = (n, body) => `<!doctype html><html><head><meta charset="utf-8"><style>${css}</style></head>
-<body>
-  <div class="eyebrow"><span class="dot"></span><span>London Decides</span><span class="file">The Safety File &middot; ${n}/7</span></div>
-  ${body}
-</body></html>`;
+const page = body => `<!doctype html><html><head><meta charset="utf-8"><style>${css}</style></head>
+<body>${body}</body></html>`;
 
 const slides = [
+
 // 1 — hook
-`<main style="gap:56px">
-  <div>
-    <div class="black marigold" style="font-size:104px;line-height:1.04">&ldquo;Crime is falling.&rdquo;</div>
+`<div style="flex:1;display:flex;flex-direction:column;justify-content:center">
+  <div style="font-weight:700;font-size:74px;line-height:1.16;letter-spacing:-.015em;max-width:900px">
+    London&rsquo;s crime rate fell 18.5% since 2019.
+    <span class="gold">Violent crime is up 19%.</span>
   </div>
-  <div>
-    <div class="black teal" style="font-size:104px;line-height:1.04">&ldquo;Violent crime is worse than before the pandemic.&rdquo;</div>
-  </div>
-  <div class="punch" style="font-size:52px">Both are quoting the same StatCan table.<br><span class="dim">Correctly.</span></div>
-</main>
-<footer><span>London, Ontario &middot; election 2026</span><span class="site">swipe &rarr;</span></footer>`,
+</div>
+<div style="display:flex;align-items:baseline">
+  <span class="micro">Swipe</span>
+  <span class="black" style="margin-left:auto;font-size:34px">LD</span>
+</div>`,
 
-// 2 — the two lines
-`<main>
-  <div class="head">The two crime lines</div>
-  <div>
-    <div class="black num" style="font-size:150px;line-height:1">&minus;18.5%</div>
-    <div style="font-size:34px;font-weight:600;margin-top:10px">total crime severity since 2019 &mdash; down every year since 2021</div>
-  </div>
-  <div style="display:flex;gap:36px">
-    <div style="flex:1;border-top:6px solid #7FB3B8;padding-top:26px">
-      <div class="black teal num" style="font-size:96px">+19%</div>
-      <div style="font-size:31px;margin-top:10px">violent crime severity, still <b>above</b> its 2019 level</div>
-    </div>
-    <div style="flex:1;border-top:6px solid #E9A83E;padding-top:26px">
-      <div class="black marigold num" style="font-size:96px">&minus;29%</div>
-      <div style="font-size:31px;margin-top:10px">non-violent crime severity, well <b>below</b> 2019</div>
-    </div>
-  </div>
-  <div class="punch">A candidate quoting only one line is telling you half the story.</div>
-</main>
-<footer><span>Source: StatCan table 35-10-0026-01</span><span class="site">londondecides.ca</span></footer>`,
+// 2 — big number: +19%
+`<div class="bignum">+19%</div>
+<div class="subhead">violent crime severity vs 2019 &mdash; in the same table that says crime is falling.</div>
+<div class="body">Statistics Canada&rsquo;s Crime Severity Index for London: total severity is down 18.5% since 2019 and has fallen every year since 2021. Underneath, the violent index sits 19% <b>above</b> 2019, while the non-violent index is 29% <b>below</b>. A candidate saying &ldquo;crime is falling&rdquo; and one saying &ldquo;violent crime is worse than before the pandemic&rdquo; are both quoting this table correctly. Both are real. They are not the same thing.</div>
+<div class="src">StatCan Crime Severity Index, table 35-10-0026-01 (2019&ndash;2024)</div>`,
 
-// 3 — the budget
-`<main>
-  <div class="head">The budget underneath</div>
-  <div>
-    <div class="black marigold num" style="font-size:190px;line-height:1">$672M</div>
-    <div style="font-size:36px;font-weight:600;margin-top:12px">police budget, 2024&ndash;2027</div>
-  </div>
-  <div class="punch">The largest single driver of 2024&rsquo;s 8.7% tax increase &mdash; roughly 5 of the 8.7 points.</div>
-  <div style="display:flex;flex-wrap:wrap;gap:16px">
-    ${['97 new officers','body-worn cameras','a public-order drone','a 2nd armoured vehicle','$42M toward a training campus']
-      .map(t=>`<span style="border:3px solid #3A352E;border-radius:50px;padding:14px 26px;font-size:29px;font-weight:600">${t}</span>`).join('')}
-  </div>
-</main>
-<footer><span>Sources: Global News &middot; CBC</span><span class="site">londondecides.ca</span></footer>`,
+// 3 — big number: $672M
+`<div class="bignum" style="font-size:270px">$672M</div>
+<div class="subhead">the police budget &mdash; and council can only vote it as one number.</div>
+<div class="body">The 2024&ndash;2027 police budget was the largest single driver of 2024&rsquo;s 8.7% tax increase, roughly 5 of the 8.7 points. Under provincial law, council approves only the bottom-line total: <b>no line items, in either direction</b>. And no one you elect can direct where officers go &mdash; deployment belongs to the chief, by statute. &ldquo;More foot patrols downtown&rdquo; is a promise nobody on your ballot can order.</div>
+<div class="src">Community Safety and Policing Act, 2019; Global News; CBC (Feb 2024)</div>`,
 
-// 4 — the catch
-`<main>
-  <div class="head">Here&rsquo;s the catch</div>
-  <div class="black" style="font-size:96px;line-height:1.06">Council votes the police budget as <span class="marigold">one number.</span></div>
-  <div style="display:flex;flex-direction:column;gap:26px;font-size:37px;font-weight:600">
-    <div style="display:flex;gap:20px"><span class="marigold black">&times;</span><span>No line items &mdash; in either direction. That&rsquo;s provincial law.</span></div>
-    <div style="display:flex;gap:20px"><span class="marigold black">&times;</span><span>Nobody you elect can direct where officers go. That&rsquo;s the chief&rsquo;s call, by statute.</span></div>
-  </div>
-  <div class="punch dim">&ldquo;More foot patrols downtown&rdquo; is a promise no one on your ballot can order.</div>
-</main>
-<footer><span>Source: Community Safety and Policing Act, 2019</span><span class="site">londondecides.ca</span></footer>`,
+// 4 — the real question
+`<div class="micro" style="color:#E3A44A">So, the real question</div>
+<div class="black gold" style="font-size:96px;line-height:.6;margin-top:44px">&ldquo;</div>
+<div style="font-weight:700;font-size:52px;line-height:1.24;letter-spacing:-.01em;margin-top:26px;max-width:900px">
+  Are you okay voting on a safety promise that no one you elect has the power to deliver?
+  What would you ask a candidate to commit to instead?
+</div>
+<div class="body" style="margin-top:30px">Take your answers to the candidates. The next slide is how.</div>
+<div class="src" style="letter-spacing:.14em">London Decides</div>`,
 
-// 5 — price tags
-`<main>
-  <div class="head">What safety promises cost</div>
-  <div style="display:flex;flex-direction:column;gap:40px">
-    <div style="display:flex;align-items:baseline;gap:28px">
-      <div class="black num" style="font-size:110px;line-height:1">$120,445</div>
-      <div style="font-size:32px;font-weight:600" class="dim">one constable, per year<br>(base salary)</div>
-    </div>
-    <div style="display:flex;align-items:baseline;gap:28px">
-      <div class="black num" style="font-size:110px;line-height:1">&asymp; $1.2M</div>
-      <div style="font-size:32px;font-weight:600" class="dim">ten officers, per year</div>
-    </div>
-  </div>
-  <div class="punch">London staffs about <span class="teal">20% below</span> the Ontario rate. Matching it &asymp; 170 more officers &asymp; <span class="marigold">$20M+ a year</span> &mdash; more than 2 points on your taxes.</div>
-</main>
-<footer><span>Sources: LPS salary grid &middot; StatCan</span><span class="site">londondecides.ca</span></footer>`,
+// 5 — ask
+`<div style="font-weight:700;font-size:54px;line-height:1.2;letter-spacing:-.01em;max-width:880px">When a candidate talks about safety, ask:</div>
+<div style="display:flex;flex-direction:column;gap:34px;margin-top:52px">
+  ${[
+    `Crime is down 18.5% overall but violent crime is up 19%. <b>Which line will you be judged on</b> &mdash; and what number do you promise, by when?`,
+    `Council can only vote the police budget as one total. Up, down, or flat next term &mdash; and if the board says your number is too low, <b>do you hold your ground?</b>`,
+    `Ten more officers cost about $1.2M a year. Matching Ontario&rsquo;s average staffing rate is ~170 officers &mdash; $20M+ a year, over 2 points of tax. <b>Which are you actually proposing?</b>`,
+  ].map(t => `<div style="display:flex;gap:24px">
+    <span style="flex:none;width:14px;height:14px;border-radius:50%;background:#E3A44A;margin-top:14px"></span>
+    <span style="font-size:31px;line-height:1.42;color:#A9A29A;font-weight:400">${t}</span>
+  </div>`).join('')}
+</div>
+<style>b{color:#F5F2EC;font-weight:600}</style>`,
 
-// 6 — what your vote reaches
-`<main>
-  <div class="head">What your vote actually reaches</div>
-  <div>
-    <div class="black num" style="font-size:230px;line-height:1"><span class="marigold">4</span><span class="dim" style="font-size:130px"> of </span><span>7</span></div>
-    <div style="font-size:40px;font-weight:700;margin-top:14px;line-height:1.3">seats on the police board trace to the council elected October&nbsp;26.</div>
+// 6 — CTA
+`<div style="flex:1;display:flex;flex-direction:column;justify-content:center">
+  <div style="font-weight:700;font-size:58px;line-height:1.24;letter-spacing:-.01em;max-width:880px">
+    The next police budget gets written by this council.
+    <span class="gold">Vote October 26.</span>
   </div>
-  <div class="punch dim">And the next multi-year police budget &mdash; 2028 to 2031 &mdash; gets negotiated by the people you pick this fall.</div>
-</main>
-<footer><span>Source: CBC</span><span class="site">londondecides.ca</span></footer>`,
-
-// 7 — CTA
-`<main>
-  <div class="head">Ask your candidates</div>
-  <div class="black" style="font-size:82px;line-height:1.12">&ldquo;If no one I can elect can order officers to a street &mdash; <span class="marigold">how exactly will you deliver your promise?</span>&rdquo;</div>
-  <div style="display:flex;flex-direction:column;gap:20px;font-size:36px;font-weight:600">
-    <div>Every number on these slides is sourced.</div>
-    <div class="marigold">londondecides.ca &middot; link in bio</div>
-  </div>
-  <div style="align-self:flex-start;background:#E9A83E;color:#2a2213;font-weight:700;font-size:40px;
-       padding:20px 40px;border-radius:16px" class="black">VOTE OCTOBER 26</div>
-</main>
-<footer><span>Nonpartisan &middot; evidence both ways, always</span><span class="site">londondecides.ca</span></footer>`,
+  <div class="grey" style="font-size:26px;font-weight:600;margin-top:26px">Your ward &middot; Your city &middot; <span class="gold">Your call</span></div>
+</div>`,
 ];
 
-slides.forEach((b, i) => writeFileSync(`slide-${i + 1}.html`, page(i + 1, b)));
+slides.forEach((b, i) => writeFileSync(`slide-${i + 1}.html`, page(b)));
 console.log('wrote', slides.length, 'slides');
